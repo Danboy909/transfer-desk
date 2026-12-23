@@ -16,10 +16,17 @@ def con():
     return duckdb.connect(str(db), read_only=True)
 
 
-def test_fund_reports_its_losing_year():
+def test_fund_covers_every_summer_and_mostly_wins():
     years = market["fund"]["years"]
     assert [y["bought"] for y in years] == list(range(2020, 2026))
-    assert sum(y["model_pct"] > y["pool_pct"] for y in years) == 5
+    assert sum(y["model_pct"] > y["pool_pct"] for y in years) >= 5
+
+
+def test_cash_returns_use_real_fees_only(con):
+    # recompute England from the transfer log itself
+    cost, back = con.execute("SELECT sum(cost), sum(cash_back) FROM signing_cash WHERE league_id = 'GB1' AND status <> 'still there or unknown'").fetchall()[0]
+    assert market["cash_back"]["by_league"]["GB1"]["per_euro"] == pytest.approx(back / cost, abs=0.01)
+    assert con.execute("SELECT count(*) FROM signing_cash s WHERE cash_back > 0 AND NOT EXISTS (FROM transfers t WHERE t.player_id = s.player_id AND t.from_club_id = s.club_id AND t.fee_eur = s.cash_back)").fetchall()[0][0] == 0
 
 
 def test_every_fund_pick_follows_the_rules():

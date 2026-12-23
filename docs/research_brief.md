@@ -1,58 +1,52 @@
 # The English premium: who overpays in the transfer market?
 
-**Summary.** Across 1,936 paid transfers into eight European leagues since 2021/22, Premier League clubs pay far more than anyone else for comparable players, and get the least value back per euro. Spanish clubs look efficient next to them, but so does nearly everyone. Age is one of the strongest drivers of price. We find no homegrown premium, though a modest one can't be ruled out.
+**Summary.** We study 4,694 paid transfers into eight European leagues from 2013/14 to 2025/26. Premier League clubs pay far more than anyone else for comparable players, and get back the least when they sell. Spanish clubs look efficient next to them, but so does nearly everyone. Age and contract length are among the strongest drivers of price. We find no homegrown premium, though a modest one can't be ruled out.
 
-## 1. England is the outlier, not Spain
+## 1. English clubs get back 54 cents per euro
 
-A La Liga club pays about 58% less than a Premier League club for a player of the same age, position, form, selling league and season (95% CI: 46% to 67% less). The gap survives five robustness checks, including controlling for the player's prior market value (43% less) and removing Real Madrid, Barcelona and Atlético (66% less).
+Take every player bought from 2013/14 to 2020/21 who has since left, and add up the real sale fees. No market-value estimates are involved.
 
-Spain isn't special, though. The Bundesliga discount is 57%, Serie A's 46% and Ligue 1's 43%.
+| Buying league | Sale money per €1 spent | 95% interval | Sold for a fee |
+| --- | --- | --- | --- |
+| Premier League | €0.54 | 0.46 to 0.62 | 54% |
+| La Liga | €0.74 | 0.62 to 0.92 | 55% |
+| Serie A | €0.83 | 0.68 to 1.01 | 61% |
+| Ligue 1 | €0.95 | 0.64 to 1.33 | 57% |
+| Bundesliga | €0.97 | 0.76 to 1.16 | 62% |
+| Liga Portugal | €1.29 | 1.17 to 1.76 | 62% |
+| Belgian Pro League | €1.34 | 1.07 to 1.69 | 55% |
+| Eredivisie | €1.70 | 1.43 to 2.19 | 50% |
 
-| Buying league | Value after one year per €1 spent (median) | Deals |
-| --- | --- | --- |
-| Premier League | €0.91 | 322 |
-| Serie A | €1.00 | 305 |
-| Ligue 1 | €1.06 | 211 |
-| La Liga | €1.16 | 148 |
-| Bundesliga | €1.25 | 191 |
-| Liga Portugal | €1.35 | 84 |
-| Belgian Pro League | €1.39 | 96 |
-| Eredivisie | €1.67 | 89 |
+This measures trading, not success. English clubs earn enough from television to buy players to play, not to sell.
 
-Spanish signings hold 37% more value per euro than comparable English ones (CI: 19% to 57%). Yet the players themselves gain 21% less value (CI: 8% to 32% less). **La Liga's edge is the price it pays, not the players it picks.**
+## 2. England is the outlier, not Spain
 
-## 2. Buyers pay for the years ahead
+A La Liga club pays about 45% less than a Premier League club for a player of the same age, position, form, contract length, selling league and season (95% CI: 32% to 56% less). The gap holds in every check, from 35% with the same prior market value to 53% since 2021/22.
 
-Holding performance equal, a 20-year-old attacker costs about 2.0 times what a 24-year-old does, and a 30-year-old about half (52%). Defenders and midfielders lose value faster after 24: by 30, the same performance costs 39% and 44% of the age-24 fee. Adding age lifts the share of fee variation explained from 51% to 63%.
+The toughest check compares a player only with himself. For 1,885 players bought more than once, La Liga clubs paid 43% less than Premier League clubs for the same player at the same age and contract length.
 
-Market values tell the same story across 28,827 player-seasons. The typical player's value rises until 22, holds from 23 to 26, falls 10% a year at 27 and 25% a year at 30.
+Spain isn't special, though. The Bundesliga discount is 48%, Ligue 1's 44% and Serie A's 36%. Spanish signings hold 29% more value per euro after a year (CI: 19% to 39%), yet the players themselves gain 15% less value (CI: 7% to 22%). **La Liga's edge is the price it pays, not the players it picks.**
 
-## 3. No homegrown premium detected
+## 3. Buyers pay for the years ahead
 
-Homegrown signings cost Premier League clubs 22% more on average. Compare like with like and the gap disappears: −6%, with a 95% interval of −21% to +13%. The result holds with prior market value added, within English-club sales, and when nationality replaces training.
+Holding performance equal, a 20-year-old attacker costs about 1.9 times what a 24-year-old does, and a 30-year-old 40% less. Clubs got back €1.45 per €1 spent on under-21s, €0.62 on players of 24 to 26, and €0.18 on players of 30 or older.
 
-This is an absence of evidence, not proof of absence. With 94 homegrown signings, only a premium of about 29% or more would reliably show up.
+**Contracts matter almost as much.** One to two years left means a 45% higher fee than a similar player in the final year (CI: 34% to 57%). More than three years left means about double.
+
+## 4. No homegrown premium detected
+
+Homegrown signings cost Premier League clubs about the same as others. Like for like the difference is −6%, with a 95% interval of −19% to +10%. With 228 homegrown signings, only a premium of about 24% or more would reliably show up.
 
 ## Can a model find undervalued players?
 
-Partly. A LightGBM model prices each player from age, output, minutes, club and league. On the unseen 2025/26 season its typical error was 33%, against 67% for guessing the league average.
+Partly. On unseen 2025/26 fees, the model's typical miss is 30%, against 35% for Transfermarkt's own price. In six past seasons, the fifth of players it rated furthest above their price gained 3% to 12% more value the next year than players of the same age and price. But only 30% of them rose in value, the same as everyone else.
 
-In six past seasons, the fifth of players it rated furthest above their price gained 7% to 11% more value the next year than players of the same age and price. But only 31% of them rose in value, against 30% of all players. It narrows a scouting list. It doesn't pick winners.
-
-It also doesn't replace market judgement. For predicting actual fees, Transfermarkt's own estimate (35% typical error) beats performance data alone (47%), and combining them helps only slightly (33%).
-
-**Run as a fund.** Each summer from 2020 to 2025, we bought the 20 players under 24 (€2m to €30m) that the model rated furthest above their price. A year later they were worth 66% more on average, against 35% for all similar players. The picks were ahead in five of six years, but a few big winners did much of the work. Real sales partly back this up: among 767 players later sold, the third the model liked most went for 25% above their earlier price, and the third it liked least for no more than theirs.
-
-## Who gets their money back?
-
-Take every paid signing from 2021/22 to 2024/25, and add up sale fees plus the current value of players still there. Belgian clubs have €1.91 per €1 spent, Portuguese €1.74 and Dutch €1.73. Premier League clubs have €0.97. Manchester United have €0.53.
-
-The small leagues' business is selling upward. For a player of the same age, form and market value, their clubs get 46% more from a big-five buyer (CI: 18% to 79%).
+**Run as a fund.** Each summer from 2020 to 2025, we bought the 20 players under 24 (€2m to €30m) that the model rated furthest above their price. A year later they were worth 74% more on average, against 35% for all similar players. A few big winners did much of the work. Real sales don't settle it: among 786 players later sold, the third the model liked most went for 18% above their earlier price and the third it liked least for 8%, a difference that could still be luck.
 
 ## What this can't tell you
 
-- **Contract length** at the time of past transfers isn't in the data. If one league tends to buy players with shorter contracts, part of its discount is really that.
-- **"Value" means Transfermarkt's estimate.** It may react to the fee itself or to a move into a more visible league.
-- **Fees start in 2021/22**, because the source is missing most players who retired before 2023.
-- **Performance data is thin** for defenders and goalkeepers.
-- **These are comparisons, not experiments.**
+- **Contract length is known for 68% of deals**, from records dated before the transfer. A renewal in between can be missed.
+- **Player ratings are EA Sports FC's opinions.** They improve the model a lot but may follow reputation.
+- **Undisclosed sale fees count as zero**, so real returns are slightly too low.
+- **Year-later values are Transfermarkt's estimates**, which move about 38% of the way toward the fee once a deal is done.
+- **These are comparisons, not experiments.** Players change clubs for reasons the data doesn't show.

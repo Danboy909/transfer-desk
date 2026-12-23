@@ -47,3 +47,17 @@ def test_no_homegrown_premium_once_players_are_comparable():
 
 def test_clubs_have_enough_deals():
     assert min(c["deals"] for c in clubs) >= 8
+
+
+def test_spain_gap_survives_comparing_the_same_player():
+    r = econ["q1_same_player"]["same player"]
+    assert all(r[k]["hi"] < 0 for k in ["ES1", "IT1", "L1", "FR1"])
+
+
+def test_longer_contracts_cost_more():
+    for spec in econ["contract_effect"].values():
+        assert 0 < spec["1 to 2"]["lo"] and spec["1 to 2"]["pct"] < spec["2 to 3"]["pct"] < spec["over 3"]["pct"]
+
+
+def test_results_contain_no_missing_numbers():
+    assert not [f.name for f in R.glob("*.json") if "NaN" in f.read_text()]

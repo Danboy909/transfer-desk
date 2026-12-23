@@ -47,7 +47,8 @@ def test_values_in_range(con):
 
 
 @pytest.mark.parametrize("player,to_league,fee_m", [
-    ("Jude Bellingham", "ES1", 127.0), ("Declan Rice", "GB1", 116.6), ("Neymar", "FR1", 222.0)])
+    ("Jude Bellingham", "ES1", 127.0), ("Declan Rice", "GB1", 116.6), ("Neymar", "FR1", 222.0),
+    ("Eden Hazard", "ES1", 120.8), ("Gareth Bale", "ES1", 101.0), ("Mesut Özil", "GB1", 47.0)])   # retired: missing before the second log
 def test_known_deals(con, player, to_league, fee_m):
     fees = [r[0] for r in con.execute("SELECT fee_eur / 1e6 FROM transfer_features WHERE player_name = ? AND to_league = ?",
                                       [player, to_league]).fetchall()]
@@ -83,4 +84,27 @@ def test_homegrown_never_counts_days_after_the_transfer(con):
 def test_model_sample_avoids_survivorship_bias(con):
     # every league-season we model must have history for at least 3 in 4 regulars
     assert one(con, """SELECT min(share_with_history) FROM coverage
-                       WHERE season >= (SELECT min(season) FROM transfer_features WHERE in_model_sample)""") >= 0.75
+                       WHERE season >= (SELECT min(season) FROM transfer_features WHERE in_model_sample)""") >= 0.85
+
+
+def test_every_contract_snapshot_was_read(con):
+    # the archive changes date format in May 2023; a parser once dropped everything after it
+    assert one(con, "SELECT min(ok) FROM (SELECT count(contract_end) / count(*) AS ok FROM raw.contract_snapshots GROUP BY snapshot)") > 0.99
+
+
+def test_contracts_and_ratings_predate_the_deal(con):
+    assert one(con, "SELECT count(*) FROM transfer_features WHERE contract_end <= transfer_date OR ea_date >= transfer_date") == 0
+
+
+def test_two_contract_sources_agree(con):
+    assert one(con, """SELECT avg((abs(years_left_snapshot - years_left_ea) < .5)::INT) FROM contract_before_transfer
+                       WHERE years_left_snapshot IS NOT NULL AND years_left_ea IS NOT NULL""") > 0.85
+
+
+def test_homegrown_estimate_matches_official_lists(con):
+    assert one(con, "SELECT avg((official = estimate)::INT) FROM homegrown WHERE official IS NOT NULL AND estimate IS NOT NULL") > 0.97
+
+
+def test_merging_two_logs_created_no_double_deals(con):
+    assert one(con, """SELECT count(*) FROM transfers a JOIN transfers b ON a.player_id = b.player_id AND a.to_club_id = b.to_club_id AND a.transfer_id < b.transfer_id
+                       WHERE a.fee_eur > 0 AND b.fee_eur > 0 AND a.source <> b.source AND b.transfer_date - a.transfer_date < 200""") == 0

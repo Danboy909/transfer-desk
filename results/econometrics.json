@@ -1,604 +1,713 @@
 {
+ "deals": 4694,
+ "first_season": 2013,
  "q1_main_all_leagues_vs_pl": {
   "ES1": {
-   "pct": -57.9,
-   "lo": -67.4,
-   "hi": -45.5,
+   "pct": -45.1,
+   "lo": -55.6,
+   "hi": -32.2,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "IT1": {
-   "pct": -45.8,
-   "lo": -55.2,
-   "hi": -34.4,
+   "pct": -36.3,
+   "lo": -45.8,
+   "hi": -25.1,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "L1": {
-   "pct": -57.1,
-   "lo": -65.0,
-   "hi": -47.3,
+   "pct": -47.6,
+   "lo": -55.8,
+   "hi": -37.8,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "FR1": {
-   "pct": -43.1,
-   "lo": -54.3,
-   "hi": -29.0,
+   "pct": -43.5,
+   "lo": -55.4,
+   "hi": -28.5,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "NL1": {
-   "pct": -76.5,
-   "lo": -85.4,
-   "hi": -62.0,
+   "pct": -69.1,
+   "lo": -79.4,
+   "hi": -53.6,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "PO1": {
-   "pct": -65.1,
-   "lo": -77.7,
-   "hi": -45.3,
+   "pct": -60.7,
+   "lo": -73.8,
+   "hi": -41.0,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "BE1": {
-   "pct": -76.3,
-   "lo": -83.3,
-   "hi": -66.3,
+   "pct": -70.5,
+   "lo": -76.4,
+   "hi": -63.1,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   }
  },
  "q1_spain_vs_england": {
   "raw gap": {
-   "pct": -72.8,
-   "lo": -82.8,
-   "hi": -57.1,
+   "pct": -62.2,
+   "lo": -75.5,
+   "hi": -41.7,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "main: same fundamentals": {
-   "pct": -57.9,
-   "lo": -67.4,
-   "hi": -45.5,
+   "pct": -45.1,
+   "lo": -55.6,
+   "hi": -32.2,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
   "same prior market value too": {
-   "pct": -42.9,
-   "lo": -51.1,
-   "hi": -33.2,
+   "pct": -35.2,
+   "lo": -42.4,
+   "hi": -27.1,
    "p": 0.0,
-   "n": 1936
+   "n": 4694
   },
-  "2022/23 onwards only": {
-   "pct": -59.1,
-   "lo": -68.4,
-   "hi": -46.9,
+  "contract not included": {
+   "pct": -48.7,
+   "lo": -59.2,
+   "hi": -35.3,
    "p": 0.0,
-   "n": 1662
+   "n": 4694
+  },
+  "known contracts only": {
+   "pct": -40.9,
+   "lo": -50.9,
+   "hi": -29.0,
+   "p": 0.0,
+   "n": 3195
+  },
+  "same EA rating and potential too": {
+   "pct": -43.4,
+   "lo": -51.8,
+   "hi": -33.6,
+   "p": 0.0,
+   "n": 3914
+  },
+  "2021/22 onwards only": {
+   "pct": -53.3,
+   "lo": -62.8,
+   "hi": -41.3,
+   "p": 0.0,
+   "n": 1969
   },
   "without the 5% biggest deals": {
-   "pct": -58.1,
-   "lo": -67.5,
-   "hi": -45.8,
+   "pct": -44.9,
+   "lo": -54.9,
+   "hi": -32.7,
    "p": 0.0,
-   "n": 1839
+   "n": 4440
   },
   "without Real, Barca, Atletico": {
-   "pct": -65.9,
-   "lo": -72.4,
-   "hi": -57.8,
+   "pct": -53.4,
+   "lo": -63.2,
+   "hi": -41.1,
    "p": 0.0,
-   "n": 1896
+   "n": 4563
   },
   "bought from other leagues only": {
-   "pct": -47.4,
-   "lo": -58.2,
-   "hi": -33.7,
+   "pct": -34.8,
+   "lo": -46.8,
+   "hi": -20.2,
    "p": 0.0,
-   "n": 1515
+   "n": 3595
   }
  },
- "q1_value_kept": {
-  "12": {
-   "matched_share": 0.995,
-   "GB1": {
-    "n": 322,
-    "median_value_per_euro": 0.91,
-    "pooled_value_per_euro": 0.94,
-    "median_growth": 1.1
-   },
+ "q1_same_player": {
+  "players": 1885,
+  "deals": 4481,
+  "same player": {
    "ES1": {
-    "n": 148,
-    "median_value_per_euro": 1.16,
-    "pooled_value_per_euro": 1.26,
-    "median_growth": 0.85
+    "pct": -43.1,
+    "lo": -52.1,
+    "hi": -32.4
    },
    "IT1": {
-    "n": 305,
+    "pct": -37.1,
+    "lo": -47.1,
+    "hi": -25.2
+   },
+   "L1": {
+    "pct": -32.0,
+    "lo": -42.4,
+    "hi": -19.8
+   },
+   "FR1": {
+    "pct": -38.1,
+    "lo": -47.0,
+    "hi": -27.8
+   }
+  },
+  "same player, same market value": {
+   "ES1": {
+    "pct": -29.5,
+    "lo": -38.6,
+    "hi": -19.1
+   },
+   "IT1": {
+    "pct": -23.1,
+    "lo": -33.5,
+    "hi": -11.0
+   },
+   "L1": {
+    "pct": -28.2,
+    "lo": -37.2,
+    "hi": -17.8
+   },
+   "FR1": {
+    "pct": -20.7,
+    "lo": -29.9,
+    "hi": -10.4
+   }
+  }
+ },
+ "q1_big4_gap_by_period": [
+  {
+   "from": 2013,
+   "to": 2015,
+   "pct": -43.0,
+   "lo": -54.4,
+   "hi": -28.8,
+   "p": 0.0,
+   "n": 937
+  },
+  {
+   "from": 2016,
+   "to": 2018,
+   "pct": -39.5,
+   "lo": -48.8,
+   "hi": -28.5,
+   "p": 0.0,
+   "n": 1162
+  },
+  {
+   "from": 2019,
+   "to": 2021,
+   "pct": -38.8,
+   "lo": -47.7,
+   "hi": -28.4,
+   "p": 0.0,
+   "n": 919
+  },
+  {
+   "from": 2022,
+   "to": 2025,
+   "pct": -45.6,
+   "lo": -52.7,
+   "hi": -37.4,
+   "p": 0.0,
+   "n": 1676
+  }
+ ],
+ "q1_value_kept": {
+  "12": {
+   "matched_share": 0.982,
+   "GB1": {
+    "n": 867,
+    "median_value_per_euro": 0.9,
+    "pooled_value_per_euro": 0.92,
+    "median_growth": 1.14
+   },
+   "ES1": {
+    "n": 530,
+    "median_value_per_euro": 1.11,
+    "pooled_value_per_euro": 1.07,
+    "median_growth": 1.0
+   },
+   "IT1": {
+    "n": 888,
     "median_value_per_euro": 1.0,
-    "pooled_value_per_euro": 1.13,
+    "pooled_value_per_euro": 1.05,
     "median_growth": 1.0
    },
    "L1": {
-    "n": 191,
-    "median_value_per_euro": 1.25,
-    "pooled_value_per_euro": 1.28,
-    "median_growth": 0.9
+    "n": 566,
+    "median_value_per_euro": 1.14,
+    "pooled_value_per_euro": 1.2,
+    "median_growth": 1.0
    },
    "FR1": {
-    "n": 211,
-    "median_value_per_euro": 1.06,
-    "pooled_value_per_euro": 1.13,
-    "median_growth": 1.07
+    "n": 568,
+    "median_value_per_euro": 1.18,
+    "pooled_value_per_euro": 1.09,
+    "median_growth": 1.13
    },
    "NL1": {
-    "n": 89,
+    "n": 214,
     "median_value_per_euro": 1.67,
-    "pooled_value_per_euro": 1.43,
+    "pooled_value_per_euro": 1.44,
     "median_growth": 1.2
    },
    "PO1": {
-    "n": 84,
-    "median_value_per_euro": 1.35,
-    "pooled_value_per_euro": 1.42,
-    "median_growth": 1.38
+    "n": 217,
+    "median_value_per_euro": 1.36,
+    "pooled_value_per_euro": 1.34,
+    "median_growth": 1.5
    },
    "BE1": {
-    "n": 96,
+    "n": 285,
     "median_value_per_euro": 1.39,
-    "pooled_value_per_euro": 1.42,
+    "pooled_value_per_euro": 1.37,
     "median_growth": 1.0
    },
    "ES1_vs_GB1_value_per_euro": {
-    "pct": 36.7,
-    "lo": 19.3,
-    "hi": 56.7,
+    "pct": 28.8,
+    "lo": 19.4,
+    "hi": 39.1,
     "p": 0.0,
-    "n": 1446
+    "n": 4135
    },
    "ES1_vs_GB1_player_growth": {
-    "pct": -21.0,
-    "lo": -32.2,
-    "hi": -8.0,
-    "p": 0.0024,
-    "n": 1446
+    "pct": -14.9,
+    "lo": -22.2,
+    "hi": -6.8,
+    "p": 0.0005,
+    "n": 4135
    }
   },
   "24": {
-   "matched_share": 0.977,
+   "matched_share": 0.974,
    "GB1": {
-    "n": 234,
-    "median_value_per_euro": 0.89,
-    "pooled_value_per_euro": 0.96,
-    "median_growth": 1.1
+    "n": 776,
+    "median_value_per_euro": 0.83,
+    "pooled_value_per_euro": 0.93,
+    "median_growth": 1.08
    },
    "ES1": {
-    "n": 111,
-    "median_value_per_euro": 1.25,
-    "pooled_value_per_euro": 1.28,
-    "median_growth": 0.7
+    "n": 489,
+    "median_value_per_euro": 1.1,
+    "pooled_value_per_euro": 1.07,
+    "median_growth": 0.8
    },
    "IT1": {
-    "n": 207,
-    "median_value_per_euro": 0.89,
-    "pooled_value_per_euro": 1.13,
-    "median_growth": 0.8
+    "n": 783,
+    "median_value_per_euro": 0.88,
+    "pooled_value_per_euro": 1.08,
+    "median_growth": 0.83
    },
    "L1": {
-    "n": 135,
+    "n": 518,
     "median_value_per_euro": 1.0,
-    "pooled_value_per_euro": 1.17,
-    "median_growth": 0.8
+    "pooled_value_per_euro": 1.19,
+    "median_growth": 0.92
    },
    "FR1": {
-    "n": 154,
-    "median_value_per_euro": 0.93,
-    "pooled_value_per_euro": 1.04,
-    "median_growth": 0.86
+    "n": 503,
+    "median_value_per_euro": 1.0,
+    "pooled_value_per_euro": 1.08,
+    "median_growth": 1.0
    },
    "NL1": {
-    "n": 64,
-    "median_value_per_euro": 1.63,
-    "pooled_value_per_euro": 1.51,
-    "median_growth": 1.33
+    "n": 191,
+    "median_value_per_euro": 1.67,
+    "pooled_value_per_euro": 1.53,
+    "median_growth": 1.2
    },
    "PO1": {
-    "n": 63,
-    "median_value_per_euro": 1.2,
-    "pooled_value_per_euro": 1.53,
-    "median_growth": 1.25
+    "n": 202,
+    "median_value_per_euro": 1.33,
+    "pooled_value_per_euro": 1.46,
+    "median_growth": 1.5
    },
    "BE1": {
-    "n": 74,
-    "median_value_per_euro": 1.12,
-    "pooled_value_per_euro": 1.36,
-    "median_growth": 0.85
+    "n": 259,
+    "median_value_per_euro": 1.2,
+    "pooled_value_per_euro": 1.56,
+    "median_growth": 0.89
    },
    "ES1_vs_GB1_value_per_euro": {
-    "pct": 34.9,
-    "lo": 7.5,
-    "hi": 69.3,
-    "p": 0.0099,
-    "n": 1042
+    "pct": 36.4,
+    "lo": 22.5,
+    "hi": 51.9,
+    "p": 0.0,
+    "n": 3721
    },
    "ES1_vs_GB1_player_growth": {
-    "pct": -27.6,
-    "lo": -42.8,
-    "hi": -8.3,
-    "p": 0.0074,
-    "n": 1042
+    "pct": -11.4,
+    "lo": -20.8,
+    "hi": -0.9,
+    "p": 0.0346,
+    "n": 3721
    }
   }
  },
  "q2_r2": {
-  "with_age": 0.634,
-  "without_age": 0.513
+  "with_age": 0.644,
+  "without_age": 0.555
  },
  "q2_fee_by_age_index_24": {
   "Attack": [
    {
     "age": 18,
-    "index": 343.8,
-    "lo": 243.6,
-    "hi": 485.1,
-    "n": 4
+    "index": 299.2,
+    "lo": 229.0,
+    "hi": 391.0,
+    "n": 7
    },
    {
     "age": 19,
-    "index": 263.1,
-    "lo": 203.8,
-    "hi": 339.6,
-    "n": 14
+    "index": 234.0,
+    "lo": 191.6,
+    "hi": 285.9,
+    "n": 26
    },
    {
     "age": 20,
-    "index": 203.6,
-    "lo": 171.1,
-    "hi": 242.3,
-    "n": 36
+    "index": 185.5,
+    "lo": 161.6,
+    "hi": 213.0,
+    "n": 81
    },
    {
     "age": 21,
-    "index": 161.0,
-    "lo": 144.7,
-    "hi": 179.2,
-    "n": 44
+    "index": 150.4,
+    "lo": 138.0,
+    "hi": 163.8,
+    "n": 101
    },
    {
     "age": 22,
-    "index": 131.4,
-    "lo": 123.8,
-    "hi": 139.5,
-    "n": 62
+    "index": 125.7,
+    "lo": 120.1,
+    "hi": 131.5,
+    "n": 151
    },
    {
     "age": 23,
-    "index": 111.8,
-    "lo": 108.5,
-    "hi": 115.2,
-    "n": 81
+    "index": 109.4,
+    "lo": 107.4,
+    "hi": 111.5,
+    "n": 162
    },
    {
     "age": 24,
     "index": 100.0,
     "lo": 100.0,
     "hi": 100.0,
-    "n": 74
+    "n": 188
    },
    {
     "age": 25,
-    "index": 92.6,
-    "lo": 88.9,
-    "hi": 96.5,
-    "n": 99
+    "index": 95.2,
+    "lo": 93.0,
+    "hi": 97.4,
+    "n": 194
    },
    {
     "age": 26,
-    "index": 86.4,
-    "lo": 79.4,
-    "hi": 94.1,
-    "n": 63
+    "index": 91.9,
+    "lo": 87.4,
+    "hi": 96.6,
+    "n": 149
    },
    {
     "age": 27,
-    "index": 79.3,
-    "lo": 70.2,
-    "hi": 89.4,
-    "n": 49
+    "index": 87.6,
+    "lo": 81.2,
+    "hi": 94.5,
+    "n": 136
    },
    {
     "age": 28,
-    "index": 70.6,
-    "lo": 61.1,
-    "hi": 81.5,
-    "n": 36
+    "index": 80.5,
+    "lo": 73.4,
+    "hi": 88.3,
+    "n": 108
    },
    {
     "age": 29,
-    "index": 61.2,
-    "lo": 52.3,
-    "hi": 71.5,
-    "n": 31
+    "index": 71.0,
+    "lo": 64.1,
+    "hi": 78.6,
+    "n": 76
    },
    {
     "age": 30,
-    "index": 51.8,
-    "lo": 43.9,
-    "hi": 60.9,
-    "n": 20
+    "index": 60.4,
+    "lo": 54.3,
+    "hi": 67.2,
+    "n": 50
    },
    {
     "age": 31,
-    "index": 42.9,
-    "lo": 36.2,
-    "hi": 50.9,
-    "n": 14
+    "index": 49.8,
+    "lo": 44.4,
+    "hi": 55.8,
+    "n": 40
    },
    {
     "age": 32,
-    "index": 34.9,
-    "lo": 29.1,
-    "hi": 41.9,
-    "n": 14
+    "index": 39.9,
+    "lo": 35.2,
+    "hi": 45.3,
+    "n": 33
    },
    {
     "age": 33,
-    "index": 28.0,
-    "lo": 22.8,
-    "hi": 34.4,
-    "n": 11
+    "index": 31.3,
+    "lo": 27.0,
+    "hi": 36.3,
+    "n": 25
    },
    {
     "age": 34,
-    "index": 22.2,
-    "lo": 17.4,
-    "hi": 28.2,
-    "n": 2
+    "index": 24.1,
+    "lo": 20.1,
+    "hi": 28.9,
+    "n": 11
    }
   ],
   "Midfield": [
    {
     "age": 18,
-    "index": 278.5,
-    "lo": 176.8,
-    "hi": 438.9,
-    "n": 4
+    "index": 286.6,
+    "lo": 200.4,
+    "hi": 409.9,
+    "n": 5
    },
    {
     "age": 19,
-    "index": 225.4,
-    "lo": 160.2,
-    "hi": 317.2,
-    "n": 10
+    "index": 227.9,
+    "lo": 173.8,
+    "hi": 298.7,
+    "n": 17
    },
    {
     "age": 20,
-    "index": 183.7,
-    "lo": 144.9,
-    "hi": 233.0,
-    "n": 26
+    "index": 183.2,
+    "lo": 151.4,
+    "hi": 221.6,
+    "n": 53
    },
    {
     "age": 21,
-    "index": 151.9,
-    "lo": 130.8,
-    "hi": 176.5,
-    "n": 45
+    "index": 150.1,
+    "lo": 133.0,
+    "hi": 169.5,
+    "n": 83
    },
    {
     "age": 22,
-    "index": 128.3,
-    "lo": 117.9,
-    "hi": 139.6,
-    "n": 61
+    "index": 126.4,
+    "lo": 118.2,
+    "hi": 135.1,
+    "n": 144
    },
    {
     "age": 23,
-    "index": 111.4,
+    "index": 110.1,
     "lo": 107.1,
-    "hi": 116.0,
-    "n": 71
+    "hi": 113.2,
+    "n": 180
    },
    {
     "age": 24,
     "index": 100.0,
     "lo": 100.0,
     "hi": 100.0,
-    "n": 67
+    "n": 157
    },
    {
     "age": 25,
-    "index": 91.6,
-    "lo": 87.3,
-    "hi": 96.0,
-    "n": 59
+    "index": 93.9,
+    "lo": 91.2,
+    "hi": 96.7,
+    "n": 158
    },
    {
     "age": 26,
-    "index": 83.6,
-    "lo": 75.9,
-    "hi": 92.2,
-    "n": 53
+    "index": 89.0,
+    "lo": 83.7,
+    "hi": 94.6,
+    "n": 149
    },
    {
     "age": 27,
-    "index": 74.6,
-    "lo": 65.2,
-    "hi": 85.3,
-    "n": 39
+    "index": 82.9,
+    "lo": 75.7,
+    "hi": 90.7,
+    "n": 119
    },
    {
     "age": 28,
-    "index": 64.4,
-    "lo": 55.1,
-    "hi": 75.2,
-    "n": 28
+    "index": 74.1,
+    "lo": 66.4,
+    "hi": 82.7,
+    "n": 78
    },
    {
     "age": 29,
-    "index": 53.9,
-    "lo": 45.7,
-    "hi": 63.5,
-    "n": 18
+    "index": 63.5,
+    "lo": 56.4,
+    "hi": 71.4,
+    "n": 69
    },
    {
     "age": 30,
-    "index": 44.0,
-    "lo": 37.2,
-    "hi": 52.0,
-    "n": 24
+    "index": 52.3,
+    "lo": 46.3,
+    "hi": 59.1,
+    "n": 61
    },
    {
     "age": 31,
-    "index": 35.0,
-    "lo": 29.4,
-    "hi": 41.7,
-    "n": 17
+    "index": 41.6,
+    "lo": 36.7,
+    "hi": 47.2,
+    "n": 46
    },
    {
     "age": 32,
-    "index": 27.3,
-    "lo": 22.5,
-    "hi": 33.3,
-    "n": 7
+    "index": 32.2,
+    "lo": 28.0,
+    "hi": 37.0,
+    "n": 29
    },
    {
     "age": 33,
-    "index": 21.0,
-    "lo": 16.6,
-    "hi": 26.6,
-    "n": 6
+    "index": 24.3,
+    "lo": 20.5,
+    "hi": 28.7,
+    "n": 12
    },
    {
     "age": 34,
-    "index": 15.9,
-    "lo": 11.9,
-    "hi": 21.3,
-    "n": 1
+    "index": 18.0,
+    "lo": 14.6,
+    "hi": 22.1,
+    "n": 5
    }
   ],
   "Defender": [
    {
     "age": 18,
-    "index": 247.2,
-    "lo": 164.1,
-    "hi": 372.3,
-    "n": 2
+    "index": 278.3,
+    "lo": 207.8,
+    "hi": 372.5,
+    "n": 5
    },
    {
     "age": 19,
-    "index": 211.5,
-    "lo": 156.3,
-    "hi": 286.1,
-    "n": 18
+    "index": 222.4,
+    "lo": 179.5,
+    "hi": 275.5,
+    "n": 37
    },
    {
     "age": 20,
-    "index": 181.1,
-    "lo": 147.5,
-    "hi": 222.3,
-    "n": 23
+    "index": 179.7,
+    "lo": 155.6,
+    "hi": 207.7,
+    "n": 60
    },
    {
     "age": 21,
-    "index": 155.3,
-    "lo": 136.9,
-    "hi": 176.2,
-    "n": 44
+    "index": 148.0,
+    "lo": 135.7,
+    "hi": 161.6,
+    "n": 106
    },
    {
     "age": 22,
-    "index": 133.6,
-    "lo": 124.5,
-    "hi": 143.5,
-    "n": 78
+    "index": 125.2,
+    "lo": 119.4,
+    "hi": 131.3,
+    "n": 151
    },
    {
     "age": 23,
-    "index": 115.4,
-    "lo": 111.2,
-    "hi": 119.7,
-    "n": 71
+    "index": 109.6,
+    "lo": 107.1,
+    "hi": 112.2,
+    "n": 176
    },
    {
     "age": 24,
     "index": 100.0,
     "lo": 100.0,
     "hi": 100.0,
-    "n": 73
+    "n": 176
    },
    {
     "age": 25,
-    "index": 86.8,
-    "lo": 82.6,
-    "hi": 91.3,
-    "n": 71
+    "index": 94.1,
+    "lo": 90.9,
+    "hi": 97.4,
+    "n": 156
    },
    {
     "age": 26,
-    "index": 75.1,
-    "lo": 67.8,
-    "hi": 83.2,
-    "n": 60
+    "index": 88.8,
+    "lo": 82.7,
+    "hi": 95.5,
+    "n": 151
    },
    {
     "age": 27,
-    "index": 64.5,
-    "lo": 56.0,
-    "hi": 74.3,
-    "n": 53
+    "index": 81.6,
+    "lo": 73.8,
+    "hi": 90.2,
+    "n": 126
    },
    {
     "age": 28,
-    "index": 54.9,
-    "lo": 46.6,
-    "hi": 64.7,
-    "n": 49
+    "index": 71.0,
+    "lo": 63.6,
+    "hi": 79.3,
+    "n": 111
    },
    {
     "age": 29,
-    "index": 46.3,
-    "lo": 38.6,
-    "hi": 55.6,
-    "n": 23
+    "index": 58.4,
+    "lo": 52.2,
+    "hi": 65.3,
+    "n": 68
    },
    {
     "age": 30,
-    "index": 38.8,
-    "lo": 31.5,
-    "hi": 47.8,
-    "n": 17
+    "index": 45.7,
+    "lo": 40.1,
+    "hi": 52.0,
+    "n": 55
    },
    {
     "age": 31,
-    "index": 32.3,
-    "lo": 25.1,
-    "hi": 41.5,
-    "n": 14
+    "index": 34.2,
+    "lo": 28.4,
+    "hi": 41.1,
+    "n": 44
    },
    {
     "age": 32,
-    "index": 26.7,
-    "lo": 19.4,
-    "hi": 36.8,
-    "n": 10
+    "index": 24.6,
+    "lo": 18.7,
+    "hi": 32.3,
+    "n": 28
    },
    {
     "age": 33,
-    "index": 22.0,
-    "lo": 14.6,
-    "hi": 33.1,
-    "n": 3
+    "index": 17.2,
+    "lo": 11.7,
+    "hi": 25.2,
+    "n": 18
    },
    {
     "age": 34,
-    "index": 18.0,
-    "lo": 10.8,
-    "hi": 30.2,
-    "n": 3
+    "index": 11.7,
+    "lo": 7.0,
+    "hi": 19.4,
+    "n": 12
    }
   ]
  },
@@ -768,60 +877,155 @@
  ],
  "q3_homegrown": {
   "raw gap": {
-   "pct": 22.1,
-   "lo": 0.7,
-   "hi": 48.1,
-   "p": 0.0423,
-   "n": 436
+   "pct": -3.4,
+   "lo": -22.5,
+   "hi": 20.5,
+   "p": 0.7593,
+   "n": 999
   },
   "main: same fundamentals": {
-   "pct": -5.5,
-   "lo": -21.0,
-   "hi": 13.0,
-   "p": 0.5331,
-   "n": 436
+   "pct": -5.8,
+   "lo": -19.0,
+   "hi": 9.5,
+   "p": 0.4367,
+   "n": 999
   },
   "same prior market value too": {
-   "pct": -5.6,
-   "lo": -17.7,
-   "hi": 8.3,
-   "p": 0.4112,
-   "n": 436
+   "pct": -1.6,
+   "lo": -12.7,
+   "hi": 11.0,
+   "p": 0.7982,
+   "n": 999
   },
   "sold by another PL club only": {
-   "pct": -11.0,
-   "lo": -29.6,
-   "hi": 12.3,
-   "p": 0.3256,
-   "n": 132
+   "pct": -2.7,
+   "lo": -20.9,
+   "hi": 19.6,
+   "p": 0.7941,
+   "n": 327
   },
-  "2016/17 onwards (biased sample)": {
-   "pct": -2.1,
-   "lo": -17.4,
-   "hi": 16.0,
-   "p": 0.802,
-   "n": 690
+  "contract not included": {
+   "pct": -9.2,
+   "lo": -22.0,
+   "hi": 5.8,
+   "p": 0.2167,
+   "n": 999
+  },
+  "official lists only": {
+   "pct": -1.3,
+   "lo": -18.8,
+   "hi": 20.1,
+   "p": 0.8979,
+   "n": 477
+  },
+  "2021/22 onwards only": {
+   "pct": -6.4,
+   "lo": -19.7,
+   "hi": 9.1,
+   "p": 0.396,
+   "n": 438
   }
  },
  "q3_english_passport": {
   "main: same fundamentals": {
-   "pct": 3.3,
-   "lo": -16.0,
-   "hi": 27.1,
-   "p": 0.7553,
-   "n": 436
+   "pct": -3.2,
+   "lo": -16.4,
+   "hi": 12.1,
+   "p": 0.6622,
+   "n": 999
   },
   "same prior market value too": {
-   "pct": -2.1,
-   "lo": -14.5,
-   "hi": 12.1,
-   "p": 0.7561,
-   "n": 436
+   "pct": -1.8,
+   "lo": -10.6,
+   "hi": 7.9,
+   "p": 0.7103,
+   "n": 999
   }
  },
- "q3_smallest_detectable_premium_pct": 29.2,
+ "q3_smallest_detectable_premium_pct": 24.0,
  "q3_counts": {
-  "homegrown": 94,
-  "other": 342
+  "homegrown": 228,
+  "other": 771
+ },
+ "contract_share_known": 0.681,
+ "contract_effect": {
+  "same fundamentals": {
+   "1 to 2": {
+    "pct": 45.1,
+    "lo": 34.2,
+    "hi": 56.8,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 1019
+   },
+   "2 to 3": {
+    "pct": 85.4,
+    "lo": 72.0,
+    "hi": 99.8,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 719
+   },
+   "over 3": {
+    "pct": 112.3,
+    "lo": 90.1,
+    "hi": 137.0,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 362
+   }
+  },
+  "same prior market value too": {
+   "1 to 2": {
+    "pct": 36.3,
+    "lo": 27.9,
+    "hi": 45.4,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 1019
+   },
+   "2 to 3": {
+    "pct": 65.6,
+    "lo": 56.3,
+    "hi": 75.5,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 719
+   },
+   "over 3": {
+    "pct": 77.7,
+    "lo": 63.1,
+    "hi": 93.5,
+    "p": 0.0,
+    "n": 3195,
+    "deals": 362
+   }
+  }
+ },
+ "contract_r2": {
+  "without": 0.656,
+  "with": 0.691
+ },
+ "rating_r2_by_position": {
+  "Attack": {
+   "n": 1279,
+   "without": 0.594,
+   "with": 0.697
+  },
+  "Midfield": {
+   "n": 1147,
+   "without": 0.549,
+   "with": 0.661
+  },
+  "Defender": {
+   "n": 1252,
+   "without": 0.492,
+   "with": 0.619
+  },
+  "Goalkeeper": {
+   "n": 236,
+   "without": 0.518,
+   "with": 0.66
+  }
  }
 }

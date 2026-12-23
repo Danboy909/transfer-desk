@@ -26,12 +26,16 @@ WITH apps AS (
            CASE WHEN lag(season) OVER w = season - 1 THEN lag(minutes) OVER w ELSE 0 END AS prev_minutes,
            CASE WHEN lag(season) OVER w = season - 1 THEN lag(goals + assists) OVER w ELSE 0 END AS prev_ga
     FROM tot WHERE minutes > 0 WINDOW w AS (PARTITION BY player_id ORDER BY season)
+), ratings AS (   -- the EA edition out during that season, so set before the season finished
+    SELECT l.player_id, year(e.as_of) - (month(e.as_of) < 7)::INT AS season, arg_min(e.overall, e.as_of) AS ea_overall, arg_min(e.defending, e.as_of) AS ea_defending, arg_min(e.gk, e.as_of) AS ea_goalkeeping
+    FROM ea_links l JOIN raw.ea_ratings e USING (ea_id) GROUP BY ALL
 ), base AS (
-    SELECT f.*, c.club_id, c.league_id, p.name, p.position, p.sub_position, p.foot, p.height_cm, p.citizenship,
+    SELECT f.*, r.ea_overall, r.ea_defending, r.ea_goalkeeping, c.club_id, c.league_id, p.name, p.position, p.sub_position, p.foot, p.height_cm, p.citizenship,
            p.contract_expires_snapshot, date_diff('day', p.date_of_birth, make_date(f.season + 1, 6, 30)) / 365.25 AS age,
            cs.points_per_game AS club_ppg, cs.goal_diff_per_game AS club_gd, make_date(f.season + 1, 6, 30) AS season_end
     FROM form f JOIN club c USING (player_id, season) JOIN leagues l USING (league_id) JOIN players p USING (player_id)
     JOIN club_form cs ON cs.club_id = c.club_id AND cs.season = f.season
+    LEFT JOIN ratings r ON r.player_id = f.player_id AND r.season = f.season
     WHERE l.tier <> 'Other' AND f.league_minutes >= 900 AND p.date_of_birth IS NOT NULL AND p.position IS NOT NULL
 )
 SELECT b.*, k.name AS club, v.value_eur, v.valued_on

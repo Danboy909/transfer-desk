@@ -20,13 +20,15 @@ from sklearn.preprocessing import OneHotEncoder, SplineTransformer, StandardScal
 ROOT = Path(__file__).resolve().parent.parent
 PARAMS = dict(objective="l1", learning_rate=0.03, num_leaves=15, min_child_samples=25, subsample=0.8, subsample_freq=1,
               colsample_bytree=0.7, reg_lambda=5.0, verbose=-1, n_jobs=4, random_state=7, deterministic=True, force_row_wise=True)
-P_NUM = ["age", "minutes", "g90", "a90", "europe_minutes", "prev_minutes", "prev_ga", "club_ppg", "club_gd", "height_cm"]
+P_NUM = ["age", "minutes", "g90", "a90", "europe_minutes", "prev_minutes", "prev_ga", "club_ppg", "club_gd", "height_cm", "ea_overall", "ea_defending", "ea_goalkeeping"]
 P_CAT = ["sub_position", "league_id", "foot"]
-F_NUM = ["age", "minutes_365", "ga_per90_365", "europe_minutes_365", "ga_pctile", "minutes_change", "seller_ppg", "height_cm", "is_winter"]
+F_NUM = ["age", "minutes_365", "ga_per90_365", "europe_minutes_365", "ga_pctile", "minutes_change", "seller_ppg", "height_cm", "is_winter", "season",
+         "years_left", "ea_overall", "ea_potential", "ea_defending", "ea_goalkeeping"]
 F_CAT = ["sub_position", "from_league"]
 GROUPS = {"age": "Age", "minutes": "Playing time", "prev_minutes": "Playing time", "g90": "Goals and assists", "a90": "Goals and assists",
           "prev_ga": "Goals and assists", "europe_minutes": "European football", "club_ppg": "Club strength", "club_gd": "Club strength",
-          "league_id": "League", "sub_position": "Position", "height_cm": "Height and foot", "foot": "Height and foot"}
+          "league_id": "League", "sub_position": "Position", "height_cm": "Height and foot", "foot": "Height and foot",
+          "ea_overall": "EA rating", "ea_defending": "EA rating", "ea_goalkeeping": "EA rating"}
 
 
 def con():
@@ -71,7 +73,7 @@ def boost(tr, X, y, season, rounds=None):
 
 def fee_model(out):
     c = con()
-    d = prep(c.execute("SELECT * FROM transfer_features WHERE in_model_sample ORDER BY transfer_id").df(), F_NUM, F_CAT)
+    d = prep(c.execute("SELECT * FROM transfer_features WHERE in_model_sample AND pre_value_eur IS NOT NULL ORDER BY transfer_id").df(), F_NUM, F_CAT)
     later = c.execute("SELECT transfer_id, later_value_eur FROM transfer_outcomes WHERE months = 12").df()
     d["ln_fee"], d["ln_val"] = np.log(d.fee_eur), np.log(d.pre_value_eur)
     tr, te = d[d.season < 2025], d[d.season == 2025]
@@ -91,6 +93,7 @@ def fee_model(out):
     for a, b in GroupKFold(5).split(d, groups=d.player_id):
         d.iloc[b, d.columns.get_loc("fair")] = boost(d.iloc[a], XV, "ln_fee", "season", rounds).predict(d.iloc[b][XV])
     d["over"] = d.ln_fee - d.fair
+    d = d[d.season >= 2021].copy()   # judge clubs on their recent record
     d = d.merge(later, on="transfer_id", how="left")
     # Shrink small samples toward the buyer's league average (empirical Bayes)
     d["league_over"] = d.groupby("to_league").over.transform("mean")
@@ -203,7 +206,7 @@ def player_model(out):
     m = boost(d[d.season < 2025], X, "y", "season")
     contrib = m.predict(now[X], pred_contrib=True)
     names = [GROUPS[x] for x in X]
-    order = ["Age", "Position", "League", "Club strength", "Playing time", "Goals and assists", "European football", "Height and foot"]
+    order = ["Age", "Position", "League", "Club strength", "Playing time", "Goals and assists", "European football", "EA rating", "Height and foot"]
     base = float(contrib[0, -1])
     grouped = np.column_stack([contrib[:, [i for i, n in enumerate(names) if n == g]].sum(axis=1) for g in order])
     # The league's price level is part of the "League" effect

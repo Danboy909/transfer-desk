@@ -50,7 +50,7 @@ WITH moves AS (
     SELECT t.player_id, t.transfer_date, t.from_club_name, t.to_club_name, p.date_of_birth AS dob,
            make_date(year(p.date_of_birth) + 21 + (month(p.date_of_birth) >= 7)::INT, 6, 30) AS cutoff,
            lead(t.transfer_date) OVER w AS next_date, row_number() OVER w AS n
-    FROM raw.transfers t JOIN players p USING (player_id)
+    FROM raw.transfer_log t JOIN players p USING (player_id)
     WHERE p.date_of_birth IS NOT NULL
     WINDOW w AS (PARTITION BY t.player_id ORDER BY t.transfer_date, (t.transfer_fee IS NULL))
 ), spells AS (
@@ -66,8 +66,44 @@ WITH moves AS (
 SELECT transfer_id, sum(days) AS days_known,
        coalesce(sum(days) FILTER (base_name IN (SELECT base_name FROM raw.english_clubs)), 0) AS days_english,
        -- 1000 days, not 1095: three seasons run August to May
-       CASE WHEN days_english >= 1000 THEN true WHEN days_known >= 1000 THEN false END AS is_homegrown
-FROM clipped GROUP BY transfer_id;
+       CASE WHEN days_english >= 1000 THEN true WHEN days_known >= 1000 THEN false END AS estimate,
+       -- The Premier League's own lists win where we have them. Status is settled at 21, so they
+       -- count for any deal after that age.
+       CASE WHEN any_value(date_diff('day', p.date_of_birth, t.transfer_date)) >= 21 * 365.25 THEN any_value(o.homegrown) END AS official,
+       coalesce(official, estimate) AS is_homegrown
+FROM clipped JOIN paid_transfers t USING (transfer_id) JOIN players p USING (player_id) LEFT JOIN official_homegrown o USING (player_id)
+GROUP BY transfer_id;
+
+-- The contract as it stood BEFORE the deal, never after. Two kinds of evidence:
+-- dated copies of our main source, from December 2022, then the yearly EA file, from 2014.
+-- A record only counts if it describes the contract with the selling club.
+CREATE TABLE contract_before_transfer AS
+WITH snap AS (
+    SELECT t.transfer_id, t.transfer_date, s.contract_end, s.snapshot
+    FROM paid_transfers t ASOF JOIN raw.contract_snapshots s ON s.player_id = t.player_id AND s.club_id = t.from_club_id AND s.snapshot < t.transfer_date
+    WHERE s.contract_end > t.transfer_date AND s.snapshot > t.transfer_date - 550
+), ea AS (
+    SELECT t.transfer_id, t.transfer_date, make_date(e.contract_year::INT, 6, 30) AS contract_end, e.as_of
+    FROM paid_transfers t JOIN ea_links l USING (player_id)
+    ASOF JOIN (FROM raw.ea_ratings WHERE contract_year IS NOT NULL) e ON e.ea_id = l.ea_id AND e.as_of < t.transfer_date
+    WHERE e.as_of > t.transfer_date - 400 AND make_date(e.contract_year::INT, 6, 30) > t.transfer_date
+      -- drop it if the player joined the selling club after that file was made
+      AND NOT EXISTS (FROM transfers j WHERE j.player_id = t.player_id AND j.to_club_id = t.from_club_id AND j.move_type <> 'loan_return'
+                      AND j.transfer_date > e.as_of AND j.transfer_date < t.transfer_date)
+)
+SELECT t.transfer_id, coalesce(s.contract_end, e.contract_end) AS contract_end,
+       date_diff('day', t.transfer_date, coalesce(s.contract_end, e.contract_end)) / 365.25 AS years_left,
+       CASE WHEN s.contract_end IS NOT NULL THEN 'dated snapshot' ELSE 'EA file' END AS contract_source,
+       date_diff('day', t.transfer_date, s.contract_end) / 365.25 AS years_left_snapshot, date_diff('day', t.transfer_date, e.contract_end) / 365.25 AS years_left_ea
+FROM paid_transfers t LEFT JOIN snap s USING (transfer_id) LEFT JOIN ea e USING (transfer_id)
+WHERE s.contract_end IS NOT NULL OR e.contract_end IS NOT NULL;
+
+-- EA's rating from the last edition published before the deal
+CREATE TABLE rating_before_transfer AS
+SELECT t.transfer_id, e.as_of, e.overall, e.potential, e.defending, e.gk
+FROM paid_transfers t JOIN ea_links l USING (player_id)
+ASOF JOIN raw.ea_ratings e ON e.ea_id = l.ea_id AND e.as_of < t.transfer_date
+WHERE e.as_of > t.transfer_date - 550;
 
 -- The analysis table: one row per PAID transfer into one of the 8 leagues.
 CREATE TABLE transfer_features AS
@@ -99,7 +135,8 @@ SELECT t.transfer_id, t.player_id, t.player_name, t.transfer_date, t.season, t.f
        coalesce(cur.league_id, prev.league_id) AS from_league, t.to_league,
        t.fee_eur, pv.value_eur AS pre_value_eur, pv.valued_on AS pre_value_date,
        t.age, t.position, t.sub_position, t.foot, t.height_cm, t.citizenship,
-       t.citizenship = 'England' AS is_english, h.is_homegrown,
+       t.citizenship = 'England' AS is_english, h.is_homegrown, h.official IS NOT NULL AS homegrown_is_official,
+       k.contract_end, k.years_left, k.contract_source, r.overall AS ea_overall, r.potential AS ea_potential, r.defending AS ea_defending, r.gk AS ea_goalkeeping, r.as_of AS ea_date,
        f.minutes_365, f.goals_365, f.assists_365, f.europe_minutes_365, f.last_game_used,
        90.0 * (f.goals_365 + f.assists_365) / nullif(f.minutes_365, 0) AS ga_per90_365,
        sp.ga_pctile, sp.minutes_change,
@@ -108,9 +145,8 @@ SELECT t.transfer_id, t.player_id, t.player_name, t.transfer_date, t.season, t.f
        -- Real playing data and a selling club in a covered top division.
        coalesce(f.minutes_365 >= 450 AND coalesce(cur.league_id, prev.league_id) IS NOT NULL
                 AND t.age IS NOT NULL AND t.position IS NOT NULL, false) AS has_full_data,
-       -- Main sample: 2021/22 on. The source has no history for players who stopped
-       -- before 2023, so earlier seasons over-represent long careers (see README).
-       has_full_data AND t.season >= 2021 AS in_model_sample
+       -- Main sample: from 2013/14, the first season with a full season of stats before it.
+       has_full_data AND t.season >= 2013 AS in_model_sample
 FROM paid t
 JOIN clubs fc ON fc.club_id = t.from_club_id JOIN clubs tc ON tc.club_id = t.to_club_id
 -- winter: the league they were in at the time; summer: the season just finished
@@ -120,10 +156,12 @@ LEFT JOIN form f USING (transfer_id)
 LEFT JOIN season_pct sp ON sp.player_id = t.player_id AND sp.season = t.form_season
 LEFT JOIN pre_value pv USING (transfer_id)
 LEFT JOIN homegrown h USING (transfer_id)
+LEFT JOIN contract_before_transfer k USING (transfer_id)
+LEFT JOIN rating_before_transfer r USING (transfer_id)
 LEFT JOIN league_strength ls ON ls.league_id = coalesce(cur.league_id, prev.league_id) AND ls.season = t.form_season;
 
 -- How much of each season's playing population has any transfer history?
 CREATE TABLE coverage AS
 SELECT season, league_id, count(DISTINCT player_id) AS regulars,
-       avg((player_id IN (SELECT player_id FROM raw.transfers))::INT) AS share_with_history
+       avg((player_id IN (SELECT player_id FROM raw.transfer_log))::INT) AS share_with_history
 FROM player_seasons JOIN leagues USING (league_id) WHERE tier <> 'Other' AND minutes >= 900 GROUP BY ALL;

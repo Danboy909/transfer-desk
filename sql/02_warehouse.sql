@@ -16,8 +16,8 @@ CREATE TABLE clubs (club_id BIGINT PRIMARY KEY, name TEXT NOT NULL);
 INSERT INTO clubs
 SELECT club_id, coalesce(max(name) FILTER (src = 1), max(name)) FROM (
     SELECT club_id, name, 1 AS src FROM raw.clubs
-    UNION ALL SELECT from_club_id, from_club_name, 2 FROM raw.transfers
-    UNION ALL SELECT to_club_id,   to_club_name,   2 FROM raw.transfers
+    UNION ALL SELECT from_club_id, from_club_name, 2 FROM raw.transfer_log
+    UNION ALL SELECT to_club_id,   to_club_name,   2 FROM raw.transfer_log
     UNION ALL SELECT home_club_id, home_club_name, 3 FROM raw.games
     UNION ALL SELECT away_club_id, away_club_name, 3 FROM raw.games
 ) WHERE club_id IS NOT NULL AND name IS NOT NULL
@@ -74,25 +74,27 @@ WHERE a.player_id IN (SELECT player_id FROM players)
 GROUP BY ALL;
 
 -- The source marks loans, loan returns and free transfers all as a fee of 0,
--- and undisclosed fees and internal promotions as NULL. A 0-fee move that is
--- reversed within ~2.5 years is treated as a loan.
+-- and undisclosed fees and internal promotions as NULL. The second log names loans
+-- outright. Without that label, a 0-fee move reversed within ~2.5 years is a loan.
+-- The second log writes undisclosed fees as 0 too, so those get their own type.
 CREATE TABLE transfers (
     transfer_id INT PRIMARY KEY, player_id BIGINT REFERENCES players,
     transfer_date DATE, season INT,
     from_club_id BIGINT REFERENCES clubs, to_club_id BIGINT REFERENCES clubs,
     fee_eur DOUBLE,
-    move_type TEXT CHECK (move_type IN ('paid','loan','loan_return','free','undisclosed_or_internal'))
+    move_type TEXT CHECK (move_type IN ('paid','loan','loan_return','free','undisclosed_or_internal','free_or_undisclosed')),
+    source TEXT
 );
 INSERT INTO transfers
 WITH d AS (
-    SELECT *, 2000 + left(transfer_season, 2)::INT AS season FROM raw.transfers
-    WHERE transfer_date <= DATE '2026-07-06' AND player_id IN (SELECT player_id FROM players)
-    QUALIFY row_number() OVER (PARTITION BY player_id, transfer_date, from_club_id, to_club_id
-                               ORDER BY transfer_fee DESC NULLS LAST) = 1
+    FROM raw.transfer_log WHERE transfer_date <= DATE '2026-07-06' AND player_id IN (SELECT player_id FROM players)
+    AND from_club_id IN (SELECT club_id FROM clubs) AND to_club_id IN (SELECT club_id FROM clubs)
 ), zero AS (SELECT * FROM d WHERE transfer_fee = 0)
 SELECT row_number() OVER (ORDER BY transfer_date, player_id, from_club_id, to_club_id), player_id, transfer_date, season,
        from_club_id, to_club_id, transfer_fee,
        CASE WHEN transfer_fee > 0 THEN 'paid'
+            WHEN kind = 'Loan' THEN 'loan'
+            WHEN kind = 'Return from loan' THEN 'loan_return'
             WHEN transfer_fee IS NULL THEN 'undisclosed_or_internal'
             WHEN EXISTS (FROM zero r WHERE r.player_id = d.player_id AND r.from_club_id = d.to_club_id
                          AND r.to_club_id = d.from_club_id
@@ -100,5 +102,6 @@ SELECT row_number() OVER (ORDER BY transfer_date, player_id, from_club_id, to_cl
             WHEN EXISTS (FROM zero r WHERE r.player_id = d.player_id AND r.from_club_id = d.to_club_id
                          AND r.to_club_id = d.from_club_id
                          AND r.transfer_date < d.transfer_date AND r.transfer_date >= d.transfer_date - 900) THEN 'loan_return'
-            ELSE 'free' END
+            WHEN source = 'extra' AND to_club_id NOT IN (123, 515) THEN 'free_or_undisclosed'   -- 123 retired, 515 without a club
+            ELSE 'free' END, source
 FROM d;

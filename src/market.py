@@ -97,6 +97,35 @@ def trading(c):
     return sorted(out, key=lambda r: -r["multiple"]), {k: {"signings": int(r.n), "multiple": round(r.back / r.cost, 2)} for k, r in lg.iterrows()}, d.status.value_counts().to_dict()
 
 
+def cash_back(c):
+    """Real money returned per EUR 1 spent, signings 2013/14 to 2020/21. No Transfermarkt prices involved."""
+    d = c.execute("SELECT * FROM signing_cash").df()
+    gone, rng, out = d[d.status != "still there or unknown"], np.random.default_rng(7), {}
+    for k, g in gone.groupby("league_id"):
+        club = g.groupby("club_id")[["cost", "cash_back"]].sum().to_numpy()   # resample whole clubs: their deals are related
+        boot = [(lambda x: x[:, 1].sum() / x[:, 0].sum())(club[rng.integers(0, len(club), len(club))]) for _ in range(2000)]
+        out[k] = {"signings": len(g), "cost_m": round(g.cost.sum() / 1e6), "back_m": round(g.cash_back.sum() / 1e6), "per_euro": round(g.cash_back.sum() / g.cost.sum(), 2),
+                  "lo": round(float(np.quantile(boot, .025)), 2), "hi": round(float(np.quantile(boot, .975)), 2),
+                  "sold_pct": round(100 * float((g.status == "sold").mean()), 1), "made_profit_pct": round(100 * float((g.cash_back > g.cost).mean()), 1)}
+    young = {}
+    for label, (a, b) in {"under 21": (0, 21), "21 to 23": (21, 24), "24 to 26": (24, 27), "27 to 29": (27, 30), "30 or older": (30, 50)}.items():
+        g = gone[(gone.age >= a) & (gone.age < b)]
+        young[label] = {"signings": len(g), "per_euro": round(g.cash_back.sum() / g.cost.sum(), 2), "sold_pct": round(100 * float((g.status == "sold").mean()), 1)}
+    return {"by_league": out, "by_age": young, "still_there_or_unknown_pct": round(100 * float((d.status == "still there or unknown").mean()), 1), "signings": len(gone)}
+
+
+def tm_follows_fee(c):
+    """After a deal, how far does Transfermarkt's price move toward the fee that was paid?"""
+    d = c.execute("""SELECT f.to_club_id, f.season, f.age, f.fee_eur, f.pre_value_eur, v.value_eur AS after, v.valued_on - f.transfer_date AS wait
+                     FROM transfer_features f ASOF JOIN valuations v ON v.player_id = f.player_id AND v.valued_on > f.transfer_date
+                     WHERE f.pre_value_eur IS NOT NULL AND f.age IS NOT NULL""").df()
+    d = d[d.wait <= 200]
+    d["jump"], d["over"] = np.log(d.after / d.pre_value_eur), np.log(d.fee_eur / d.pre_value_eur)
+    m = fit("jump ~ over + age + C(season)", d)
+    lo, hi = m.conf_int().loc["over"]
+    return {"deals": len(d), "share_of_gap_closed_pct": round(100 * m.params["over"], 1), "lo": round(100 * lo, 1), "hi": round(100 * hi, 1)}
+
+
 def step_up():
     d = load()
     f = d[d.from_league.isin(["NL1", "PO1", "BE1"])].copy()
@@ -117,11 +146,12 @@ if __name__ == "__main__":
     c = con()
     clubs, leagues, status = trading(c)
     flows = c.execute("SELECT * FROM league_flows ORDER BY eur DESC").df()
-    out = {"price_check": price_check(c), "resale_check": resale_check(c), "fund": fund(c), "trading_by_league": leagues, "trading_status": status, "trading": clubs, "step_up": step_up(),
+    out = {"cash_back": cash_back(c), "tm_follows_fee": tm_follows_fee(c), "price_check": price_check(c), "resale_check": resale_check(c), "fund": fund(c), "trading_by_league": leagues, "trading_status": status, "trading": clubs, "step_up": step_up(),
            "flows": [{"from": r.from_league, "to": r.to_league, "deals": int(r.deals), "eur_m": round(r.eur / 1e6, 1)} for r in flows.itertuples()]}
     (ROOT / "results" / "market.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     f = out["fund"]
     print("fund: picks", f["avg_model_pct"], "pool", f["avg_pool_pct"], "beats random", f["beats_random_overall_pct"], f["sensitivity"])
     for y in f["years"]:
         print({k: v for k, v in y.items() if k != "picks"})
+    print(json.dumps(out["cash_back"]), out["tm_follows_fee"], out["trading_by_league"], out["trading_status"], sep="\n")
     print(out["price_check"], out["resale_check"], out["step_up"], sep="\n")

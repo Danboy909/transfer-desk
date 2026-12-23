@@ -1,9 +1,11 @@
 """Stage 2: test the three questions with regressions on ln(fee).
 
-Main specification, fixed before results were seen:
+Main specification:
   ln(fee) ~ age spline x position + ln(minutes) + goals+assists per 90 x position
           + European minutes + selling club points per game + selling league
-          + season + winter window
+          + season + winter window + years left on the contract
+Everything but the contract was fixed before any result was seen. The contract was added
+in a later rebuild, once a source for it was found; results without it are reported too.
 Standard errors are clustered by buying club, because one club's deals are not
 independent of each other. A coefficient b on ln(fee) means a (exp(b) - 1) x 100% change.
 """
@@ -14,13 +16,17 @@ import duckdb
 import numpy as np
 import pandas as pd
 import patsy
+import statsmodels.api as sm
 import statsmodels.formula.api as smf
 
 ROOT = Path(__file__).resolve().parent.parent
 # Goalkeepers have no meaningful goal output, so output slopes exist for outfielders only.
 AGE = "cr(age, df=3, constraints='center') * C(position)"
-BASE = (AGE + " + ln_min + ga_att + ga_mid + ga_def + europe_k "
+PLAIN = (AGE + " + ln_min + ga_att + ga_mid + ga_def + europe_k "
         "+ seller_ppg + ppg_missing + C(from_league) + C(season) + winter")
+CONTRACT = "C(contract, Treatment('final year'))"
+BASE = f"{PLAIN} + {CONTRACT}"
+BIG4 = ["ES1", "IT1", "L1", "FR1"]
 
 
 def load(where="in_model_sample"):
@@ -33,7 +39,9 @@ def load(where="in_model_sample"):
     d["seller_ppg"] = d.seller_ppg.astype(float).fillna(d.seller_ppg.median())
     for col, pos in [("ga_att", "Attack"), ("ga_mid", "Midfield"), ("ga_def", "Defender")]:
         d[col] = d.ga_per90_365.where(d.position == pos, 0.0).astype(float)
-    d["homegrown"], d["english"] = (d.is_homegrown == True).astype(int), d.is_english.astype(int)  # noqa: E712
+    # 1.05 years, not 1: a deal on 28 June is still a deal for a player with a year left
+    d["contract"] = pd.cut(d.years_left, [0, 1.05, 2.05, 3.05, 12], labels=["final year", "1 to 2", "2 to 3", "over 3"]).astype(object).where(d.years_left.notna(), "unknown")
+    d["homegrown"], d["english"] = (d.is_homegrown == True).fillna(False).astype(int), d.is_english.fillna(False).astype(int)  # noqa: E712
     return d
 
 
@@ -56,12 +64,22 @@ def q1(d, out):
         "raw gap": (f"ln_fee ~ {lg}", d),
         "main: same fundamentals": (f"ln_fee ~ {BASE} + {lg}", d),
         "same prior market value too": (f"ln_fee ~ {BASE} + ln_val + {lg}", d),
-        "2022/23 onwards only": (f"ln_fee ~ {BASE} + {lg}", d[d.season >= 2022]),
+        "contract not included": (f"ln_fee ~ {PLAIN} + {lg}", d),
+        "known contracts only": (f"ln_fee ~ {BASE} + {lg}", d[d.contract != "unknown"]),
+        "same EA rating and potential too": (f"ln_fee ~ {BASE} + ea_overall + ea_potential + {lg}", d[d.ea_potential.notna()]),
+        "2021/22 onwards only": (f"ln_fee ~ {BASE} + {lg}", d[d.season >= 2021]),
         "without the 5% biggest deals": (f"ln_fee ~ {BASE} + {lg}", d[d.fee_eur < d.fee_eur.quantile(.95)]),
         "without Real, Barca, Atletico": (f"ln_fee ~ {BASE} + {lg}", d[~d.to_club_id.isin([418, 131, 13])]),
         "bought from other leagues only": (f"ln_fee ~ {BASE} + {lg}", d[~d.from_league.isin(["GB1", "ES1"])]),
     }
     out["q1_spain_vs_england"] = {k: pct(fit(f, x), es) for k, (f, x) in checks.items()}
+    out["q1_same_player"] = same_player()
+    # Has the gap grown? The other four big leagues together against England, in four periods.
+    out["q1_big4_gap_by_period"] = []
+    for a, b in [(2013, 2015), (2016, 2018), (2019, 2021), (2022, 2025)]:
+        x = d[d.season.between(a, b)].assign(buyer=lambda z: np.where(z.to_league.isin(BIG4), "big4", z.to_league))
+        r = pct(fit(f"ln_fee ~ {BASE} + C(buyer, Treatment('GB1'))", x), "C(buyer, Treatment('GB1'))[T.big4]")
+        out["q1_big4_gap_by_period"].append({"from": a, "to": b, **r})
 
     con = duckdb.connect(str(ROOT / "data" / "transfers.duckdb"), read_only=True)
     o = con.execute("SELECT transfer_id, months, later_value_eur FROM transfer_outcomes").df()
@@ -82,6 +100,54 @@ def q1(d, out):
         out["q1_value_kept"][str(months)] = r
 
 
+def same_player():
+    """Compare a player only with himself: what did different leagues pay for the same man?
+
+    Uses everyone bought at least twice. Subtracting each player's own average removes
+    anything fixed about him, seen or unseen. Age, season and contract are still controlled for.
+    """
+    d = load("season >= 2013 AND age IS NOT NULL")
+    d = d[d.groupby("player_id").fee_eur.transform("size") > 1]
+    who = pd.factorize(d.player_id)[0]
+    out = {"players": int(who.max() + 1), "deals": len(d)}
+    for name, extra in {"same player": "", "same player, same market value": " + ln_val"}.items():
+        X = patsy.dmatrix(f"cr(age, df=3) + C(season) + {CONTRACT} + winter + C(to_league, Treatment('GB1')){extra}", d, return_type="dataframe")
+        X = X - X.groupby(who).transform("mean")
+        y = d.ln_fee - d.ln_fee.groupby(who).transform("mean")
+        X = X.loc[:, X.std() > 1e-9]
+        X = X.drop(columns=[c for c in X if c.startswith("cr(age") and c.endswith("[2]")])   # the age terms sum to one
+        m = sm.OLS(y, X).fit(cov_type="cluster", cov_kwds={"groups": who})
+        scale = np.sqrt((len(d) - X.shape[1]) / (len(d) - X.shape[1] - who.max() - 1))   # degrees of freedom used by the player averages
+        f = lambda b: round(100 * (np.exp(b) - 1), 1)
+        out[name] = {}
+        for k in BIG4:
+            t = f"C(to_league, Treatment('GB1'))[T.{k}]"
+            out[name][k] = {"pct": f(m.params[t]), "lo": f(m.params[t] - 1.96 * scale * m.bse[t]), "hi": f(m.params[t] + 1.96 * scale * m.bse[t])}
+    return out
+
+
+def contract(d, out):
+    """What does each extra year of contract add to the fee?"""
+    k = d[d.contract != "unknown"]
+    out["contract_share_known"] = round(float((d.contract != "unknown").mean()), 3)
+    out["contract_effect"] = {}
+    for name, extra in {"same fundamentals": "", "same prior market value too": " + ln_val"}.items():
+        m = fit(f"ln_fee ~ {BASE} + C(to_league){extra}", k)
+        out["contract_effect"][name] = {c: {**pct(m, f"{CONTRACT}[T.{c}]"), "deals": int((k.contract == c).sum())} for c in ["1 to 2", "2 to 3", "over 3"]}
+    a, b = fit(f"ln_fee ~ {PLAIN} + C(to_league)", k), fit(f"ln_fee ~ {BASE} + C(to_league)", k)
+    out["contract_r2"] = {"without": round(a.rsquared, 3), "with": round(b.rsquared, 3)}
+
+
+def ratings(d, out):
+    """How much do EA's ratings add for each position? Share of fee differences explained (adjusted)."""
+    k, out["rating_r2_by_position"] = d[d.ea_potential.notna()], {}
+    basic = "cr(age, df=3) + ln_min + ga_per90_365 + europe_k + seller_ppg + ppg_missing + C(to_league) + C(season) + winter + C(contract)"
+    for pos in ["Attack", "Midfield", "Defender", "Goalkeeper"]:
+        x = k[(k.position == pos)]
+        out["rating_r2_by_position"][pos] = {"n": len(x), "without": round(smf.ols(f"ln_fee ~ {basic}", x).fit().rsquared_adj, 3),
+                                             "with": round(smf.ols(f"ln_fee ~ {basic} + ea_overall + ea_potential", x).fit().rsquared_adj, 3)}
+
+
 def q2(d, out):
     m = fit(f"ln_fee ~ {BASE} + C(to_league)", d)
     flat = fit(f"ln_fee ~ {BASE.replace(AGE, 'C(position)')} + C(to_league)", d)
@@ -92,6 +158,7 @@ def q2(d, out):
         g = pd.DataFrame({"age": ages, "position": pos})
         for c in ["ln_min", "ga_att", "ga_mid", "ga_def", "europe_k", "seller_ppg"]:
             g[c] = ref[c].median()
+        g["contract"] = "1 to 2"
         g["ppg_missing"], g["winter"], g["season"], g["from_league"], g["to_league"] = 0, 0, 2024, "FR1", "GB1"
         # index to the fee at 24 for the same player profile; CI is for the difference from age 24
         X = np.asarray(patsy.build_design_matrices([m.model.data.model_spec], g)[0])
@@ -114,16 +181,17 @@ def q2(d, out):
 
 def q3(d, out):
     pl = d[d.to_league == "GB1"].copy()
-    long = load("has_full_data AND season >= 2016 AND to_league = 'GB1'")
     b = BASE.replace("C(from_league)", "from_pl + C(from_group)")
-    for x in (pl, long):   # few deals per league once we only look at PL buyers
+    for x in (pl,):   # few deals per league once we only look at PL buyers
         x["from_pl"] = (x.from_league == "GB1").astype(int)
         x["from_group"] = np.where(x.from_league.isin(["ES1", "IT1", "L1", "FR1", "GB1"]), "big5", "other")
     checks = {
         "raw gap": ("ln_fee ~ homegrown", pl), "main: same fundamentals": (f"ln_fee ~ {b} + homegrown", pl),
         "same prior market value too": (f"ln_fee ~ {b} + ln_val + homegrown", pl),
         "sold by another PL club only": (f"ln_fee ~ {b.replace('ppg_missing + from_pl + C(from_group) + ', '')} + homegrown", pl[pl.from_pl == 1]),
-        "2016/17 onwards (biased sample)": (f"ln_fee ~ {b} + homegrown", long),
+        "contract not included": (f"ln_fee ~ {b.replace(' + ' + CONTRACT, '')} + homegrown", pl),
+        "official lists only": (f"ln_fee ~ {b} + homegrown", pl[pl.homegrown_is_official]),
+        "2021/22 onwards only": (f"ln_fee ~ {b} + homegrown", pl[pl.season >= 2021]),
     }
     out["q3_homegrown"] = {k: pct(fit(f, x), "homegrown") for k, (f, x) in checks.items()}
     out["q3_english_passport"] = {"main: same fundamentals": pct(fit(f"ln_fee ~ {b} + english", pl), "english"),
@@ -135,8 +203,12 @@ def q3(d, out):
 
 if __name__ == "__main__":
     d, out = load(), {}
-    q1(d, out); q2(d, out); q3(d, out)
+    out["deals"], out["first_season"] = len(d), int(d.season.min())
+    q1(d, out); q2(d, out); q3(d, out); contract(d, out); ratings(d, out)
     (ROOT / "results" / "econometrics.json").write_text(json.dumps(out, indent=1))
+    print({k: out[k] for k in ["deals", "q1_same_player", "q1_big4_gap_by_period", "contract_share_known", "contract_effect", "contract_r2", "rating_r2_by_position", "q2_r2", "q3_counts", "q3_smallest_detectable_premium_pct"]})
+    print(out["q1_main_all_leagues_vs_pl"])
+    print({k: v if not isinstance(v, dict) or "n" not in v else (v["n"], v.get("median_value_per_euro")) for k, v in out["q1_value_kept"]["12"].items()})
     for k in ["q1_spain_vs_england", "q3_homegrown"]:
         print(k)
         for name, r in out[k].items():

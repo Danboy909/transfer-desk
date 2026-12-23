@@ -9,6 +9,8 @@ import urllib.request
 
 import duckdb
 
+import sources
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
 TABLES = ["players", "clubs", "competitions", "games", "appearances", "player_valuations", "transfers"]
@@ -49,4 +51,5 @@ def build() -> None:
 
 if __name__ == "__main__":
     download()
+    sources.main()
     build()
