@@ -11,7 +11,7 @@
 ```bash
 .venv/bin/python src/live_january.py find     # moves on Wikipedia by players with a forecast
 .venv/bin/python src/live_january.py add --player ID --buyer CLUB --league GB1 --fee 25 --currency GBP --date 2027-01-08 --source https://...
-.venv/bin/python src/live_january.py build && .venv/bin/python src/export_site.py
+scripts/publish_january.sh                       # score, test, commit, publish
 ```
 
 `find` spotted 32 of last January's 35 counted deals in the leagues Wikipedia covered. Portugal has no list and Spain may not get one, so those need checking in the news.
