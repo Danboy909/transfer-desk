@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transfer Desk</title>
+<meta name="description" content="What footballers are worth, and which clubs overpay: 1,936 transfers across eight European leagues.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top">Transfer Desk</a>
+  <nav aria-label="Sections">
+    <a href="#findings">Findings</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="pitch">
+  <div class="wrap">
+    <h1 id="headline"></h1>
+    <p class="lede">What the typical signing was worth one year later, per €1 of transfer fee. The halfway line is break-even.</p>
+    <div id="c-pitch" class="chart" role="img" aria-label="Value one year later per euro spent, by buying league"></div>
+    <p class="note" id="pitch-note"></p>
+  </div>
+</section>
+
+<section id="findings" class="wrap">
+  <article class="finding">
+    <div class="say">
+      <h2>England overpays. Spain isn’t special.</h2>
+      <p id="q1-text"></p>
+      <p id="q1-text2"></p>
+    </div>
+    <figure>
+      <figcaption>Fee paid for a comparable player, against a Premier League buyer</figcaption>
+      <div id="c-q1" class="chart"></div>
+      <p class="note">Dots are estimates and lines are 95% confidence intervals. Same age, position, form, selling league and season.</p>
+    </figure>
+  </article>
+
+  <article class="finding">
+    <div class="say">
+      <h2>You pay most for youth, and value starts falling at 27.</h2>
+      <p id="q2-text"></p>
+      <p id="q2-text2"></p>
+    </div>
+    <div>
+      <figure>
+        <figcaption>Fee for the same performance at each age (age 24 = 100)</figcaption>
+        <div class="seg" id="pos-toggle" role="group" aria-label="Position"></div>
+        <div id="c-q2" class="chart"></div>
+        <p class="note">Shading is the 95% confidence interval.</p>
+      </figure>
+      <figure>
+        <figcaption>Typical change in market value over the next year, by age</figcaption>
+        <div id="c-q2b" class="chart"></div>
+        <p class="note" id="q2b-note"></p>
+      </figure>
+    </div>
+  </article>
+
+  <article class="finding">
+    <div class="say">
+      <h2>No sign of a homegrown premium once players are comparable.</h2>
+      <p id="q3-text"></p>
+      <p id="q3-text2"></p>
+    </div>
+    <figure>
+      <figcaption>Extra fee Premier League clubs pay for homegrown players</figcaption>
+      <div id="c-q3" class="chart"></div>
+      <p class="note">Lines that cross zero mean the data can’t tell the premium from nothing.</p>
+    </figure>
+  </article>
+</section>
+
+<section id="january" class="forecast">
+  <div class="wrap">
+    <h2>Forecasts for January 2027, made before the window opened</h2>
+    <p class="intro" id="jan-text"></p>
+    <div class="scroll"><table id="t-jan"><thead><tr><th>Player</th><th>Linked with</th><th class="n">Forecast fee</th><th class="n">80% range</th><th class="n">June price</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="jan-note"></p>
+  </div>
+</section>
+
+<section id="players" class="tint">
+  <div class="wrap">
+    <h2>Find players the model rates above their price</h2>
+    <p class="intro" id="screen-text"></p>
+    <form class="filters" id="filters">
+      <label class="grow">Player or club<input type="search" id="f-q" autocomplete="off"></label>
+      <label>League<select id="f-league"></select></label>
+      <label>Position<select id="f-pos"><option value="">All</option><option>Attack</option><option>Midfield</option><option>Defender</option><option>Goalkeeper</option></select></label>
+      <label>Oldest age<input type="number" id="f-age" min="16" max="45" value="23"></label>
+      <label>Price from (€m)<input type="number" id="f-min" min="0" step="0.5" value="3"></label>
+      <label>Price to (€m)<input type="number" id="f-max" min="0" step="1" value="30"></label>
+      <label>Sort by<select id="f-sort"><option value="gap">Biggest gap</option><option value="value">Highest price</option><option value="age">Youngest</option></select></label>
+      <label class="check"><input type="checkbox" id="f-contract" checked>Contract runs past June 2027</label>
+    </form>
+    <div class="desk">
+      <div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="scroll"><table id="t-players"><thead><tr><th>Player</th><th class="n">Age</th><th class="n">Price</th><th class="n">Model</th><th class="n">Gap</th></tr></thead><tbody></tbody></table></div>
+        <button type="button" id="more">Show 25 more</button>
+      </div>
+      <aside id="dossier" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<section id="clubs" class="wrap">
+  <h2>Which clubs pay over the odds?</h2>
+  <p class="intro" id="club-text"></p>
+  <form class="filters"><label>League<select id="c-league"></select></label></form>
+  <div id="c-clubs" class="chart"></div>
+  <p class="note">Clubs with at least 8 paid signings since 2021/22. Small samples are pulled toward their league’s average, and lines are 95% ranges.</p>
+</section>
+
+<section id="method" class="tint">
+  <div class="wrap method">
+    <h2>How it works, and where it falls short</h2>
+    <div class="cols">
+      <div>
+        <h3>Tested on a season it never saw</h3>
+        <p>Trained on earlier seasons, then tested on 2025/26. “Typical error” is the median miss.</p>
+        <div class="scroll"><table id="t-acc"><thead><tr><th>Predicting</th><th class="n">Typical error</th><th class="n">Within 25%</th></tr></thead><tbody></tbody></table></div>
+        <p id="acc-text"></p>
+      </div>
+      <div>
+        <h3>Known limits</h3>
+        <ul id="limits"></ul>
+      </div>
+    </div>
+    <p class="note">Data: <a href="https://github.com/dcaribou/transfermarkt-datasets">transfermarkt-datasets</a>, frozen July 2026. Market values are Transfermarkt estimates, not sale prices. Players are shown at the club they played most for in 2025/26.</p>
+  </div>
+</section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
