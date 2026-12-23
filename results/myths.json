@@ -1,0 +1,152 @@
+{
+ "deals": 4576,
+ "myths": [
+  {
+   "id": "sold_star",
+   "saying": "Sell a star and everyone raises their price",
+   "pct": 12.2,
+   "lo": 6.4,
+   "hi": 18.2,
+   "p": 0.0,
+   "n": 4576,
+   "deals": 857,
+   "detectable_pct": 7.8,
+   "p_corrected": 0.0002
+  },
+  {
+   "id": "replaces_star",
+   "saying": "Replacing the star you just sold costs extra",
+   "pct": 1.3,
+   "lo": -6.0,
+   "hi": 9.2,
+   "p": 0.7344,
+   "n": 4576,
+   "deals": 402,
+   "detectable_pct": 11.3,
+   "p_corrected": 1.0
+  },
+  {
+   "id": "deadline",
+   "saying": "Leave it to deadline week and you overpay",
+   "pct": 0.7,
+   "lo": -4.1,
+   "hi": 5.9,
+   "p": 0.7692,
+   "n": 4576,
+   "deals": 915,
+   "detectable_pct": 7.3,
+   "p_corrected": 1.0
+  },
+  {
+   "id": "january",
+   "saying": "January is a seller\u2019s market",
+   "pct": -3.2,
+   "lo": -11.0,
+   "hi": 5.2,
+   "p": 0.4421,
+   "n": 4576,
+   "deals": 692,
+   "detectable_pct": 12.7,
+   "p_corrected": 1.0
+  },
+  {
+   "id": "hot",
+   "saying": "Clubs overpay for a hot streak",
+   "pct": 12.9,
+   "lo": 3.8,
+   "hi": 22.8,
+   "p": 0.0046,
+   "n": 2852,
+   "deals": 283,
+   "detectable_pct": 12.7,
+   "p_corrected": 0.0319
+  },
+  {
+   "id": "rival",
+   "saying": "Buying from a league rival costs more",
+   "pct": -1.0,
+   "lo": -5.6,
+   "hi": 4.0,
+   "p": 0.6968,
+   "n": 4576,
+   "deals": 2023,
+   "detectable_pct": 7.2,
+   "p_corrected": 1.0
+  },
+  {
+   "id": "brazilian",
+   "saying": "Clubs pay extra for Brazilians",
+   "pct": 14.9,
+   "lo": 6.5,
+   "hi": 23.9,
+   "p": 0.0004,
+   "n": 4576,
+   "deals": 218,
+   "detectable_pct": 11.5,
+   "p_corrected": 0.0028
+  },
+  {
+   "id": "left_footed",
+   "saying": "Left-footers cost more",
+   "pct": -0.3,
+   "lo": -4.8,
+   "hi": 4.4,
+   "p": 0.8951,
+   "n": 4576,
+   "deals": 1203,
+   "detectable_pct": 6.8,
+   "p_corrected": 1.0
+  },
+  {
+   "id": "english",
+   "saying": "English clubs pay extra for English players",
+   "pct": -0.5,
+   "lo": -9.8,
+   "hi": 9.9,
+   "p": 0.9266,
+   "n": 987,
+   "deals": 133,
+   "detectable_pct": 15.2,
+   "p_corrected": 1.0
+  }
+ ],
+ "placebo_sells_later": {
+  "pct": 5.0,
+  "lo": 0.2,
+  "hi": 10.0,
+  "p": 0.0419,
+  "n": 4576,
+  "deals": 951,
+  "p_difference": 0.032
+ },
+ "checks": {
+  "argentines": {
+   "pct": 14.3,
+   "lo": 3.7,
+   "hi": 25.9,
+   "p": 0.007,
+   "n": 4576
+  },
+  "brazilians_over_5m": {
+   "pct": 4.5,
+   "lo": -3.4,
+   "hi": 13.0,
+   "p": 0.2705,
+   "n": 2403
+  },
+  "january_known_contracts": {
+   "pct": -5.0,
+   "lo": -12.8,
+   "hi": 3.5,
+   "p": 0.24,
+   "n": 3124
+  },
+  "hot_known_contracts": {
+   "pct": 10.3,
+   "lo": -1.6,
+   "hi": 23.7,
+   "p": 0.0928,
+   "n": 1953
+  }
+ }
+}

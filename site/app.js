@@ -1,5 +1,5 @@
 "use strict";
-const { econ, models, clubs, players, january, market } = window.DATA;
+const { econ, models, clubs, players, january, market, myths } = window.DATA;
 const LEAGUE = { GB1: "Premier League", ES1: "La Liga", IT1: "Serie A", L1: "Bundesliga", FR1: "Ligue 1", NL1: "Eredivisie", PO1: "Liga Portugal", BE1: "Belgian Pro League" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -221,6 +221,29 @@ const drawFlow = chart("#c-flow", (w) => {
 });
 $("#m-league").addEventListener("change", drawFlow);
 
+/* ---------- myths ---------- */
+const MY = Object.fromEntries(myths.myths.map((r) => [r.id, r])), mc = myths.checks, ab = (r) => Math.abs(r.pct).toFixed(0), real = (r) => r.p_corrected < 0.05, size = (r) => `An effect of about ${Math.round(r.detectable_pct)}% or more would have shown up.`;
+const verdict = (r) => (!real(r) ? "No sign of it" : r.pct < 0 ? "The opposite" : r.id === "sold_star" ? "Half true" : r.id === "hot" && mc.hot_known_contracts.lo < 0 ? "Maybe" : "Looks true");
+const NOTE = {
+  sold_star: `Clubs pay ${ab(MY.sold_star)}% more in the 75 days after a €20m+ sale. But they also pay ${ab(myths.placebo_sells_later)}% more in the 75 days before one, so it may be a club in the middle of a big rebuild rather than sellers smelling cash.`,
+  replaces_star: `Buying in the same position as the star you sold adds nothing on top. ${size(MY.replaces_star)}`,
+  deadline: `The ${MY.deadline.deals.toLocaleString("en")} deals done in deadline week cost the same as any others. ${size(MY.deadline)}`,
+  january: `${real(MY.january) ? `January fees are ${ab(MY.january)}% lower` : `The gap is ${sgn(MY.january.pct)}, well within chance`}. January fees do look low at first, but mostly because those players have about six months less left on their contracts.`,
+  hot: `Scoring at twice your usual rate over the last eight games comes with a ${ab(MY.hot)}% higher fee${real(MY.hot) ? (mc.hot_known_contracts.lo < 0 ? ". The evidence is thinner than for the others: using only deals with a known contract, it could be luck." : ".") : ", but once you allow for testing nine myths at once, that could be luck."}`,
+  rival: `Clubs pay their league rivals the going rate. ${size(MY.rival)}`,
+  brazilian: `${real(MY.brazilian) ? `They pay ${ab(MY.brazilian)}% more` : `The gap is ${ab(MY.brazilian)}%, which could be chance`}. Argentines show the same (${sgn(mc.argentines.pct)}), and it shrinks to ${sgn(mc.brazilians_over_5m.pct)} for players worth over €5m.`,
+  left_footed: `Right-footers with the same position and market value cost the same. ${size(MY.left_footed)}`,
+  english: `Not once you compare players with the same market value. ${size(MY.english)}`,
+};
+$("#myth-head").textContent = `Nine things people say about transfers. ${["None", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "All"][myths.myths.filter((r) => verdict(r) === "No sign of it").length]} don’t hold up.`;
+$("#myth-n").textContent = myths.deals.toLocaleString("en");
+$("#myth-list").innerHTML = [...myths.myths].sort((a, b) => real(b) - real(a) || Math.abs(b.pct) - Math.abs(a.pct)).map((r) => `<li><div><h3>${esc(r.saying)}</h3><p>${esc(NOTE[r.id])}</p></div><div class="myth-r"><b class="${real(r) ? (r.pct > 0 ? "yes" : "opp") : "no"}">${verdict(r)}</b><div class="chart" id="my-${r.id}"></div></div></li>`).join("");
+myths.myths.forEach((r) => chart(`#my-${r.id}`, (w) => {
+  const x = (v) => 8 + ((v + 30) / 60) * (w - 74), col = real(r) ? (r.pct > 0 ? C.up : C.down) : C.soft, cl = (v) => Math.max(-30, Math.min(30, v));
+  return svg(w, 44, L(x(-30), 20, x(30), 20) + L(x(0), 6, x(0), 34, { stroke: C.soft, w: 1.5 }) + L(x(cl(r.lo)), 20, x(cl(r.hi)), 20, { stroke: col, w: 3, cap: "round" }) + `<circle cx="${x(cl(r.pct))}" cy="20" r="7" fill="${col}" stroke="#fff" stroke-width="2"/>` + T(w, 20, Math.abs(r.pct) < 0.5 ? "0%" : sgn(r.pct), { anchor: "end", weight: 700, size: 16 })
+    + hit(0, 0, w, 44, `<b>${esc(r.saying)}</b><br>${sgn(r.pct, 1)} (${sgn(r.lo, 1)} to ${sgn(r.hi, 1)})<br>${r.deals.toLocaleString("en")} deals<br>p = ${r.p_corrected < 0.001 ? "under 0.001" : r.p_corrected.toFixed(3)} after correction`));
+}));
+
 /* ---------- fund ---------- */
 const F = market.fund, rc = market.resale_check, beat = F.years.filter((y) => y.model_pct > y.pool_pct).length;
 $("#fund-text").textContent = `Every summer, buy the 20 players under 24 that the model rates furthest above their price (€2m to €30m), put equal money in each, and check back a year later. The picks gained ${F.avg_model_pct.toFixed(0)}% a year on average, against ${F.avg_pool_pct.toFixed(0)}% for all similar players, and did better in ${beat} of ${F.years.length} years. Each year’s picks use only what was known that June.`;
@@ -230,7 +253,7 @@ chart("#c-fund", (w) => {
   let s = (w < 480 ? [0, 50, 100] : [0, 25, 50, 75, 100]).map((t) => L(x(t), 0, x(t), h - 26, { stroke: t ? C.grid : C.soft }) + T(x(t), h - 10, t ? sgn(t) : "0%", { size: 12.5, fill: C.soft, anchor: "middle" })).join("");
   Y.forEach((r, i) => {
     const y = i * row + row / 2;
-    s += T(0, y, r.bought, { weight: 600 }) + `<rect x="${x(r.random_p5)}" y="${y - 9}" width="${x(r.random_p95) - x(r.random_p5)}" height="18" rx="4" fill="#dfe6e1"/>` + L(x(r.pool_pct), y - 13, x(r.pool_pct), y + 13, { stroke: C.ink, w: 2.5 });
+    s += T(0, y, r.bought, { weight: 600 }) + `<rect x="${x(r.random_p5)}" y="${y - 9}" width="${x(r.random_p95) - x(r.random_p5)}" height="18" rx="4" fill="#c9d5cd"/>` + L(x(r.pool_pct), y - 13, x(r.pool_pct), y + 13, { stroke: C.ink, w: 2.5 });
     s += `<circle cx="${x(r.model_pct)}" cy="${y}" r="7" fill="${C.up}" stroke="#fff" stroke-width="2"/>` + T(w, y, sgn(r.model_pct), { anchor: "end", weight: 600 });
     s += hit(0, y - row / 2, w, row, `<b>Summer ${r.bought}</b><br>Model’s picks: ${sgn(r.model_pct)}<br>All ${r.pool} similar players: ${sgn(r.pool_pct)}<br>Random picks: ${sgn(r.random_p5)} to ${sgn(r.random_p95)}<br>${r.winners} of 20 went up`);
   });

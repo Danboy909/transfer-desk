@@ -37,6 +37,10 @@ Holding performance equal, a 20-year-old attacker costs about 1.9 times what a 2
 
 Homegrown signings cost Premier League clubs about the same as others. Like for like the difference is −6%, with a 95% interval of −19% to +10%. With 228 homegrown signings, only a premium of about 24% or more would reliably show up.
 
+## Nine transfer myths
+
+For the same buying club and a player of the same age, form, contract and market value, we asked whether the fee is any higher, correcting for nine tests. There is **no sign of a premium** for deadline week, January, buying from a league rival, replacing a sold star, left-footers, or English players at English clubs. Brazilians do cost 15% more, but so do Argentines. Clubs that have just sold a star pay 12% more, but they also pay 5% more before the sale, so sellers smelling cash is only part of the story at most.
+
 ## Can a model find undervalued players?
 
 Partly. On unseen 2025/26 fees, the model's typical miss is 30%, against 35% for Transfermarkt's own price. In six past seasons, the fifth of players it rated furthest above their price gained 3% to 12% more value the next year than players of the same age and price. But only 30% of them rose in value, the same as everyone else.

@@ -28,6 +28,18 @@ Ligue 1, Eredivisie, Liga Portugal and the Belgian Pro League.
 
 The fund uses Transfermarkt prices and ignores wages, agents and whether a player would move. It is a test of the model, not a strategy anyone could run.
 
+## Transfer myths, tested
+
+Same buying club, same kind of player, same contract and market value: is the fee any higher? Verdicts are corrected for running nine tests.
+
+| People say | Result |
+| --- | --- |
+| Clubs pay extra for Brazilians | Looks true: +15%. Argentines show the same, and it fades above €5m. |
+| Clubs overpay for a hot streak | Maybe: +13%, but it weakens when only known contracts are used. |
+| Sell a star and everyone raises their price | Half true: +12% after a €20m+ sale, but also +5% *before* one. |
+| January is a seller's market | No sign of it (−3%, 95% CI −11% to +5%). A cruder contract control had shown −17%, because January sales have half a year less left. |
+| Replacing a sold star, deadline week, league rivals, left-footers, English players at English clubs | No sign of any premium: all between −1% and +1%. |
+
 ## Forecasts for January 2027
 
 Before the January 2027 window opened, this project fixed a fee forecast for all 2,370 players, along with the scoring rules. They will be scored in February, whatever the result: [predictions/](predictions/README.md).
@@ -40,6 +52,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/econometrics.py   # the three questions
 .venv/bin/python src/models.py         # valuation models and backtests (~30 s)
 .venv/bin/python src/market.py         # fund backtest, club trading, money flows
+.venv/bin/python src/myths.py          # nine transfer myths
 .venv/bin/python src/export_site.py    # refresh the website's data
 .venv/bin/python -m pytest             # data and result checks
 ```
@@ -61,6 +74,7 @@ LightGBM on a Mac may need `brew install libomp`.
 | `sql/07_market.sql` | What became of every paid signing, and money flows between leagues |
 | `src/econometrics.py` | Regressions on ln(fee), clustered by buying club, with robustness checks |
 | `src/models.py` | LightGBM valuation, season-by-season testing, SHAP breakdowns, club ranking |
+| `src/myths.py` | Nine transfer myths, each tested the same way |
 | `src/market.py` | Fund backtest against random picks, resale check, club trading, big-league premium |
 | `src/predict_january.py`, `src/score_january.py` | Makes the January 2027 forecasts, then scores them |
 | `site/` | Static website, no server needed |

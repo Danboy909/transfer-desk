@@ -61,3 +61,9 @@ def test_longer_contracts_cost_more():
 
 def test_results_contain_no_missing_numbers():
     assert not [f.name for f in R.glob("*.json") if "NaN" in f.read_text()]
+
+
+def test_myth_verdicts_are_corrected_for_multiple_tests():
+    m = json.loads((R / "myths.json").read_text())
+    assert len(m["myths"]) == 9 and all(r["p_corrected"] >= r["p"] for r in m["myths"])
+    assert all(r["lo"] <= r["pct"] <= r["hi"] for r in m["myths"])
