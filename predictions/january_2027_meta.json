@@ -1,0 +1,48 @@
+{
+ "players": 2370,
+ "sha256": "44e0e0960f75e1dcb2b2d71b49fa37b33f0c762261d8a279597497168b366384",
+ "trained_on_deals": 1543,
+ "replay_of_past_januaries": {
+  "model": {
+   "n": 176,
+   "typical_error_pct": 47.0,
+   "within_25pct": 25.6
+  },
+  "transfermarkt_june_value": {
+   "n": 176,
+   "typical_error_pct": 58.6,
+   "within_25pct": 22.7
+  },
+  "transfermarkt_value_at_the_time": {
+   "n": 176,
+   "typical_error_pct": 40.8,
+   "within_25pct": 29.0
+  },
+  "model_by_window": {
+   "January 2023": {
+    "n": 48,
+    "typical_error_pct": 53.7,
+    "within_25pct": 20.8
+   },
+   "January 2024": {
+    "n": 37,
+    "typical_error_pct": 29.5,
+    "within_25pct": 32.4
+   },
+   "January 2025": {
+    "n": 50,
+    "typical_error_pct": 53.1,
+    "within_25pct": 24.0
+   },
+   "January 2026": {
+    "n": 41,
+    "typical_error_pct": 35.9,
+    "within_25pct": 26.8
+   }
+  },
+  "range_80_multipliers": [
+   0.296,
+   2.624
+  ]
+ }
+}

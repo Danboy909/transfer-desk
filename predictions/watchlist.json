@@ -1,0 +1,155 @@
+[
+ {
+  "player_id": 536835,
+  "name": "Amad Diallo",
+  "club": "Manchester United",
+  "linked": "Sunderland",
+  "buyer_type": "premier_league",
+  "source": "https://dave.sport/news/january-transfer-rumours-23-december-2026/",
+  "outlet": "Dave.sport"
+ },
+ {
+  "player_id": 118534,
+  "name": "Michael Keane",
+  "club": "Everton",
+  "linked": "Crystal Palace",
+  "buyer_type": "premier_league",
+  "source": "https://dave.sport/news/january-transfer-rumours-23-december-2026/",
+  "outlet": "Dave.sport"
+ },
+ {
+  "player_id": 467437,
+  "name": "Malik Tillman",
+  "club": "Bayer Leverkusen",
+  "linked": "Manchester United, Fulham, Bournemouth",
+  "buyer_type": "premier_league",
+  "source": "https://dave.sport/news/january-transfer-rumours-19-december-2026/",
+  "outlet": "Dave.sport"
+ },
+ {
+  "player_id": 324503,
+  "name": "Vangelis Pavlidis",
+  "club": "Benfica",
+  "linked": "Manchester United, Tottenham",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 756990,
+  "name": "Alan Varela",
+  "club": "Porto",
+  "linked": "Manchester United, Newcastle",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 991268,
+  "name": "Samu Aghehowa",
+  "club": "Porto",
+  "linked": "Tottenham",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 1000674,
+  "name": "Gianluca Prestianni",
+  "club": "Benfica",
+  "linked": "Arsenal, Aston Villa, Newcastle",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 926993,
+  "name": "Victor Froholdt",
+  "club": "Porto",
+  "linked": "Arsenal, Real Madrid",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 572675,
+  "name": "Maxi Araújo",
+  "club": "Sporting CP",
+  "linked": "Manchester United, Newcastle",
+  "buyer_type": "premier_league",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 549006,
+  "name": "Gonçalo Inácio",
+  "club": "Sporting CP",
+  "linked": "Barcelona, Manchester United",
+  "buyer_type": "other_big5",
+  "source": "https://thehardtackle.com/category/liga-portugal/",
+  "outlet": "The Hard Tackle"
+ },
+ {
+  "player_id": 361104,
+  "name": "Sergiño Dest",
+  "club": "PSV Eindhoven",
+  "linked": "Borussia Dortmund",
+  "buyer_type": "other_big5",
+  "source": "https://sport.sky.de/transfer/news/34132/13626487/bvb-transfers-im-winter-dortmund-beschaeftigt-sich-mit-dest-was-bei-regula-kobel-co-laeuft",
+  "outlet": "Sky Sport Deutschland"
+ },
+ {
+  "player_id": 1020191,
+  "name": "Ismaëlo Ganiou",
+  "club": "Lens",
+  "linked": "AC Milan",
+  "buyer_type": "other_big5",
+  "source": "https://sport.sky.it/calciomercato/2026/12/23/calciomercato-news-trattative-oggi-23-dicembre",
+  "outlet": "Sky Sport Italia"
+ },
+ {
+  "player_id": 578391,
+  "name": "Rayan Aït-Nouri",
+  "club": "Manchester City",
+  "linked": "Roma, Juventus",
+  "buyer_type": "other_big5",
+  "source": "https://www.futbolfantasy.com/laliga/mercado-fichajes/invierno-2027",
+  "outlet": "FútbolFantasy"
+ },
+ {
+  "player_id": 88755,
+  "name": "Kevin De Bruyne",
+  "club": "Napoli",
+  "linked": "PSV Eindhoven",
+  "buyer_type": "ned_por_bel",
+  "source": "https://sport.sky.it/calciomercato/2026/12/23/calciomercato-news-trattative-oggi-23-dicembre",
+  "outlet": "Sky Sport Italia"
+ },
+ {
+  "player_id": 351809,
+  "name": "Robin Le Normand",
+  "club": "Atlético de Madrid",
+  "linked": "Inter",
+  "buyer_type": "other_big5",
+  "source": "https://www.futbolfantasy.com/laliga/mercado-fichajes/invierno-2027",
+  "outlet": "FútbolFantasy"
+ },
+ {
+  "player_id": 720518,
+  "name": "Roberto Fernández",
+  "club": "Espanyol",
+  "linked": "Manchester United",
+  "buyer_type": "premier_league",
+  "source": "https://www.futbolfantasy.com/laliga/mercado-fichajes/invierno-2027",
+  "outlet": "FútbolFantasy"
+ },
+ {
+  "player_id": 711999,
+  "name": "Lesley Ugochukwu",
+  "club": "Burnley",
+  "linked": "Espanyol",
+  "buyer_type": "other_big5",
+  "source": "https://www.futbolfantasy.com/laliga/mercado-fichajes/invierno-2027",
+  "outlet": "FútbolFantasy"
+ }
+]

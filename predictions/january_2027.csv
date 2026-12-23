@@ -1,0 +1,2371 @@
+player_id,name,club_2025_26,last_league,sub_position,age_january,june_2026_value_m,fee_premier_league_m,fee_other_big5_m,fee_ned_por_bel_m
+7161,Jonas Hofmann,Bayer 04 Leverkusen,L1,Attacking Midfield,34.5,1.5,1.04,0.72,0.57
+12282,Daley Blind,Girona FC,ES1,Centre-Back,36.9,1.2,1.18,0.82,0.64
+15799,Santi Cazorla,Real Oviedo,ES1,Central Midfield,42.1,0.2,0.41,0.28,0.22
+16306,Casemiro,Manchester United,GB1,Defensive Midfield,34.9,6.0,5.92,4.38,3.51
+17259,Manuel Neuer,Bayern Munich,L1,Goalkeeper,40.8,4.0,2.93,2.25,1.87
+25520,Remko Pasveer,Heracles Almelo,NL1,Goalkeeper,43.2,0.1,0.3,0.2,0.16
+27992,Luka Modrić,AC Milan,IT1,Central Midfield,41.4,3.5,3.06,2.28,1.82
+29364,João Moutinho,SC Braga,PO1,Central Midfield,40.4,0.5,0.81,0.6,0.48
+33829,José Fonte,Casa Pia AC,PO1,Centre-Back,43.1,0.1,0.37,0.25,0.2
+35047,Axel Witsel,Girona FC,ES1,Defensive Midfield,38.0,1.2,1.28,0.88,0.69
+38253,Robert Lewandowski,FC Barcelona,ES1,Centre-Forward,38.4,7.0,6.28,4.92,3.99
+40433,Alexis Sánchez,Sevilla FC,ES1,Second Striker,38.1,1.2,1.22,0.83,0.66
+40478,Roman Neustädter,KVC Westerlo,BE1,Centre-Back,38.9,0.1,0.35,0.25,0.19
+41355,Ricky van Wolfswinkel,FC Twente Enschede,NL1,Centre-Forward,38.0,0.2,0.5,0.39,0.31
+42205,Yann Sommer,Inter Milan,IT1,Goalkeeper,38.1,2.0,2.1,1.6,1.31
+42460,Ivan Perišić,PSV Eindhoven,NL1,Left Winger,38.0,1.2,1.32,1.05,0.86
+45672,Kevin Trapp,Paris FC,FR1,Goalkeeper,36.5,1.8,1.43,1.01,0.81
+46413,Ante Budimir,CA Osasuna,ES1,Centre-Forward,35.5,2.8,2.73,2.14,1.64
+46580,Andrej Kramaric,TSG 1899 Hoffenheim,L1,Second Striker,35.6,2.5,2.42,1.91,1.47
+48015,Lukas Hradecky,AS Monaco,FR1,Goalkeeper,37.1,1.5,1.23,0.87,0.71
+53696,Lars Unnerstall,FC Twente Enschede,NL1,Goalkeeper,36.5,1.0,1.03,0.74,0.57
+54781,Nicolás Otamendi,SL Benfica,PO1,Centre-Back,38.9,1.0,1.56,1.21,0.98
+55089,Oliver Baumann,TSG 1899 Hoffenheim,L1,Goalkeeper,36.6,2.5,1.93,1.39,1.09
+55508,Lewis Holtby,NAC Breda,NL1,Central Midfield,36.3,0.3,0.51,0.34,0.27
+55735,Henrikh Mkhitaryan,Inter Milan,IT1,Central Midfield,38.0,3.0,2.75,2.13,1.73
+57071,Péter Gulácsi,RB Leipzig,L1,Goalkeeper,36.7,1.0,0.91,0.66,0.53
+57500,César Azpilicueta,Sevilla FC,ES1,Centre-Back,37.4,1.0,1.04,0.71,0.56
+58864,Pierre-Emerick Aubameyang,Olympique Marseille,FR1,Centre-Forward,37.6,2.5,2.87,2.28,1.82
+59377,David de Gea,ACF Fiorentina,IT1,Goalkeeper,36.2,3.5,3.26,2.33,1.86
+59561,Dani Parejo,Villarreal CF,ES1,Central Midfield,37.8,1.0,0.91,0.67,0.53
+59641,Denis Odoi,NAC Breda,NL1,Centre-Back,38.6,0.15,0.37,0.25,0.2
+60561,Anthony Lopes,FC Nantes,FR1,Goalkeeper,36.3,0.9,1.0,0.69,0.56
+61651,Jordan Henderson,Brentford FC,GB1,Defensive Midfield,36.6,1.2,1.43,1.01,0.8
+61812,Yuri Berchiche,Athletic Bilbao,ES1,Left-Back,36.9,1.0,1.12,0.81,0.64
+61841,Adam Smith,AFC Bournemouth,GB1,Right-Back,35.7,0.3,0.56,0.39,0.31
+65278,Pedro,Società Sportiva Lazio S.p.A.,IT1,Right Winger,39.5,1.0,1.19,0.9,0.7
+67063,Danny Welbeck,Brighton & Hove Albion,GB1,Centre-Forward,36.1,3.0,3.47,2.65,2.01
+69633,Christian Eriksen,VfL Wolfsburg,L1,Attacking Midfield,34.9,2.5,1.73,1.21,0.97
+72047,Iago Aspas,Celta de Vigo,ES1,Centre-Forward,39.5,1.6,1.63,1.27,1.02
+72476,Bernd Leno,Fulham FC,GB1,Goalkeeper,34.9,6.0,5.18,3.69,2.93
+72768,Nélson Oliveira,Vitória Guimarães SC,PO1,Centre-Forward,35.4,0.2,0.5,0.35,0.28
+73794,Duván Zapata,Torino FC,IT1,Centre-Forward,35.8,2.5,2.26,1.59,1.3
+74229,Koke,Atlético de Madrid,ES1,Central Midfield,35.0,5.0,3.25,2.42,1.99
+74294,Nemanja Gudelj,Sevilla FC,ES1,Defensive Midfield,35.2,2.0,1.63,1.13,0.89
+74683,Nemanja Matić,US Sassuolo,IT1,Defensive Midfield,38.5,1.6,1.62,1.16,0.91
+74960,Martin Dúbravka,Burnley FC,GB1,Goalkeeper,38.0,0.5,0.8,0.56,0.44
+75489,Niclas Füllkrug,AC Milan,IT1,Centre-Forward,33.9,3.5,2.74,2.04,1.67
+75921,Christopher Trimmel,1.FC Union Berlin,L1,Right-Back,39.9,0.6,0.64,0.43,0.34
+76326,Tjaronn Chery,NEC Nijmegen,NL1,Attacking Midfield,38.6,0.4,0.62,0.44,0.35
+76467,Kiko Femenía,Getafe CF,ES1,Right-Back,36.0,0.7,0.67,0.47,0.37
+79045,Jeroen Zoet,AZ Alkmaar,NL1,Goalkeeper,36.0,0.25,0.45,0.31,0.25
+80197,Salomón Rondón,Real Oviedo,ES1,Centre-Forward,37.3,0.35,0.58,0.41,0.32
+80293,Aïssa Mandi,LOSC Lille,FR1,Centre-Back,35.2,1.0,1.15,0.87,0.71
+80894,Lukasz Skorupski,Bologna Football Club 1909,IT1,Goalkeeper,35.7,2.0,1.74,1.27,1.04
+81173,Janis Blaswich,Bayer 04 Leverkusen,L1,Goalkeeper,35.7,0.7,0.68,0.5,0.4
+81512,Christian Kabasele,Udinese Calcio,IT1,Centre-Back,35.9,0.75,1.0,0.73,0.56
+82281,Ivo Pinto,Fortuna Sittardia Combinatie,NL1,Right-Back,37.0,0.25,0.46,0.31,0.25
+82350,Stefan Bell,1.FSV Mainz 05,L1,Centre-Back,35.4,0.6,0.7,0.47,0.37
+82410,Bryan Linssen,NEC Nijmegen,NL1,Centre-Forward,36.3,0.3,0.68,0.52,0.39
+82442,Olivier Giroud,LOSC Lille,FR1,Centre-Forward,40.3,0.9,1.21,0.96,0.77
+82873,Pascal Groß,Brighton & Hove Albion,GB1,Central Midfield,35.6,2.5,2.31,1.68,1.31
+84301,Benjamin André,LOSC Lille,FR1,Defensive Midfield,36.5,3.0,2.78,2.09,1.73
+84711,João Aurélio,CD Nacional,PO1,Right-Back,38.4,0.05,0.24,0.17,0.13
+84993,Daniel Heuer Fernandes,Hamburger SV,L1,Goalkeeper,34.2,1.2,1.06,0.73,0.57
+85906,Danny da Costa,1.FSV Mainz 05,L1,Centre-Back,33.5,1.2,1.12,0.77,0.59
+86202,Antonio Rüdiger,Real Madrid,ES1,Centre-Back,33.9,6.0,3.92,2.96,2.45
+86784,Ricardo Rodríguez,Real Betis Balompié,ES1,Left-Back,34.4,1.4,1.11,0.8,0.66
+88755,Kevin De Bruyne,SSC Napoli,IT1,Attacking Midfield,35.6,8.0,5.37,4.13,3.3
+90317,Daniel Batz,1.FSV Mainz 05,L1,Goalkeeper,36.0,0.35,0.5,0.35,0.28
+92947,Sergi Gómez,FC Alverca,PO1,Centre-Back,34.8,0.3,0.6,0.41,0.32
+93081,Nick Viergever,FC Utrecht,NL1,Centre-Back,37.5,0.3,0.55,0.41,0.33
+93604,Lukas Kübler,SC Freiburg,L1,Right-Back,34.4,1.5,1.07,0.78,0.62
+93637,Mario Engels,Heracles Almelo,NL1,Left Winger,33.2,0.3,0.46,0.31,0.24
+93707,Christian Günter,SC Freiburg,L1,Left-Back,33.9,2.0,1.46,1.04,0.84
+93740,Willi Orbán,RB Leipzig,L1,Centre-Back,34.2,5.0,3.68,2.74,2.18
+93936,Kike García,RCD Espanyol Barcelona,ES1,Centre-Forward,37.1,0.7,0.88,0.68,0.52
+94005,Sead Kolasinac,Atalanta BC,IT1,Centre-Back,33.6,4.0,3.17,2.35,1.96
+94308,Marko Dmitrovic,RCD Espanyol Barcelona,ES1,Goalkeeper,35.0,0.7,0.82,0.59,0.45
+95142,Renan Ribeiro,CF Estrela Amadora,PO1,Goalkeeper,36.8,0.1,0.4,0.27,0.21
+95424,Kyle Walker,Burnley FC,GB1,Right-Back,36.6,1.5,1.39,0.96,0.76
+95810,Kieran Trippier,Newcastle United,GB1,Right-Back,36.3,1.5,1.45,1.03,0.83
+96533,Youssef El Arabi,FC Nantes,FR1,Centre-Forward,40.0,0.1,0.37,0.26,0.21
+99397,Karl Darlow,Leeds United,GB1,Goalkeeper,36.3,0.2,0.51,0.36,0.28
+99922,Marc Bartra,Real Betis Balompié,ES1,Centre-Back,36.0,0.9,0.99,0.73,0.59
+100986,Thomas Meunier,LOSC Lille,FR1,Right-Back,35.3,1.5,1.22,0.9,0.73
+101118,Joel Robles,GD Estoril Praia,PO1,Goalkeeper,36.6,0.35,0.66,0.45,0.36
+102226,Thorgan Hazard,RSC Anderlecht,BE1,Attacking Midfield,33.8,2.0,1.94,1.41,1.1
+102423,Leandro Cabrera,RCD Espanyol Barcelona,ES1,Centre-Back,35.6,0.9,1.08,0.79,0.6
+105470,Alisson,Liverpool FC,GB1,Goalkeeper,34.3,15.0,9.58,6.92,5.97
+105521,Ciro Immobile,Paris FC,FR1,Centre-Forward,36.9,1.8,1.66,1.17,0.94
+106872,Kevin Stöger,Borussia Mönchengladbach,L1,Attacking Midfield,33.4,1.8,1.21,0.84,0.66
+106987,Marcel Sabitzer,Borussia Dortmund,L1,Central Midfield,32.8,6.0,3.57,2.59,2.14
+107775,Frederik Rönnow,1.FC Union Berlin,L1,Goalkeeper,34.5,2.0,1.47,1.02,0.8
+108390,Thibaut Courtois,Real Madrid,ES1,Goalkeeper,34.7,15.0,9.74,7.35,6.21
+108725,Chris Wood,Nottingham Forest,GB1,Centre-Forward,35.1,5.0,4.44,3.33,2.71
+110822,Hannes Van Der Bruggen,Cercle Brugge,BE1,Defensive Midfield,33.8,0.4,0.68,0.46,0.36
+110864,Sam Johnstone,Wolverhampton Wanderers,GB1,Goalkeeper,33.8,2.0,1.73,1.2,0.96
+111195,Joël Veltman,Brighton & Hove Albion,GB1,Right-Back,35.0,1.5,1.25,0.88,0.69
+111455,Granit Xhaka,Sunderland AFC,GB1,Defensive Midfield,34.3,8.0,6.81,4.8,3.87
+111873,Emiliano Martínez,Aston Villa,GB1,Goalkeeper,34.4,12.0,8.7,6.46,5.48
+112052,Bruno Martins Indi,Sparta Rotterdam,NL1,Centre-Back,34.9,0.3,0.51,0.36,0.27
+112515,Marcos Alonso,Celta de Vigo,ES1,Centre-Back,36.1,1.2,1.24,0.93,0.76
+112948,Jakub Brabec,Rio Ave FC,PO1,Centre-Back,34.4,0.4,0.68,0.47,0.37
+116088,Marius Bülter,1.FC Köln,L1,Left Winger,33.8,1.8,1.39,0.94,0.74
+117478,Marnon Busch,1. Fußballclub Heidenheim 1846,L1,Right-Back,32.1,1.0,0.89,0.61,0.48
+117674,Maximilian Arnold,VfL Wolfsburg,L1,Central Midfield,32.6,3.0,2.05,1.37,1.11
+118534,Michael Keane,Everton FC,GB1,Centre-Back,34.0,3.0,2.92,2.16,1.71
+118689,Leonardo Spinazzola,SSC Napoli,IT1,Left-Back,33.8,3.5,3.13,2.34,1.92
+118847,Dominik Kohr,1.FSV Mainz 05,L1,Centre-Back,33.0,2.0,1.48,1.03,0.81
+119277,Yannick Gerhardt,VfL Wolfsburg,L1,Central Midfield,32.8,1.8,1.17,0.78,0.63
+120205,Michael Gregoritsch,FC Augsburg,L1,Centre-Forward,32.7,1.5,1.49,1.12,0.85
+120629,Alphonse Areola,West Ham United,GB1,Goalkeeper,33.9,4.0,3.38,2.4,1.93
+121483,Jan Oblak,Atlético de Madrid,ES1,Goalkeeper,34.0,15.0,9.32,6.9,5.81
+121985,Juan Jesus,SSC Napoli,IT1,Centre-Back,35.6,1.5,1.46,1.1,0.89
+122840,Loïc Nego,Le Havre AC,FR1,Right-Back,36.0,0.5,0.61,0.43,0.35
+123682,Callum Wilson,West Ham United,GB1,Centre-Forward,34.9,4.0,4.16,3.16,2.49
+124410,Rani Khedira,1.FC Union Berlin,L1,Defensive Midfield,33.0,2.0,1.69,1.18,0.92
+124419,Odysseas Vlachodimos,Sevilla FC,ES1,Goalkeeper,32.7,3.0,2.53,1.77,1.4
+124502,Matthias Ginter,SC Freiburg,L1,Centre-Back,33.0,5.0,4.15,3.05,2.45
+124548,Bebeto,CD Tondela,PO1,Right-Back,37.0,0.05,0.26,0.17,0.14
+125714,Mark Flekken,Bayer 04 Leverkusen,L1,Goalkeeper,33.6,6.0,3.73,2.69,2.24
+125769,Marvin Peersman,FC Groningen,NL1,Left-Back,35.9,0.25,0.48,0.33,0.25
+125781,Antoine Griezmann,Atlético de Madrid,ES1,Second Striker,35.8,8.0,6.66,5.32,4.36
+126414,Hakan Çalhanoğlu,Inter Milan,IT1,Defensive Midfield,32.9,16.0,12.99,10.34,8.41
+126664,Lucas Digne,Aston Villa,GB1,Left-Back,33.5,6.0,5.04,3.61,3.0
+126665,Idrissa Gueye,Everton FC,GB1,Defensive Midfield,37.3,0.5,0.88,0.62,0.48
+126751,Iñigo Ruiz de Galarreta,Athletic Bilbao,ES1,Central Midfield,33.4,2.0,1.46,1.03,0.82
+127108,Florian Lejeune,Rayo Vallecano,ES1,Centre-Back,35.7,1.8,1.63,1.18,0.91
+127160,Benjamin Stambouli,FC Metz,FR1,Defensive Midfield,36.4,0.25,0.5,0.35,0.28
+127202,Matz Sels,Nottingham Forest,GB1,Goalkeeper,34.9,3.5,3.22,2.34,1.92
+127573,Phillipp Mwene,1.FSV Mainz 05,L1,Left-Back,33.0,1.5,1.18,0.82,0.64
+128223,Álvaro Morata,Como 1907,IT1,Centre-Forward,34.2,6.0,4.77,3.35,2.76
+128969,Mathew Ryan,Levante UD,ES1,Goalkeeper,34.8,1.8,1.5,1.08,0.83
+129554,Steven Berghuis,Ajax Amsterdam,NL1,Right Winger,35.1,2.0,1.36,0.92,0.73
+129586,Joris Kayembe,KRC Genk,BE1,Left-Back,32.4,2.0,1.6,1.14,0.92
+129588,Dennis Praet,Royal Antwerp FC,BE1,Central Midfield,32.7,1.5,1.18,0.81,0.64
+129674,Jeremy Toljan,Levante UD,ES1,Right-Back,32.4,2.0,1.56,1.09,0.85
+130164,Jordan Pickford,Everton FC,GB1,Goalkeeper,32.9,13.0,9.45,6.75,5.4
+131075,Francesco Acerbi,Inter Milan,IT1,Centre-Back,38.9,2.0,1.83,1.39,1.13
+131225,Nicolás Tagliafico,Olympique Lyon,FR1,Left-Back,34.4,4.0,2.72,1.94,1.62
+132098,Harry Kane,Bayern Munich,L1,Centre-Forward,33.5,60.0,42.98,35.12,28.34
+133179,Marten de Roon,Atalanta BC,IT1,Defensive Midfield,35.8,3.2,3.46,2.55,2.1
+133731,Patrick Mainka,1. Fußballclub Heidenheim 1846,L1,Centre-Back,32.2,2.5,1.94,1.31,1.05
+134270,Dan Burn,Newcastle United,GB1,Centre-Back,34.7,4.0,4.05,2.99,2.43
+135343,Fabian Schär,Newcastle United,GB1,Centre-Back,35.1,4.0,3.26,2.36,1.91
+136111,Nicola Leali,Genoa CFC,IT1,Goalkeeper,33.9,1.0,1.08,0.76,0.61
+137313,Buatu,Gil Vicente FC,PO1,Centre-Back,33.3,0.6,0.87,0.62,0.48
+137326,Hendrik Van Crombrugge,KRC Genk,BE1,Goalkeeper,33.7,0.9,0.95,0.68,0.55
+137576,Hans Vanaken,Club Brugge KV,BE1,Attacking Midfield,34.4,5.0,4.16,3.29,2.74
+138055,Haris Belkebla,Angers SCO,FR1,Central Midfield,33.0,1.8,1.41,0.99,0.79
+138927,Daniel Carvajal,Real Madrid,ES1,Right-Back,35.0,4.0,2.38,1.7,1.4
+139208,Virgil van Dijk,Liverpool FC,GB1,Centre-Back,35.5,15.0,12.2,9.19,7.78
+139304,Karol Mets,FC St. Pauli,L1,Centre-Back,33.7,0.6,0.64,0.43,0.34
+139393,Tomané,Avs Futebol,PO1,Centre-Forward,34.2,0.15,0.45,0.31,0.24
+140808,Davy Roef,KAA Gent,BE1,Goalkeeper,32.9,2.5,2.16,1.54,1.21
+142021,Sergi Darder,RCD Mallorca,ES1,Central Midfield,33.1,3.0,2.32,1.62,1.27
+142031,Omar Mascarell,RCD Mallorca,ES1,Defensive Midfield,34.0,0.7,0.84,0.57,0.45
+144028,Leandro Trossard,Arsenal FC,GB1,Left Winger,32.1,18.0,13.01,10.32,8.67
+144128,Matías Dituro,Elche CF,ES1,Goalkeeper,39.7,0.1,0.34,0.24,0.18
+147051,Yvon Mvogo,FC Lorient,FR1,Goalkeeper,32.6,2.5,1.99,1.39,1.12
+148153,Lewis Dunk,Brighton & Hove Albion,GB1,Centre-Back,35.2,3.5,3.16,2.32,1.83
+148252,Remo Freuler,Bologna Football Club 1909,IT1,Central Midfield,34.8,3.0,2.57,1.87,1.56
+148365,Casper Nielsen,Standard Liège,BE1,Central Midfield,32.7,1.5,1.32,0.89,0.69
+148455,Mohamed Salah,Liverpool FC,GB1,Right Winger,34.6,22.0,14.59,11.46,9.59
+149525,Antonio Caracciolo,Pisa Sporting Club,IT1,Centre-Back,36.6,0.8,1.11,0.78,0.62
+153084,Leon Goretzka,Bayern Munich,L1,Central Midfield,31.9,12.0,6.34,4.68,3.77
+153661,Tobias Mohr,Standard Liège,BE1,Left Midfield,31.4,0.8,0.95,0.65,0.5
+154147,Hauke Wahl,FC St. Pauli,L1,Centre-Back,32.8,1.5,1.23,0.83,0.65
+154319,André Geraldes,Casa Pia AC,PO1,Right-Back,35.7,0.15,0.38,0.26,0.2
+154351,Colin Coosemans,RSC Anderlecht,BE1,Goalkeeper,34.5,1.2,1.36,0.95,0.73
+155806,Mike te Wierik,Heracles Almelo,NL1,Centre-Back,34.6,0.2,0.41,0.28,0.22
+156618,Maxime Colin,FC Metz,FR1,Right-Back,35.2,0.25,0.44,0.31,0.25
+156990,Marco Friedl,SV Werder Bremen,L1,Centre-Back,28.8,10.0,7.17,4.44,3.69
+157396,Rob Schoofs,Union Saint-Gilloise,BE1,Central Midfield,32.8,2.0,1.72,1.29,1.0
+157507,Adrien Tamèze,Torino FC,IT1,Defensive Midfield,32.9,1.2,1.19,0.85,0.68
+157672,Vladimír Coufal,TSG 1899 Hoffenheim,L1,Right-Back,34.4,2.5,1.83,1.31,1.04
+159088,Robert Andrich,Bayer 04 Leverkusen,L1,Defensive Midfield,32.3,6.0,4.19,3.12,2.58
+159142,Aderllan Santos,Avs Futebol,PO1,Centre-Back,37.8,0.1,0.36,0.25,0.2
+159471,Serge Gnabry,Bayern Munich,L1,Second Striker,31.5,18.0,12.15,9.66,7.93
+159522,Patrick Pflücke,Royal Charleroi Sporting Club,BE1,Right Midfield,30.1,1.8,1.71,1.19,0.93
+160736,Noë Dussenne,Oud-Heverlee Leuven,BE1,Centre-Back,34.8,0.3,0.6,0.4,0.31
+160929,Marvin Schwäbe,1.FC Köln,L1,Goalkeeper,31.7,3.0,2.44,1.64,1.33
+160938,Marc Oliver Kempf,Como 1907,IT1,Centre-Back,32.0,3.5,3.31,2.51,2.0
+160986,Matteo Bianchetti,US Cremonese,IT1,Centre-Back,33.8,0.8,1.05,0.73,0.58
+161056,Joshua Kimmich,Bayern Munich,L1,Defensive Midfield,31.9,35.0,22.3,16.9,13.93
+161869,Djibril Sidibé,FC Toulouse,FR1,Right-Back,34.5,1.0,1.01,0.69,0.54
+163048,Alberto Paleari,Torino FC,IT1,Goalkeeper,34.4,1.2,1.27,0.9,0.71
+163847,Eli Dasa,NEC Nijmegen,NL1,Centre-Back,34.1,0.7,0.73,0.53,0.41
+164904,Mory Diaw,Le Havre AC,FR1,Goalkeeper,33.6,0.9,1.02,0.72,0.57
+165007,Denis Suárez,Deportivo Alavés,ES1,Attacking Midfield,33.0,1.0,0.87,0.59,0.47
+165467,Stole Dimitrievski,Valencia CF,ES1,Goalkeeper,33.1,2.0,1.46,1.01,0.8
+165513,Berat Djimsiti,Atalanta BC,IT1,Centre-Back,33.9,4.0,3.51,2.62,2.17
+165793,Takumi Minamino,AS Monaco,FR1,Left Winger,32.0,10.0,6.73,4.97,4.25
+165895,Matteo Politano,SSC Napoli,IT1,Right Winger,33.5,5.0,3.96,3.02,2.49
+167491,Stefano Sabelli,Genoa CFC,IT1,Right-Back,34.0,1.3,1.06,0.75,0.6
+167799,Pierre-Emile Højbjerg,Olympique Marseille,FR1,Defensive Midfield,31.5,15.0,10.51,7.78,6.52
+168157,Leander Dendoncker,Real Oviedo,ES1,Defensive Midfield,31.8,1.8,1.39,0.96,0.77
+168989,Silvan Widmer,1.FSV Mainz 05,L1,Right-Back,33.9,0.8,0.71,0.49,0.39
+169681,Frederico Venâncio,CD Santa Clara,PO1,Centre-Back,33.9,0.3,0.63,0.42,0.33
+169880,Giovanni Di Lorenzo,SSC Napoli,IT1,Right-Back,33.5,7.5,5.24,3.86,3.25
+170472,Dimitri Foulquier,Valencia CF,ES1,Right-Back,33.8,0.9,0.78,0.54,0.43
+170481,Jean-Daniel Akpa Akpro,Hellas Verona,IT1,Central Midfield,34.3,0.5,0.63,0.44,0.35
+170646,Ludwig Augustinsson,RSC Anderlecht,BE1,Left-Back,32.7,1.5,1.29,0.88,0.69
+170720,Mawouna Amevor,FC Volendam,NL1,Centre-Back,35.1,0.2,0.47,0.31,0.24
+170911,Donovan Léon,AJ Auxerre,FR1,Goalkeeper,34.2,0.8,0.89,0.63,0.5
+172202,Thomas Bruns,Heracles Almelo,NL1,Attacking Midfield,35.0,0.175,0.32,0.22,0.17
+173504,James Tarkowski,Everton FC,GB1,Centre-Back,34.2,5.0,4.75,3.52,2.75
+173859,Davide Zappacosta,Atalanta BC,IT1,Right Midfield,34.6,3.5,2.98,2.23,1.83
+174094,Morgan Sanson,OGC Nice,FR1,Central Midfield,32.4,3.5,2.41,1.69,1.41
+174196,Kenny Lala,Stade Brestois 29,FR1,Right-Back,35.3,1.5,1.24,0.86,0.68
+174694,Rony Lopes,CD Tondela,PO1,Right Winger,31.1,1.2,1.24,0.84,0.67
+175188,Caio Secco,Moreirense FC,PO1,Goalkeeper,36.1,0.1,0.35,0.24,0.19
+175446,Jonny Otto,Deportivo Alavés,ES1,Right-Back,32.9,2.2,1.5,1.06,0.83
+175449,Moi Gómez,CA Osasuna,ES1,Attacking Midfield,32.6,1.5,1.06,0.72,0.57
+175639,Jonathan Clauss,OGC Nice,FR1,Right-Back,34.3,4.0,3.02,2.14,1.74
+176553,Aymeric Laporte,Athletic Bilbao,ES1,Centre-Back,32.6,8.0,5.29,3.65,2.92
+177467,Gerard Moreno,Villarreal CF,ES1,Centre-Forward,34.8,2.5,2.08,1.62,1.28
+177779,Janik Haberer,1.FC Union Berlin,L1,Central Midfield,32.8,2.0,1.3,0.87,0.7
+177843,Domenico Berardi,US Sassuolo,IT1,Right Winger,32.5,7.0,5.87,4.27,3.38
+177907,Harry Maguire,Manchester United,GB1,Centre-Back,33.9,8.0,6.05,4.39,3.62
+180843,Paul Gladon,Fortuna Sittardia Combinatie,NL1,Centre-Forward,34.8,0.15,0.43,0.31,0.24
+181136,Piotr Zielinski,Inter Milan,IT1,Central Midfield,32.7,10.0,7.02,5.51,4.68
+181375,Sébastien Haller,FC Utrecht,NL1,Centre-Forward,32.6,1.0,1.05,0.78,0.62
+181579,James Ward-Prowse,Burnley FC,GB1,Central Midfield,32.2,5.0,3.39,2.35,1.91
+181767,Marquinhos,Paris Saint-Germain,FR1,Centre-Back,32.7,28.0,15.04,11.8,9.8
+181773,Charles,Vitória Guimarães SC,PO1,Goalkeeper,32.9,0.3,0.56,0.39,0.31
+181778,Emerson,Olympique Marseille,FR1,Left-Back,32.5,9.0,5.51,3.83,3.25
+182108,Seba Pérez,Casa Pia AC,PO1,Defensive Midfield,33.8,0.5,0.72,0.49,0.39
+182201,Ally Samatta,Le Havre AC,FR1,Centre-Forward,34.1,0.7,0.82,0.58,0.46
+182582,Joris van Overeem,SC Heerenveen,NL1,Defensive Midfield,32.6,1.0,1.23,0.87,0.68
+182712,João Cancelo,FC Barcelona,ES1,Right-Back,32.6,8.0,4.71,3.39,2.82
+182893,Seko Fofana,Stade Rennais FC,FR1,Central Midfield,31.7,8.0,4.73,3.53,2.96
+182894,Jean-Philippe Gbamin,FC Metz,FR1,Centre-Back,31.3,2.0,1.67,1.15,0.93
+182904,Clément Lenglet,Atlético de Madrid,ES1,Centre-Back,31.6,4.0,2.8,2.05,1.68
+182906,Mike Maignan,AC Milan,IT1,Goalkeeper,31.5,20.0,12.92,9.66,7.79
+182913,Adrien Rabiot,AC Milan,IT1,Central Midfield,31.8,18.0,11.82,8.8,7.14
+182916,Wesley Saïd,RC Lens,FR1,Second Striker,31.7,5.0,4.17,3.24,2.54
+182932,Davy Klaassen,Ajax Amsterdam,NL1,Central Midfield,33.9,2.0,1.38,1.04,0.84
+183288,Luke Shaw,Manchester United,GB1,Left-Back,31.5,8.0,5.82,4.37,3.52
+183383,Pieter Gerkens,Cercle Brugge,BE1,Attacking Midfield,31.9,0.8,0.86,0.59,0.46
+184573,Victor Lindelöf,Aston Villa,GB1,Centre-Back,32.5,5.0,3.94,2.94,2.43
+184892,Florian Thauvin,RC Lens,FR1,Right Winger,34.0,5.0,3.79,2.9,2.27
+185077,Vincenzo Grifo,SC Freiburg,L1,Left Winger,33.8,4.0,3.46,2.77,2.18
+185817,Jizz Hornkamp,Heracles Almelo,NL1,Centre-Forward,28.9,2.5,2.58,1.77,1.39
+186368,Valentino Lazaro,Torino FC,IT1,Right Midfield,30.8,2.5,1.97,1.39,1.13
+186704,Kristoffer Peterson,Fortuna Sittardia Combinatie,NL1,Left Winger,32.1,0.45,0.59,0.39,0.31
+187097,Budu Zivzivadze,1. Fußballclub Heidenheim 1846,L1,Centre-Forward,32.9,1.2,1.07,0.77,0.6
+187105,Mike van der Hoorn,FC Utrecht,NL1,Centre-Back,34.3,0.75,0.88,0.66,0.53
+187188,Bas Kuipers,FC Arouca,PO1,Left-Back,32.4,0.8,0.94,0.64,0.51
+187492,Julian Brandt,Borussia Dortmund,L1,Attacking Midfield,30.7,15.0,7.92,6.25,5.12
+187718,Clinton Mata,Olympique Lyon,FR1,Centre-Back,34.2,2.5,2.14,1.62,1.35
+188077,Ryan Christie,AFC Bournemouth,GB1,Central Midfield,31.9,8.0,4.65,3.25,2.71
+188888,Sheraldo Becker,1.FSV Mainz 05,L1,Left Winger,31.9,1.5,1.23,0.87,0.68
+190284,Maximilian Eggestein,SC Freiburg,L1,Central Midfield,30.1,10.0,6.26,4.55,3.8
+190393,Corentin Tolisso,Olympique Lyon,FR1,Central Midfield,32.5,10.0,7.13,5.57,4.61
+191056,Brice Samba,Stade Rennais FC,FR1,Goalkeeper,32.7,7.0,4.81,3.4,2.77
+191217,Héctor Bellerín,Real Betis Balompié,ES1,Right-Back,31.8,2.4,1.58,1.08,0.89
+192009,Unai López,Rayo Vallecano,ES1,Central Midfield,31.2,2.5,1.82,1.27,1.0
+192080,Nick Pope,Newcastle United,GB1,Goalkeeper,34.7,5.0,4.23,3.15,2.58
+192169,Jonas Föhrenbach,1. Fußballclub Heidenheim 1846,L1,Left-Back,31.0,1.0,0.89,0.6,0.48
+192492,Jordan Lefort,Angers SCO,FR1,Centre-Back,33.4,1.0,1.19,0.83,0.65
+192557,Jackson Irvine,FC St. Pauli,L1,Central Midfield,33.9,1.0,0.8,0.55,0.43
+192616,Ulisses Garcia,US Sassuolo,IT1,Left-Back,31.0,3.0,2.69,1.89,1.53
+192635,Nico Elvedi,Borussia Mönchengladbach,L1,Centre-Back,30.3,8.0,5.42,3.67,2.91
+192735,Stanislav Lobotka,SSC Napoli,IT1,Defensive Midfield,32.1,10.0,7.84,5.89,5.01
+193004,Waldemar Anton,Borussia Dortmund,L1,Centre-Back,30.5,18.0,11.07,8.71,7.36
+193082,Alejandro Grimaldo,Bayer 04 Leverkusen,L1,Left-Back,31.3,20.0,12.64,9.96,8.28
+193098,Álex Moreno,Girona FC,ES1,Left-Back,33.6,3.0,2.29,1.56,1.24
+193116,John McGinn,Aston Villa,GB1,Central Midfield,32.2,13.0,9.08,6.99,5.9
+193256,Gauthier Gallon,FCV Dender EH,BE1,Goalkeeper,33.7,0.6,0.71,0.48,0.38
+193900,Marius Wolf,FC Augsburg,L1,Right-Back,31.6,2.5,1.56,1.06,0.85
+195488,Paulo Gazzaniga,Girona FC,ES1,Goalkeeper,35.0,1.8,1.49,1.05,0.81
+195736,Florian Grillitsch,SC Braga,PO1,Defensive Midfield,31.4,2.5,2.37,1.77,1.43
+195778,Alexander Nübel,VfB Stuttgart,L1,Goalkeeper,30.3,12.0,8.01,5.94,4.98
+196357,Jonathan Tah,Bayern Munich,L1,Centre-Back,30.9,28.0,15.72,12.09,10.01
+196813,Michael Zetterer,Eintracht Frankfurt,L1,Goalkeeper,31.5,4.0,2.69,1.92,1.56
+196829,Timon Wellenreuther,Feyenoord Rotterdam,NL1,Goalkeeper,31.1,5.0,3.58,2.73,2.27
+197300,Federico Bernardeschi,Bologna Football Club 1909,IT1,Right Winger,32.9,3.5,3.1,2.37,1.96
+197471,Roberto Gagliardini,Hellas Verona,IT1,Central Midfield,32.8,1.3,1.16,0.81,0.65
+197473,Alberto Grassi,US Cremonese,IT1,Defensive Midfield,31.9,1.4,1.37,0.94,0.76
+197747,Alessio Romagnoli,Società Sportiva Lazio S.p.A.,IT1,Centre-Back,32.0,6.0,4.94,3.5,2.81
+197838,Jamie Vardy,US Cremonese,IT1,Centre-Forward,40.0,1.0,1.34,0.93,0.74
+197929,Ivan Provedel,Società Sportiva Lazio S.p.A.,IT1,Goalkeeper,32.8,3.0,2.72,1.92,1.54
+198006,Rafa Soares,FC Famalicão,PO1,Left-Back,31.7,1.0,1.13,0.76,0.62
+198008,André Silva,Elche CF,ES1,Centre-Forward,31.2,3.0,2.7,2.05,1.61
+198116,Federico Dimarco,Inter Milan,IT1,Left-Back,29.2,50.0,41.76,30.91,25.44
+199248,Bryan Cristante,Associazione Sportiva Roma,IT1,Defensive Midfield,31.9,7.0,5.85,4.4,3.68
+199527,Jacob Murphy,Newcastle United,GB1,Right Winger,31.9,12.0,7.93,5.9,4.86
+199733,Danilo Cataldi,Società Sportiva Lazio S.p.A.,IT1,Defensive Midfield,32.4,3.5,3.24,2.31,1.85
+199953,Caleb Ekuban,Genoa CFC,IT1,Centre-Forward,32.8,1.2,1.37,0.96,0.77
+202788,Robin Pröpper,FC Twente Enschede,NL1,Centre-Back,33.3,1.2,1.02,0.73,0.58
+202886,Ruben Loftus-Cheek,AC Milan,IT1,Central Midfield,31.0,8.5,5.54,4.16,3.43
+203043,Pedro Bigas,Elche CF,ES1,Centre-Back,36.7,0.3,0.59,0.4,0.32
+203123,Haris Tabakovic,Borussia Mönchengladbach,L1,Centre-Forward,32.6,3.5,3.05,2.33,1.8
+203348,Chancel Mbemba,LOSC Lille,FR1,Centre-Back,32.4,2.0,1.64,1.22,1.0
+203357,Ryan Thomas,PEC Zwolle,NL1,Defensive Midfield,32.1,0.65,0.72,0.49,0.39
+203460,Jack Grealish,Everton FC,GB1,Left Winger,31.4,20.0,13.48,9.84,7.84
+203746,Ruben Aguilar,RC Lens,FR1,Right-Back,33.7,2.5,1.77,1.29,1.05
+203938,Branco van den Boomen,Angers SCO,FR1,Central Midfield,31.5,2.5,1.74,1.22,0.99
+205128,Mattijs Branderhorst,Fortuna Sittardia Combinatie,NL1,Goalkeeper,33.0,0.8,0.8,0.54,0.43
+205550,Marco Ilaimaharitra,Standard Liège,BE1,Defensive Midfield,31.5,0.8,1.0,0.7,0.54
+205562,Thomas Lemar,Girona FC,ES1,Attacking Midfield,31.2,1.8,1.33,0.9,0.72
+205938,Mario Pašalić,Atalanta BC,IT1,Central Midfield,31.9,6.0,5.38,4.22,3.46
+205940,Marko Pjaca,FC Twente Enschede,NL1,Left Winger,31.7,1.5,1.16,0.81,0.64
+206040,Raúl Jiménez,Fulham FC,GB1,Centre-Forward,35.7,3.0,3.42,2.47,1.93
+206050,Paulo Dybala,Associazione Sportiva Roma,IT1,Second Striker,33.2,5.0,4.69,3.65,2.9
+206746,Kenny Tete,Fulham FC,GB1,Right-Back,31.3,8.0,4.75,3.32,2.69
+207014,Will Hughes,Crystal Palace,GB1,Central Midfield,31.8,5.0,3.54,2.53,2.02
+207015,Vincent Janssen,Royal Antwerp FC,BE1,Centre-Forward,32.6,4.0,3.87,2.66,2.07
+207623,Visar Musliu,Sint-Truidense VV,BE1,Centre-Back,32.2,1.0,1.11,0.84,0.65
+207877,Ruslan Malinovskyi,Genoa CFC,IT1,Central Midfield,33.7,2.5,2.15,1.53,1.22
+207917,Alberto Moreno,Como 1907,IT1,Left-Back,34.5,1.0,1.12,0.82,0.66
+208552,Siebe Schrijvers,Oud-Heverlee Leuven,BE1,Central Midfield,30.5,1.5,1.38,0.94,0.73
+211474,Ali Abdi,OGC Nice,FR1,Left-Back,33.1,2.0,1.43,1.08,0.88
+211637,Kiki Kouyaté,Royal Antwerp FC,BE1,Centre-Back,29.8,1.5,1.45,0.94,0.74
+212723,Djibril Sow,Sevilla FC,ES1,Central Midfield,29.9,7.5,5.67,3.7,2.93
+212862,Álex Remiro,Real Sociedad,ES1,Goalkeeper,31.8,9.0,5.78,4.04,3.21
+213260,Rubén García,CA Osasuna,ES1,Right Winger,33.5,1.6,1.28,0.92,0.71
+213670,Lucas Torró,CA Osasuna,ES1,Defensive Midfield,32.5,2.5,2.0,1.39,1.1
+215977,Adrien Thomasson,RC Lens,FR1,Central Midfield,33.1,4.0,3.23,2.44,1.91
+216569,Jérémie Boga,Juventus FC,IT1,Left Winger,30.0,8.0,6.59,5.09,4.19
+216870,Nacho Vidal,Real Oviedo,ES1,Right-Back,32.0,1.2,0.97,0.66,0.52
+217144,Aleix Febas,Elche CF,ES1,Central Midfield,31.0,5.0,3.54,2.52,1.97
+217879,Patrik Hrosovsky,KRC Genk,BE1,Central Midfield,34.7,1.3,1.19,0.87,0.69
+221150,Dakonam Djené,Getafe CF,ES1,Centre-Back,35.0,1.4,1.24,0.89,0.68
+221322,José Gayà,Valencia CF,ES1,Left-Back,31.6,4.0,2.65,1.81,1.44
+222855,Jesper Karlström,Udinese Calcio,IT1,Defensive Midfield,31.6,4.0,3.7,2.72,2.14
+223367,Fredrik Aursnes,SL Benfica,PO1,Central Midfield,31.1,15.0,10.72,8.31,6.93
+223967,Konrad Laimer,Bayern Munich,L1,Right-Back,29.6,32.0,18.89,13.67,11.26
+223974,Stefan Posch,1.FSV Mainz 05,L1,Centre-Back,29.7,6.0,4.12,2.65,2.14
+223979,Xaver Schlager,RB Leipzig,L1,Central Midfield,29.3,10.0,6.09,4.04,3.32
+225122,Gonçalo Guedes,Real Sociedad,ES1,Left Winger,30.1,6.0,5.16,3.69,2.94
+225569,Kerim Mrabti,KV Mechelen,BE1,Attacking Midfield,32.7,1.2,1.05,0.7,0.55
+225593,Pere Milla,RCD Espanyol Barcelona,ES1,Left Winger,34.3,1.0,0.99,0.7,0.55
+225657,Philipp Lienhart,SC Freiburg,L1,Centre-Back,30.5,10.0,6.04,4.4,3.64
+226012,David Soria,Getafe CF,ES1,Goalkeeper,33.8,2.8,2.27,1.63,1.27
+226524,Morten Thorsby,Genoa CFC,IT1,Central Midfield,30.7,2.8,2.59,1.84,1.49
+227039,Younes Namli,PEC Zwolle,NL1,Right Winger,32.6,1.0,0.95,0.66,0.52
+227084,Benedikt Gimber,1. Fußballclub Heidenheim 1846,L1,Centre-Back,29.9,1.5,1.25,0.81,0.65
+227110,Jordan Torunarigha,Hamburger SV,L1,Centre-Back,29.4,4.0,3.08,2.01,1.6
+228645,Wout Weghorst,Ajax Amsterdam,NL1,Centre-Forward,34.4,2.0,1.74,1.29,1.05
+228948,Thilo Kehrer,AS Monaco,FR1,Centre-Back,30.3,12.0,8.11,6.04,5.19
+229006,Franck Honorat,Borussia Mönchengladbach,L1,Right Winger,30.4,7.0,4.54,3.2,2.58
+229604,Gerónimo Rulli,Olympique Marseille,FR1,Goalkeeper,34.7,6.0,4.33,3.2,2.68
+230784,Thomas Partey,Villarreal CF,ES1,Defensive Midfield,33.6,2.0,1.47,1.08,0.88
+232219,Brandley Kuwas,FC Volendam,NL1,Right Winger,34.3,0.25,0.48,0.32,0.25
+232271,Sofiane Boufal,Le Havre AC,FR1,Attacking Midfield,33.3,1.8,1.46,1.03,0.81
+232320,Atakan Karazor,VfB Stuttgart,L1,Defensive Midfield,30.3,8.0,5.21,3.86,3.22
+232454,Nadiem Amiri,1.FSV Mainz 05,L1,Central Midfield,30.2,17.0,9.4,7.18,5.69
+234029,Grischa Prömel,TSG 1899 Hoffenheim,L1,Central Midfield,32.0,3.5,2.55,1.81,1.45
+234193,Birger Verstraete,Oud-Heverlee Leuven,BE1,Defensive Midfield,32.8,0.9,1.01,0.69,0.54
+234523,Antonio Sanabria,US Cremonese,IT1,Centre-Forward,30.9,1.8,1.75,1.22,0.99
+234803,Andrew Robertson,Liverpool FC,GB1,Left-Back,32.9,7.0,5.18,3.67,3.11
+234811,Rui Silva,Sporting CP,PO1,Goalkeeper,32.9,7.0,5.9,4.46,3.73
+235108,Luuk Koopmans,Fortuna Sittardia Combinatie,NL1,Goalkeeper,33.2,0.2,0.38,0.26,0.21
+235931,Alessandro Deiola,Cagliari Calcio,IT1,Central Midfield,31.5,1.5,1.31,0.92,0.74
+236168,Brandon Mechele,Club Brugge KV,BE1,Centre-Back,34.0,2.8,3.07,2.36,1.95
+236490,Ola Aina,Nottingham Forest,GB1,Right-Back,30.3,18.0,9.79,7.22,6.02
+236966,Adam Dzwigala,FC St. Pauli,L1,Centre-Back,31.3,0.8,0.81,0.55,0.44
+237244,Marco Rente,FC Groningen,NL1,Right-Back,29.9,1.3,1.21,0.78,0.6
+237658,Michel Aebischer,Pisa Sporting Club,IT1,Central Midfield,30.0,4.0,3.29,2.26,1.85
+237662,Breel Embolo,Stade Rennais FC,FR1,Centre-Forward,29.9,15.0,11.65,7.82,6.37
+238055,Rafa Silva,SL Benfica,PO1,Second Striker,33.7,4.0,3.96,3.12,2.45
+238266,Duje Caleta-Car,Real Sociedad,ES1,Centre-Back,30.3,2.8,2.31,1.66,1.31
+238367,Cassiano,Casa Pia AC,PO1,Centre-Forward,37.6,0.15,0.47,0.32,0.25
+238407,Alexander Sørloth,Atlético de Madrid,ES1,Centre-Forward,31.1,18.0,12.25,9.94,8.34
+238537,Wladimiro Falcone,US Lecce,IT1,Goalkeeper,31.8,3.5,3.24,2.32,1.85
+238626,Laurent Abergel,FC Lorient,FR1,Defensive Midfield,34.0,1.8,1.56,1.13,0.89
+239647,Aiyegun Tosin,FC Lorient,FR1,Centre-Forward,28.6,1.8,1.98,1.38,1.06
+239743,Przemyslaw Frankowski,Stade Rennais FC,FR1,Right-Back,31.8,6.0,3.68,2.52,2.09
+239802,Adam Marusic,Società Sportiva Lazio S.p.A.,IT1,Right-Back,34.3,2.5,2.1,1.5,1.19
+239962,Denis Vavro,VfL Wolfsburg,L1,Centre-Back,30.8,5.0,3.12,2.12,1.72
+240306,Bruno Fernandes,Manchester United,GB1,Attacking Midfield,32.4,35.0,22.83,17.12,13.63
+240414,Alex Meret,SSC Napoli,IT1,Goalkeeper,29.8,8.0,6.04,4.08,3.44
+240692,Reinildo Mandava,Sunderland AFC,GB1,Left-Back,33.0,4.0,3.11,2.17,1.77
+240897,Arturo Calabresi,Pisa Sporting Club,IT1,Centre-Back,30.8,0.8,1.02,0.72,0.58
+241527,Federico Bonazzoli,US Cremonese,IT1,Centre-Forward,29.7,2.5,2.99,2.03,1.63
+241641,Bernardo Silva,Manchester City,GB1,Attacking Midfield,32.4,22.0,13.29,10.2,8.52
+241923,Lorenzo Montipò,Hellas Verona,IT1,Goalkeeper,30.9,1.2,1.31,0.92,0.73
+242086,Patrik Schick,Bayer 04 Leverkusen,L1,Centre-Forward,31.0,18.0,12.65,9.99,8.23
+242606,Josh Cullen,Burnley FC,GB1,Central Midfield,30.8,4.0,3.53,2.47,1.99
+242631,Alex Iwobi,Fulham FC,GB1,Left Winger,30.7,20.0,13.39,9.73,7.72
+242661,Manolis Saliakas,FC St. Pauli,L1,Right-Back,30.3,2.0,1.42,1.0,0.79
+243028,Jan Bednarek,FC Porto,PO1,Centre-Back,30.8,11.0,8.5,6.55,5.54
+244221,Christian Burgess,Union Saint-Gilloise,BE1,Centre-Back,35.3,1.8,2.02,1.54,1.26
+245056,Saša Lukić,Fulham FC,GB1,Central Midfield,30.4,10.0,7.0,4.85,3.97
+245537,Nabil Bentaleb,LOSC Lille,FR1,Defensive Midfield,32.1,4.5,3.31,2.46,2.02
+246291,Diego Llorente,Real Betis Balompié,ES1,Centre-Back,33.4,2.5,1.8,1.34,1.11
+246968,Ayoze Pérez,Villarreal CF,ES1,Centre-Forward,33.5,5.0,4.12,3.31,2.64
+248454,Nikola Vasilj,FC St. Pauli,L1,Goalkeeper,31.1,4.5,3.09,2.06,1.66
+248658,Vasilios Barkas,FC Utrecht,NL1,Goalkeeper,32.6,3.0,2.41,1.78,1.46
+248738,Sergio Herrera,CA Osasuna,ES1,Goalkeeper,33.6,2.8,2.32,1.64,1.27
+248999,Lucas Höler,SC Freiburg,L1,Centre-Forward,32.5,3.0,2.27,1.62,1.25
+249303,Dennis Eckert Ayensa,Standard Liège,BE1,Centre-Forward,30.0,2.0,1.76,1.23,0.97
+249513,Diego Rico,Getafe CF,ES1,Left-Back,33.9,1.0,0.88,0.61,0.48
+249565,Youri Tielemans,Aston Villa,GB1,Central Midfield,29.7,30.0,17.49,12.21,10.1
+249636,Gautier Lloris,Le Havre AC,FR1,Centre-Back,31.5,3.0,2.58,1.86,1.49
+249730,Guillermo Maripán,Torino FC,IT1,Centre-Back,32.7,2.0,1.75,1.25,1.0
+249994,José Sá,Wolverhampton Wanderers,GB1,Goalkeeper,34.0,3.5,2.9,2.01,1.61
+250426,Adam Armstrong,Wolverhampton Wanderers,GB1,Centre-Forward,29.9,6.0,5.99,3.89,3.16
+250440,Danny Bakker,SC Telstar,NL1,Centre-Back,32.0,0.45,0.69,0.47,0.36
+250464,Clint Leemans,NAC Breda,NL1,Central Midfield,31.3,0.4,0.51,0.34,0.27
+250543,Nordin Jackers,Club Brugge KV,BE1,Goalkeeper,29.4,1.2,1.36,0.94,0.77
+250779,Brendan Chardonnet,Stade Brestois 29,FR1,Centre-Back,32.1,4.0,3.3,2.33,1.86
+250845,José María Giménez,Atlético de Madrid,ES1,Centre-Back,32.0,9.0,5.42,3.83,3.2
+251075,Zeki Çelik,Associazione Sportiva Roma,IT1,Right-Back,29.9,14.0,9.83,7.01,5.88
+251299,Finn Dahmen,FC Augsburg,L1,Goalkeeper,28.8,12.0,8.35,5.26,4.14
+251302,Niklas Dorsch,1. Fußballclub Heidenheim 1846,L1,Defensive Midfield,29.0,2.5,2.13,1.32,1.07
+251322,Philipp Köhn,AS Monaco,FR1,Goalkeeper,28.8,3.5,3.01,2.03,1.71
+251876,Pablo Maffeo,RCD Mallorca,ES1,Right-Back,29.5,3.0,2.44,1.6,1.27
+251878,Aarón Martín,Genoa CFC,IT1,Left-Back,29.7,5.0,4.98,3.44,2.72
+253677,Tyrone Mings,Aston Villa,GB1,Centre-Back,33.8,3.0,2.66,1.98,1.63
+255495,Unai Elgezabal,Levante UD,ES1,Centre-Back,33.7,0.5,0.67,0.47,0.37
+255508,Iñaki Williams,Athletic Bilbao,ES1,Right Winger,32.6,8.0,4.88,3.41,2.7
+255942,Nicolò Barella,Inter Milan,IT1,Central Midfield,29.9,50.0,32.74,24.16,19.81
+256267,Vedat Muriqi,RCD Mallorca,ES1,Centre-Forward,32.7,4.5,3.91,3.09,2.37
+256339,Emil Audero,US Cremonese,IT1,Goalkeeper,30.0,2.8,2.77,1.96,1.59
+256448,Gianluca Mancini,Associazione Sportiva Roma,IT1,Centre-Back,30.8,15.0,10.92,8.55,7.21
+257062,Álvaro García,Rayo Vallecano,ES1,Left Winger,34.2,1.5,1.42,1.04,0.79
+257376,Domingos Duarte,Getafe CF,ES1,Centre-Back,31.9,0.8,0.95,0.69,0.53
+257455,João Palhinha,Tottenham Hotspur,GB1,Defensive Midfield,31.5,15.0,11.12,8.28,6.98
+257474,Vanja Milinković-Savić,SSC Napoli,IT1,Goalkeeper,29.9,20.0,14.36,10.41,8.8
+257732,Amir Rrahmani,SSC Napoli,IT1,Centre-Back,32.9,10.0,7.25,5.44,4.53
+257814,Gregor Kobel,Borussia Dortmund,L1,Goalkeeper,29.1,40.0,24.53,16.96,14.08
+257986,Damon Mirani,Heracles Almelo,NL1,Centre-Back,30.7,0.45,0.66,0.44,0.34
+258004,Rúben Dias,Manchester City,GB1,Centre-Back,29.7,55.0,36.65,27.15,22.46
+258005,João Carvalho,GD Estoril Praia,PO1,Attacking Midfield,29.9,5.0,4.98,3.31,2.64
+258364,Calvin Verdonk,LOSC Lille,FR1,Left-Back,29.7,2.5,2.13,1.47,1.23
+258827,Jari Vandeputte,US Cremonese,IT1,Central Midfield,30.9,3.0,2.99,2.14,1.72
+258889,Dominic Solanke,Tottenham Hotspur,GB1,Centre-Forward,29.3,28.0,20.03,14.8,11.64
+258919,Dean Henderson,Crystal Palace,GB1,Goalkeeper,29.9,28.0,19.0,13.02,10.27
+258923,Marcus Rashford,FC Barcelona,ES1,Left Winger,29.2,40.0,30.1,22.38,17.81
+258987,Carl Starfelt,Celta de Vigo,ES1,Centre-Back,31.6,4.5,2.89,2.13,1.75
+260827,Joachim Andersen,Fulham FC,GB1,Centre-Back,30.6,20.0,14.08,10.3,8.27
+261504,Aleix García,Bayer 04 Leverkusen,L1,Central Midfield,29.6,20.0,12.93,9.09,7.56
+261905,Suat Serdar,Hellas Verona,IT1,Central Midfield,29.8,2.8,2.47,1.62,1.32
+261927,Ricardo Horta,SC Braga,PO1,Left Winger,32.3,9.0,8.29,6.6,5.43
+262226,Timothy Castagne,Fulham FC,GB1,Right-Back,31.1,8.0,4.99,3.58,2.86
+262396,Unai Simón,Athletic Bilbao,ES1,Goalkeeper,29.6,22.0,14.96,10.35,8.6
+262749,David Raya,Arsenal FC,GB1,Goalkeeper,31.3,30.0,18.97,14.44,11.99
+262939,Johan Mojica,RCD Mallorca,ES1,Left-Back,34.4,1.5,1.27,0.88,0.68
+262980,Jefferson Lerma,Crystal Palace,GB1,Defensive Midfield,32.2,6.0,5.6,3.96,3.15
+263236,Kevin Danso,Tottenham Hotspur,GB1,Centre-Back,28.3,20.0,15.64,10.7,8.93
+263555,Jeff Hardeveld,SC Telstar,NL1,Left Midfield,31.9,0.45,0.73,0.5,0.39
+263918,Aleksandr Golovin,AS Monaco,FR1,Attacking Midfield,30.6,18.0,9.92,7.5,6.3
+264372,Viktor Tsygankov,Girona FC,ES1,Right Winger,29.2,15.0,10.27,6.56,5.23
+264960,Robin Fellhauer,FC Augsburg,L1,Defensive Midfield,29.0,3.5,3.48,2.22,1.74
+265088,Manuel Locatelli,Juventus FC,IT1,Defensive Midfield,29.0,25.0,20.18,14.22,11.83
+265324,Victor Edvardsen,Go Ahead Eagles,NL1,Centre-Forward,31.0,0.8,1.06,0.78,0.62
+265625,Ajdin Hrustic,Heracles Almelo,NL1,Central Midfield,30.5,0.6,0.74,0.5,0.39
+267160,Adam Buksa,Udinese Calcio,IT1,Centre-Forward,30.5,3.5,3.23,2.33,1.85
+268112,Gyrano Kerk,Royal Antwerp FC,BE1,Right Winger,31.1,3.0,2.62,1.77,1.4
+268327,Mathias Rasmussen,Union Saint-Gilloise,BE1,Central Midfield,29.1,2.0,1.81,1.22,0.97
+268670,Gerard Gumbau,Rayo Vallecano,ES1,Defensive Midfield,32.1,1.2,1.23,0.85,0.66
+270055,Kiki,Avs Futebol,PO1,Left-Back,32.1,0.3,0.52,0.35,0.28
+270171,Vitaly Janelt,Brentford FC,GB1,Defensive Midfield,28.7,16.0,13.26,8.63,7.1
+270541,Serhou Guirassy,Borussia Dortmund,L1,Centre-Forward,30.8,32.0,21.5,17.39,14.13
+271549,Ronald Koeman Jr.,SC Telstar,NL1,Goalkeeper,31.7,0.7,0.79,0.54,0.42
+271743,Henk Veerman,FC Volendam,NL1,Centre-Forward,35.9,0.25,0.5,0.34,0.26
+272206,Tobias Lauritsen,Sparta Rotterdam,NL1,Centre-Forward,29.4,3.5,3.89,2.68,2.06
+272278,Chris Führich,VfB Stuttgart,L1,Left Winger,29.0,12.0,8.96,6.32,5.22
+272812,Kingsley Ehizibue,Udinese Calcio,IT1,Right-Back,31.6,2.0,1.51,1.06,0.86
+272930,Jamiro Monteiro,PEC Zwolle,NL1,Central Midfield,33.1,0.65,0.68,0.46,0.36
+273132,Robin Gosens,ACF Fiorentina,IT1,Left-Back,32.5,4.0,3.46,2.41,1.97
+274862,Moses Simon,Paris FC,FR1,Left Winger,31.5,7.0,4.79,3.3,2.68
+275218,Augusto Batalla,Rayo Vallecano,ES1,Goalkeeper,30.7,6.0,4.46,3.21,2.53
+276111,David Costas,Real Oviedo,ES1,Centre-Back,31.8,1.2,1.11,0.78,0.61
+277033,David Brooks,AFC Bournemouth,GB1,Right Winger,29.5,12.0,8.64,5.75,4.74
+277384,Martin Valjent,RCD Mallorca,ES1,Centre-Back,31.1,3.0,2.62,1.89,1.47
+278296,Antonio Raíllo,RCD Mallorca,ES1,Centre-Back,35.3,1.0,1.02,0.72,0.56
+278332,Florian Neuhaus,Borussia Mönchengladbach,L1,Central Midfield,29.8,2.5,1.76,1.12,0.9
+278359,Borja Iglesias,Celta de Vigo,ES1,Centre-Forward,34.0,2.8,2.68,2.1,1.66
+278531,Sebastiano Luperto,Cagliari Calcio,IT1,Centre-Back,30.4,4.0,3.79,2.77,2.19
+278837,Luis Rioja,Valencia CF,ES1,Right Winger,33.3,1.8,1.48,1.07,0.83
+279455,Harry Wilson,Fulham FC,GB1,Right Winger,29.8,25.0,19.0,13.09,10.35
+279823,Stefano Moreo,Pisa Sporting Club,IT1,Centre-Forward,33.5,1.2,1.33,0.94,0.75
+280575,Elvis Rexhbecaj,FC Augsburg,L1,Central Midfield,29.2,3.5,2.43,1.54,1.23
+281769,Mario Hermoso,Associazione Sportiva Roma,IT1,Centre-Back,31.6,7.0,5.91,4.56,3.75
+281963,Lucas Hernández,Paris Saint-Germain,FR1,Left-Back,30.9,18.0,10.4,7.36,6.27
+281989,Luis Milla,Getafe CF,ES1,Central Midfield,32.3,3.5,2.78,2.06,1.61
+282144,Marin Pongracic,ACF Fiorentina,IT1,Centre-Back,29.3,6.5,5.98,3.98,3.22
+282388,Giovanni Simeone,Torino FC,IT1,Centre-Forward,31.5,7.0,6.48,4.72,3.74
+282411,Marcos Llorente,Atlético de Madrid,ES1,Right-Back,32.0,20.0,11.28,8.44,6.97
+282660,Maximilian Mittelstädt,VfB Stuttgart,L1,Left-Back,29.8,18.0,11.07,8.04,6.67
+283170,Iñaki Peña,Elche CF,ES1,Goalkeeper,27.9,4.0,3.27,2.16,1.72
+283196,Kasper Dolberg,Ajax Amsterdam,NL1,Centre-Forward,29.3,7.0,6.32,4.3,3.57
+283227,Rasmus Nicolaisen,FC Toulouse,FR1,Centre-Back,29.8,5.0,4.16,2.83,2.24
+283497,Mathias Honsak,1. Fußballclub Heidenheim 1846,L1,Left Winger,30.1,1.7,1.17,0.79,0.63
+283628,Tomáš Souček,West Ham United,GB1,Defensive Midfield,31.9,10.0,7.76,5.46,4.4
+283735,Mattia Zaccagni,Società Sportiva Lazio S.p.A.,IT1,Left Winger,31.6,7.5,5.49,3.89,3.14
+283994,Ludovic Ajorque,Stade Brestois 29,FR1,Centre-Forward,32.9,3.0,3.17,2.3,1.8
+284270,Moritz Nicolas,Borussia Mönchengladbach,L1,Goalkeeper,29.2,8.0,6.0,3.75,3.03
+284430,Aarón Escandell,Real Oviedo,ES1,Goalkeeper,31.3,3.0,2.62,1.83,1.46
+284730,Manuel Akanji,Inter Milan,IT1,Centre-Back,31.5,17.0,11.91,9.14,7.74
+284732,Ramy Bensebaini,Borussia Dortmund,L1,Centre-Back,31.8,7.0,5.1,4.01,3.39
+284739,Sandro Lima,FC Alverca,PO1,Centre-Forward,36.2,0.15,0.52,0.35,0.28
+284854,Carles Aleñá,Deportivo Alavés,ES1,Central Midfield,29.0,3.0,2.67,1.68,1.34
+284857,Marc Cucurella,Chelsea FC,GB1,Left-Back,28.5,50.0,39.95,27.17,21.72
+284883,Fran Navarro,SC Braga,PO1,Centre-Forward,29.0,4.0,4.98,3.47,2.82
+285845,Ainsley Maitland-Niles,Olympique Lyon,FR1,Right-Back,29.4,10.0,7.43,5.07,4.3
+286007,Benoît Nyssen,Zulte Waregem,BE1,Right-Back,29.3,0.6,0.83,0.52,0.41
+286047,Guglielmo Vicario,Tottenham Hotspur,GB1,Goalkeeper,30.3,18.0,12.64,9.28,7.8
+286297,Lorenzo Pellegrini,Associazione Sportiva Roma,IT1,Attacking Midfield,30.6,8.0,5.6,4.46,3.65
+286384,Eric Bailly,Real Oviedo,ES1,Centre-Back,32.8,1.2,1.05,0.73,0.58
+287579,Sofyan Amrabat,Real Betis Balompié,ES1,Defensive Midfield,30.4,10.0,6.45,4.58,3.88
+288225,Ludovic Blas,Stade Rennais FC,FR1,Right Midfield,29.0,10.0,7.37,4.85,3.95
+288230,Ousmane Dembélé,Paris Saint-Germain,FR1,Centre-Forward,29.7,100.0,60.29,46.23,36.75
+288259,Michael Verrips,FCV Dender EH,BE1,Goalkeeper,30.1,0.45,0.62,0.42,0.34
+288340,Phillip Tietz,1.FSV Mainz 05,L1,Centre-Forward,29.5,4.0,3.54,2.28,1.81
+289255,Andoni Gorosabel,Athletic Bilbao,ES1,Right-Back,30.5,3.0,2.12,1.51,1.24
+289257,Jon Guridi,Deportivo Alavés,ES1,Central Midfield,31.9,1.8,1.2,0.83,0.66
+289446,Yerry Mina,Cagliari Calcio,IT1,Centre-Back,32.3,2.5,2.15,1.54,1.24
+289584,Laurent Lemoine,Zulte Waregem,BE1,Centre-Back,28.7,0.8,1.12,0.71,0.55
+289835,Jens Stage,SV Werder Bremen,L1,Central Midfield,30.2,14.0,7.44,5.06,4.15
+290017,Hassane Kamara,Udinese Calcio,IT1,Left-Back,32.9,3.0,2.46,1.7,1.39
+290249,Mauro Arambarri,Getafe CF,ES1,Central Midfield,31.3,8.0,5.21,3.76,2.96
+290346,André Ferreira,Moreirense FC,PO1,Goalkeeper,30.6,0.6,0.8,0.56,0.44
+290537,Jean Butez,Como 1907,IT1,Goalkeeper,31.6,8.0,6.35,4.77,3.86
+290587,Ellyes Skhiri,Eintracht Frankfurt,L1,Defensive Midfield,31.7,5.0,3.1,2.24,1.83
+290862,Maxime Lopez,Paris FC,FR1,Defensive Midfield,29.1,5.0,4.72,3.07,2.44
+291200,Moussa Niakhaté,Olympique Lyon,FR1,Centre-Back,30.9,15.0,9.95,7.5,6.34
+291222,Jean-Luc Dompé,Hamburger SV,L1,Left Winger,31.4,2.5,1.62,1.11,0.89
+291939,Samu,Vitória Guimarães SC,PO1,Attacking Midfield,30.7,2.5,2.21,1.51,1.21
+292246,Hee-chan Hwang,Wolverhampton Wanderers,GB1,Centre-Forward,31.0,6.0,5.6,3.92,3.17
+292534,Eric Smith,FC St. Pauli,L1,Centre-Back,30.0,5.0,3.57,2.43,1.96
+292808,Wout Faes,AS Monaco,FR1,Centre-Back,28.8,10.0,7.5,5.04,4.29
+293200,Nikola Vlašić,Torino FC,IT1,Attacking Midfield,29.3,10.0,8.36,5.43,4.44
+293281,Jacob Bruun Larsen,Burnley FC,GB1,Left Winger,28.3,4.0,4.22,2.78,2.23
+293385,Dani Olmo,FC Barcelona,ES1,Attacking Midfield,28.7,60.0,37.09,27.25,22.07
+293388,Oriol Rey,Levante UD,ES1,Defensive Midfield,28.9,1.8,1.78,1.14,0.91
+294321,Ferro,GD Estoril Praia,PO1,Centre-Back,29.8,1.0,1.29,0.84,0.66
+295630,Dimitrios Giannoulis,FC Augsburg,L1,Left-Back,31.3,3.0,2.27,1.57,1.26
+296227,Iván Márquez,Fortuna Sittardia Combinatie,NL1,Centre-Back,32.6,0.45,0.61,0.42,0.33
+297070,Hamari Traoré,Paris FC,FR1,Right-Back,35.0,1.5,1.11,0.77,0.61
+297212,Joe Rodon,Leeds United,GB1,Centre-Back,29.2,18.0,15.33,10.48,8.54
+297583,Woo-yeong Jeong,1.FC Union Berlin,L1,Attacking Midfield,27.3,3.5,2.94,1.86,1.49
+297693,Pelle Clement,Sparta Rotterdam,NL1,Central Midfield,30.7,0.6,0.67,0.46,0.35
+298197,Antonio Sivera,Deportivo Alavés,ES1,Goalkeeper,30.4,6.0,4.67,3.3,2.59
+298583,Eray Cömert,Valencia CF,ES1,Centre-Back,28.9,2.5,2.23,1.45,1.16
+298603,Miro Muheim,Hamburger SV,L1,Left-Back,28.8,5.0,4.33,2.74,2.19
+298976,Borja Mayoral,Getafe CF,ES1,Centre-Forward,29.8,6.0,5.56,3.94,3.07
+301238,Michele Di Gregorio,Juventus FC,IT1,Goalkeeper,29.5,10.0,8.39,5.92,5.05
+301696,Stijn van Gassel,Excelsior Rotterdam,NL1,Goalkeeper,30.2,1.0,1.05,0.72,0.56
+302371,Toni Martínez,Deportivo Alavés,ES1,Centre-Forward,29.5,7.5,7.53,5.45,4.19
+303219,Jeff Chabot,VfB Stuttgart,L1,Centre-Back,28.9,15.0,9.87,6.72,5.64
+303254,Fikayo Tomori,AC Milan,IT1,Centre-Back,29.1,17.0,13.74,9.49,7.72
+303259,Dodi Lukébakio,SL Benfica,PO1,Right Winger,29.3,15.0,11.34,7.92,6.55
+303657,Ionuț Radu,Celta de Vigo,ES1,Goalkeeper,29.6,9.0,6.96,4.75,4.02
+305946,José Gomes,CD Nacional,PO1,Left-Back,30.5,1.0,1.24,0.85,0.67
+305947,Albert Gudmundsson,ACF Fiorentina,IT1,Second Striker,29.6,12.0,10.05,6.59,5.43
+306024,Dominic Calvert-Lewin,Leeds United,GB1,Centre-Forward,29.8,22.0,18.29,13.77,10.73
+307870,Shogo Taniguchi,Sint-Truidense VV,BE1,Centre-Back,35.5,0.75,0.98,0.75,0.59
+308279,Rolando Mandragora,ACF Fiorentina,IT1,Defensive Midfield,29.6,9.0,8.43,5.57,4.59
+309110,Brais Méndez,Real Sociedad,ES1,Attacking Midfield,30.0,8.0,4.84,3.37,2.71
+310131,Mathieu Maertens,Oud-Heverlee Leuven,BE1,Attacking Midfield,31.8,0.6,0.69,0.47,0.36
+311044,Alfonso Espino,Rayo Vallecano,ES1,Left-Back,35.0,0.9,0.87,0.61,0.48
+312493,Vito van Crooij,Sparta Rotterdam,NL1,Attacking Midfield,31.0,0.9,0.8,0.54,0.42
+313094,Jordan Lotomba,Feyenoord Rotterdam,NL1,Right-Back,28.3,3.5,2.58,1.69,1.41
+314241,Josh Laurent,Burnley FC,GB1,Central Midfield,31.7,1.5,1.32,0.93,0.73
+314288,Lukas Nmecha,Leeds United,GB1,Centre-Forward,28.1,10.0,11.25,7.72,6.06
+314353,Trent Alexander-Arnold,Real Madrid,ES1,Right-Back,28.3,60.0,35.48,24.33,20.07
+314367,Marcus Edwards,Burnley FC,GB1,Right Winger,28.1,6.0,5.93,3.85,3.09
+314398,Jae-sung Lee,1.FSV Mainz 05,L1,Attacking Midfield,34.4,2.0,1.28,0.9,0.71
+314678,Brahim Díaz,Real Madrid,ES1,Right Winger,27.5,35.0,24.74,18.48,14.78
+314875,Jarrod Bowen,West Ham United,GB1,Right Winger,30.1,30.0,19.87,14.79,11.7
+314915,Siebe Horemans,FC Utrecht,NL1,Right-Back,28.6,3.0,2.52,1.62,1.31
+314944,Ricardo Mangas,Sporting CP,PO1,Left-Back,28.8,2.0,2.05,1.36,1.1
+315121,Justin Bijlow,Genoa CFC,IT1,Goalkeeper,29.0,4.0,3.88,2.56,2.09
+315211,Sherel Floranus,PEC Zwolle,NL1,Left-Back,28.4,0.8,1.09,0.67,0.51
+315254,Mees de Wit,AZ Alkmaar,NL1,Left-Back,28.8,6.0,5.78,3.84,3.0
+315283,Kaj Sierhuis,Fortuna Sittardia Combinatie,NL1,Centre-Forward,28.7,1.8,2.01,1.34,1.04
+315779,Christian Pulisic,AC Milan,IT1,Right Winger,28.3,40.0,28.23,20.84,16.44
+315853,Alessandro Bastoni,Inter Milan,IT1,Centre-Back,27.8,65.0,51.11,38.36,30.53
+315858,Gianluigi Donnarumma,Manchester City,GB1,Goalkeeper,27.9,45.0,35.93,26.32,21.04
+315865,Andrea Pinamonti,US Sassuolo,IT1,Centre-Forward,27.7,15.0,15.01,10.0,7.96
+315867,Gianluca Scamacca,Atalanta BC,IT1,Centre-Forward,28.0,25.0,23.52,16.61,13.6
+315969,Scott McTominay,SSC Napoli,IT1,Central Midfield,30.1,40.0,24.41,19.74,16.31
+316125,Ben Chilwell,RC Strasbourg Alsace,FR1,Left-Back,30.1,10.0,6.37,4.43,3.72
+316264,Martin Ødegaard,Arsenal FC,GB1,Attacking Midfield,28.1,65.0,42.06,30.08,24.14
+316709,Marsoni Sambu,FCV Dender EH,BE1,Right-Back,30.6,0.7,0.82,0.55,0.43
+316884,Dominik Greif,Olympique Lyon,FR1,Goalkeeper,29.8,9.0,6.57,4.57,3.89
+316934,Nikola Moro,Bologna Football Club 1909,IT1,Defensive Midfield,28.9,7.0,6.66,4.58,3.87
+317057,Adrian Semper,Pisa Sporting Club,IT1,Goalkeeper,29.0,1.8,1.98,1.26,1.03
+318204,David Raum,RB Leipzig,L1,Left-Back,28.7,25.0,16.48,11.1,8.7
+318470,Matvey Safonov,Paris Saint-Germain,FR1,Goalkeeper,27.9,30.0,19.59,13.87,11.32
+318523,Romain Perraud,LOSC Lille,FR1,Left-Back,29.3,7.0,6.12,4.08,3.4
+318528,Marcus Thuram,Inter Milan,IT1,Centre-Forward,29.4,50.0,42.77,32.97,26.6
+319623,Pedro Amaral,GD Estoril Praia,PO1,Left-Back,29.4,2.0,1.92,1.25,0.99
+319859,Mathias Jensen,Brentford FC,GB1,Central Midfield,31.0,10.0,7.27,5.22,4.21
+320748,Sebastian Szymanski,Stade Rennais FC,FR1,Attacking Midfield,27.7,12.0,8.88,6.24,5.05
+321247,Emiliano Buendía,Aston Villa,GB1,Left Winger,30.1,16.0,12.34,9.64,8.13
+321528,Denzel Dumfries,Inter Milan,IT1,Right-Back,30.7,25.0,13.52,10.52,8.74
+322305,Jean-Victor Makengo,FC Lorient,FR1,Attacking Midfield,28.6,6.0,4.88,3.17,2.53
+322517,Joël Schmied,1.FC Köln,L1,Centre-Back,28.3,3.0,2.67,1.69,1.36
+323167,Matteo Gabbia,AC Milan,IT1,Centre-Back,27.2,17.0,14.91,10.41,8.36
+323910,Mauro Júnior,PSV Eindhoven,NL1,Left-Back,27.7,18.0,13.35,9.36,7.65
+324278,Christoph Baumgartner,RB Leipzig,L1,Attacking Midfield,27.5,40.0,27.4,21.22,16.04
+324344,Dimitrios Limnios,Fortuna Sittardia Combinatie,NL1,Right Winger,28.6,1.3,1.35,0.87,0.68
+324358,Ollie Watkins,Aston Villa,GB1,Centre-Forward,31.0,25.0,20.41,16.31,13.3
+324377,Youssef Maleh,US Cremonese,IT1,Central Midfield,28.4,1.5,1.47,0.95,0.76
+324503,Vangelis Pavlidis,SL Benfica,PO1,Centre-Forward,28.2,28.0,29.89,22.74,18.15
+324690,Jonathan Ikoné,Paris FC,FR1,Right Winger,28.7,4.0,3.31,2.16,1.71
+324795,Mahdi Camara,Stade Rennais FC,FR1,Central Midfield,28.6,12.0,8.72,5.89,4.79
+324806,Jérémy Livolant,Casa Pia AC,PO1,Right Winger,29.0,2.5,2.73,1.73,1.38
+324811,Arnaud Nordin,Stade Rennais FC,FR1,Right Winger,28.6,4.0,3.35,2.2,1.79
+325443,Viktor Gyökeres,Arsenal FC,GB1,Centre-Forward,28.6,65.0,55.02,40.9,32.52
+326029,Donyell Malen,Associazione Sportiva Roma,IT1,Centre-Forward,28.0,45.0,41.12,31.58,25.57
+326031,Matthijs de Ligt,Manchester United,GB1,Centre-Back,27.4,30.0,21.03,15.11,12.3
+326329,Joris Kramer,Go Ahead Eagles,NL1,Centre-Back,30.5,1.8,1.76,1.25,1.0
+326330,Frenkie de Jong,FC Barcelona,ES1,Central Midfield,29.7,35.0,20.3,14.18,11.52
+326416,Dani Calvo,Real Oviedo,ES1,Centre-Back,32.8,0.9,0.94,0.65,0.52
+327251,Ridle Baku,RB Leipzig,L1,Right-Back,28.8,12.0,7.73,5.11,4.18
+328480,Pepelu,Valencia CF,ES1,Defensive Midfield,28.4,8.0,6.41,4.18,3.35
+328658,Kristoffer Ajer,Brentford FC,GB1,Centre-Back,28.8,18.0,14.75,9.86,7.93
+328784,Robin Koch,Eintracht Frankfurt,L1,Centre-Back,30.5,10.0,7.03,5.06,4.18
+329145,Diego Carlos,Como 1907,IT1,Centre-Back,33.8,5.0,3.86,2.95,2.35
+329723,Gil Dias,FC Famalicão,PO1,Right Winger,30.3,2.0,1.94,1.39,1.1
+330659,Justin Kluivert,AFC Bournemouth,GB1,Attacking Midfield,27.7,25.0,15.36,10.21,8.35
+331401,Manuel Lazzari,Società Sportiva Lazio S.p.A.,IT1,Right-Back,33.1,2.0,1.51,1.05,0.85
+331505,Óscar Mingueza,Celta de Vigo,ES1,Right-Back,27.7,18.0,12.53,8.49,6.89
+332560,Deiver Machado,FC Nantes,FR1,Left-Back,33.4,1.8,1.33,0.92,0.74
+332697,Weston McKennie,Juventus FC,IT1,Central Midfield,28.4,30.0,23.44,17.49,14.24
+332705,Tyler Adams,AFC Bournemouth,GB1,Defensive Midfield,27.9,25.0,20.25,13.4,10.96
+332889,Valentin Rongier,Stade Rennais FC,FR1,Central Midfield,32.1,8.0,5.05,3.68,2.99
+333014,Sander Berge,Fulham FC,GB1,Defensive Midfield,28.9,25.0,19.89,13.54,10.81
+333241,Joelinton,Newcastle United,GB1,Central Midfield,30.4,25.0,14.76,11.51,9.46
+333640,Joël Drommel,Sparta Rotterdam,NL1,Goalkeeper,30.2,4.0,2.95,2.05,1.62
+333647,Jonathan Burkardt,Eintracht Frankfurt,L1,Centre-Forward,26.5,30.0,23.02,16.11,12.67
+333903,Lars Ritzka,FC St. Pauli,L1,Left-Back,28.7,1.0,0.96,0.61,0.48
+334221,Amos Pieper,SV Werder Bremen,L1,Centre-Back,29.0,4.0,3.09,1.96,1.58
+334222,Lucas Boyé,Deportivo Alavés,ES1,Centre-Forward,30.9,5.0,4.13,3.16,2.49
+334526,Denis Zakaria,AS Monaco,FR1,Defensive Midfield,30.2,25.0,15.05,11.46,9.49
+334835,Toma Bašić,Società Sportiva Lazio S.p.A.,IT1,Central Midfield,30.1,3.0,2.78,1.99,1.61
+335103,Linton Maina,1.FC Köln,L1,Left Winger,27.6,3.0,2.78,1.75,1.38
+335209,Kevin Diks,Borussia Mönchengladbach,L1,Centre-Back,30.3,5.0,3.48,2.43,1.92
+335225,Manu Morlanes,RCD Mallorca,ES1,Central Midfield,28.0,2.4,1.93,1.26,0.99
+335457,Ermedin Demirovic,VfB Stuttgart,L1,Centre-Forward,28.8,22.0,16.96,12.19,9.97
+335516,Idrissa Touré,Pisa Sporting Club,IT1,Right Midfield,28.7,5.0,4.39,2.83,2.33
+335993,Philipp Treu,SC Freiburg,L1,Right-Back,26.1,15.0,11.11,7.3,5.73
+336125,Mërgim Vojvoda,Como 1907,IT1,Right-Back,32.0,2.5,2.01,1.46,1.19
+336869,Marc Roca,Real Betis Balompié,ES1,Defensive Midfield,30.1,4.0,3.22,2.35,1.94
+336960,Giuseppe Pezzella,US Cremonese,IT1,Left-Back,29.1,2.0,2.07,1.33,1.08
+337092,Tim Siersleben,1. Fußballclub Heidenheim 1846,L1,Centre-Back,26.9,1.8,1.67,1.05,0.82
+337715,Umar Sadiq,Valencia CF,ES1,Centre-Forward,30.0,4.0,4.41,3.23,2.47
+337798,Abdu Conté,Casa Pia AC,PO1,Left-Back,28.8,0.7,1.0,0.62,0.49
+337799,Pedro Ferreira,CD Santa Clara,PO1,Defensive Midfield,29.0,3.0,3.31,2.14,1.73
+338285,Unai Núñez,Hellas Verona,IT1,Centre-Back,30.0,3.5,3.37,2.21,1.81
+338424,Mikel Merino,Arsenal FC,GB1,Central Midfield,30.6,25.0,15.07,11.95,9.78
+338425,Álex Berenguer,Athletic Bilbao,ES1,Left Winger,31.5,4.0,2.94,2.12,1.72
+338637,Daam Foulon,Royal Antwerp FC,BE1,Left-Back,27.8,2.0,2.14,1.34,1.05
+338652,Joël Ito,RAAL La Louvière,BE1,Attacking Midfield,28.8,0.9,1.07,0.67,0.53
+338665,Brent Gabriël,Zulte Waregem,BE1,Goalkeeper,28.0,1.0,1.46,0.92,0.7
+338668,Senne Lynen,SV Werder Bremen,L1,Defensive Midfield,27.9,8.0,6.39,3.91,3.13
+338670,Mile Svilar,Associazione Sportiva Roma,IT1,Goalkeeper,27.4,35.0,30.17,21.87,17.59
+338673,Thibaud Verlinden,Oud-Heverlee Leuven,BE1,Left Winger,27.5,1.2,1.5,0.97,0.74
+339314,Deniz Undav,VfB Stuttgart,L1,Centre-Forward,30.5,22.0,16.72,13.47,11.08
+339328,Owen Wijndal,Ajax Amsterdam,NL1,Left-Back,27.1,3.0,2.74,1.85,1.5
+339556,Rico Henry,Brentford FC,GB1,Left-Back,29.5,13.0,9.38,6.18,5.08
+339816,Tete Morente,Elche CF,ES1,Left Winger,30.1,1.8,1.44,1.0,0.79
+340162,Kobe Cools,FCV Dender EH,BE1,Centre-Back,29.5,0.6,0.81,0.52,0.41
+340177,Thibault De Smet,Paris FC,FR1,Left-Back,28.6,1.8,1.69,1.09,0.87
+340205,Gorka Guruzeta,Athletic Bilbao,ES1,Centre-Forward,30.3,5.0,4.73,3.73,2.95
+340329,Joe Willock,Newcastle United,GB1,Central Midfield,27.4,14.0,11.65,7.84,6.45
+340343,Antoine Bernier,Royal Charleroi Sporting Club,BE1,Right Winger,29.4,1.5,1.48,0.93,0.73
+340353,Maduka Okoye,Udinese Calcio,IT1,Goalkeeper,27.4,10.0,9.72,6.19,5.04
+340456,Noussair Mazraoui,Manchester United,GB1,Right-Back,29.2,18.0,10.55,7.02,5.93
+340459,Dani de Wit,FC Utrecht,NL1,Attacking Midfield,29.0,3.5,2.78,1.9,1.57
+340460,Philippe Sandler,NEC Nijmegen,NL1,Centre-Back,29.9,2.0,1.77,1.18,0.92
+340487,Bryan Goncalves,FCV Dender EH,BE1,Centre-Back,30.5,0.5,0.74,0.49,0.39
+340853,Javi Sánchez,FC Arouca,PO1,Centre-Back,29.8,0.8,1.12,0.74,0.58
+340918,Caoimhín Kelleher,Brentford FC,GB1,Goalkeeper,28.2,28.0,21.97,14.83,11.56
+341051,Kyle Walker-Peters,West Ham United,GB1,Right-Back,29.8,12.0,7.97,5.28,4.28
+341227,Juan Miranda,Bologna Football Club 1909,IT1,Left-Back,27.0,15.0,14.55,9.94,8.1
+341263,Adrián Dela,Levante UD,ES1,Centre-Back,27.9,4.0,4.16,2.82,2.13
+341264,Fran García,Real Madrid,ES1,Left-Back,27.4,10.0,7.99,5.68,4.76
+341278,Iván Martín,Girona FC,ES1,Central Midfield,27.9,5.0,3.84,2.54,1.99
+341317,Oliver Burke,1.FC Union Berlin,L1,Centre-Forward,29.8,3.0,2.76,1.75,1.41
+341516,Ponck,Avs Futebol,PO1,Centre-Back,36.2,0.1,0.35,0.24,0.19
+342046,Axel Tuanzebe,Burnley FC,GB1,Centre-Back,29.2,5.0,4.63,3.06,2.48
+342048,Grady Diangana,Elche CF,ES1,Right Winger,28.7,2.0,1.54,1.01,0.8
+342229,Kylian Mbappé,Real Madrid,ES1,Centre-Forward,28.1,180.0,86.91,67.29,53.08
+342385,Guido Rodríguez,Valencia CF,ES1,Defensive Midfield,32.8,4.0,2.83,2.01,1.6
+342877,Enzo Ebosse,Torino FC,IT1,Centre-Back,27.9,2.8,3.27,2.21,1.78
+342967,Niklas Beste,SC Freiburg,L1,Right Winger,28.0,10.0,7.37,4.76,3.82
+343052,Nicolas Pépé,Villarreal CF,ES1,Right Winger,31.6,6.0,4.3,3.46,2.86
+344069,Anton Stach,Leeds United,GB1,Defensive Midfield,28.2,28.0,23.09,15.38,12.18
+344072,Kelvin Amian,FC Nantes,FR1,Right-Back,28.9,2.0,1.6,1.05,0.84
+344152,Odsonne Édouard,RC Lens,FR1,Centre-Forward,29.0,12.0,11.08,7.64,6.13
+344381,Christopher Nkunku,AC Milan,IT1,Centre-Forward,29.2,25.0,21.49,15.12,12.0
+344457,Lazar Carević,FC Famalicão,PO1,Goalkeeper,27.8,5.0,5.19,3.44,2.66
+344596,Malang Sarr,RC Lens,FR1,Centre-Back,28.0,20.0,15.69,11.37,8.94
+344695,Dayot Upamecano,Bayern Munich,L1,Centre-Back,28.2,70.0,41.83,29.4,23.76
+344886,Matthieu Udol,RC Lens,FR1,Left-Back,30.8,8.0,5.67,4.14,3.34
+344888,Habib Diallo,FC Metz,FR1,Centre-Forward,31.6,4.0,3.25,2.27,1.84
+344892,Gauthier Hein,FC Metz,FR1,Right Winger,30.4,5.0,4.0,2.85,2.28
+345061,Murilo,Gil Vicente FC,PO1,Right Winger,32.2,0.8,1.08,0.76,0.6
+345458,Sebastian Walukiewicz,US Sassuolo,IT1,Right-Back,26.8,5.0,4.88,3.22,2.54
+345590,Jens Odgaard,Bologna Football Club 1909,IT1,Attacking Midfield,27.8,12.0,9.03,6.27,5.26
+345886,Rubén Vargas,Sevilla FC,ES1,Left Winger,28.5,12.0,9.34,6.05,4.96
+345911,Ladislav Krejci,Wolverhampton Wanderers,GB1,Centre-Back,27.7,22.0,18.25,11.92,9.5
+346314,Trevoh Chalobah,Chelsea FC,GB1,Centre-Back,27.5,40.0,33.24,23.53,18.83
+346483,Mason Mount,Manchester United,GB1,Attacking Midfield,28.0,25.0,16.45,11.64,9.3
+346499,Danel Sinani,FC St. Pauli,L1,Attacking Midfield,29.8,3.0,2.26,1.43,1.15
+346551,Kamil Grabara,VfL Wolfsburg,L1,Goalkeeper,28.0,12.0,8.71,5.29,4.23
+346561,Luca Ranieri,ACF Fiorentina,IT1,Centre-Back,27.7,6.0,6.46,4.26,3.42
+346567,Luca Pellegrini,Società Sportiva Lazio S.p.A.,IT1,Left-Back,27.9,4.5,3.89,2.61,2.12
+346707,Sean Longstaff,Leeds United,GB1,Central Midfield,29.2,15.0,10.96,7.09,5.76
+346779,Ché Adams,Torino FC,IT1,Centre-Forward,30.5,5.0,5.15,3.65,2.93
+346853,Romano Schmid,SV Werder Bremen,L1,Attacking Midfield,27.0,15.0,10.63,6.72,5.21
+346890,Noah Okafor,Leeds United,GB1,Left Winger,26.6,25.0,23.2,15.0,11.78
+347900,Jerdy Schouten,PSV Eindhoven,NL1,Defensive Midfield,30.0,20.0,12.63,9.64,8.12
+348026,Nordi Mukiele,Sunderland AFC,GB1,Right-Back,29.2,16.0,11.77,7.67,6.23
+348601,Mehdi Léris,Pisa Sporting Club,IT1,Right Winger,28.7,1.8,1.93,1.23,0.99
+348756,Leonardo Lopes,KAA Gent,BE1,Central Midfield,28.1,2.5,2.23,1.44,1.13
+348791,Junya Ito,KRC Genk,BE1,Right Winger,33.9,3.0,2.59,1.95,1.57
+348795,Giovani Lo Celso,Real Betis Balompié,ES1,Attacking Midfield,30.8,8.0,4.43,3.14,2.61
+348863,Juninho Bacuna,FC Volendam,NL1,Central Midfield,29.4,1.7,1.34,0.84,0.66
+349599,Pervis Estupiñán,AC Milan,IT1,Left-Back,29.0,12.0,8.61,5.73,4.86
+349701,Antonee Robinson,Fulham FC,GB1,Left-Back,29.4,22.0,13.8,9.22,7.6
+349884,Lucas Ahijado,Real Oviedo,ES1,Right-Back,32.0,0.6,0.63,0.43,0.34
+350219,Fabián Ruiz,Paris Saint-Germain,FR1,Central Midfield,30.8,30.0,15.29,12.36,10.1
+351441,Atanas Chernev,CF Estrela Amadora,PO1,Centre-Back,24.8,0.7,1.28,0.83,0.6
+351478,Mikel Oyarzabal,Real Sociedad,ES1,Centre-Forward,29.7,25.0,18.67,13.82,10.56
+351567,Koki Ogawa,NEC Nijmegen,NL1,Centre-Forward,29.4,2.0,2.16,1.6,1.24
+351738,Lincoln,FC Alverca,PO1,Attacking Midfield,28.2,3.5,3.76,2.34,1.86
+351809,Robin Le Normand,Atlético de Madrid,ES1,Centre-Back,30.2,20.0,12.67,9.69,8.07
+351894,Léo Santos,CD Nacional,PO1,Centre-Back,28.1,1.0,1.6,1.03,0.78
+351955,Federico Baschirotto,US Cremonese,IT1,Centre-Back,30.3,3.5,3.26,2.25,1.84
+352041,Lucas Perri,Leeds United,GB1,Goalkeeper,29.1,10.0,8.22,5.28,4.39
+352425,Witi,CD Nacional,PO1,Left Winger,30.4,0.5,0.73,0.49,0.39
+353032,Omar Alderete,Sunderland AFC,GB1,Centre-Back,30.1,13.0,10.27,7.46,6.1
+353366,Benjamin Pavard,Olympique Marseille,FR1,Centre-Back,30.8,12.0,8.3,6.09,5.14
+353399,Romain Del Castillo,Stade Brestois 29,FR1,Right Winger,30.8,7.0,5.02,3.49,2.84
+353892,Hiroki Ito,Bayern Munich,L1,Centre-Back,27.7,18.0,12.4,8.44,6.9
+354361,Frank Anguissa,SSC Napoli,IT1,Central Midfield,31.2,15.0,8.62,6.72,5.63
+354362,Rodrigo Bentancur,Tottenham Hotspur,GB1,Defensive Midfield,29.6,20.0,15.41,10.76,8.93
+354482,Amir Murillo,Olympique Marseille,FR1,Right-Back,30.9,7.0,4.42,3.18,2.65
+354814,M'Bala Nzola,Pisa Sporting Club,IT1,Centre-Forward,30.4,4.0,3.56,2.49,2.03
+355369,Jordan,CD Tondela,PO1,Centre-Forward,30.7,1.5,1.39,0.95,0.75
+355628,Igor Zubeldia,Real Sociedad,ES1,Centre-Back,29.8,6.0,4.86,3.23,2.58
+355689,Sory Kaba,Oud-Heverlee Leuven,BE1,Centre-Forward,31.5,1.0,1.24,0.84,0.67
+355816,Ko Itakura,Ajax Amsterdam,NL1,Centre-Back,30.0,8.0,5.24,3.55,3.01
+355861,Arnaut Danjuma,Valencia CF,ES1,Left Winger,30.0,3.0,2.54,1.66,1.33
+355915,Cristian Romero,Tottenham Hotspur,GB1,Centre-Back,28.7,45.0,34.92,24.19,19.59
+356081,Bryan Heynen,KRC Genk,BE1,Central Midfield,29.9,8.0,6.34,4.31,3.53
+356141,Daichi Kamada,Crystal Palace,GB1,Attacking Midfield,30.5,10.0,6.1,4.32,3.52
+356197,Alfonso Pedraza,Villarreal CF,ES1,Left-Back,30.8,2.5,1.87,1.34,1.11
+357119,Ibrahima Konaté,Liverpool FC,GB1,Centre-Back,27.6,45.0,38.28,27.84,22.4
+357147,Diogo Dalot,Manchester United,GB1,Right-Back,27.8,30.0,19.7,13.54,10.81
+357153,Diogo Costa,FC Porto,PO1,Goalkeeper,27.3,40.0,33.14,23.89,19.1
+357156,Diogo Leite,1.FC Union Berlin,L1,Centre-Back,28.0,12.0,8.45,5.45,4.42
+357162,Florentino,Burnley FC,GB1,Defensive Midfield,27.4,16.0,14.39,9.27,7.48
+357164,Rafael Leão,AC Milan,IT1,Left Winger,27.6,50.0,38.95,29.46,23.13
+357233,Leandro Barreiro,SL Benfica,PO1,Central Midfield,27.0,18.0,16.22,12.12,10.02
+357498,Dušan Vlahović,Juventus FC,IT1,Centre-Forward,27.0,35.0,33.52,24.91,19.65
+357565,Rodri,Manchester City,GB1,Defensive Midfield,30.6,50.0,31.15,24.1,19.56
+357662,Declan Rice,Arsenal FC,GB1,Central Midfield,28.0,120.0,64.94,47.93,38.15
+357796,Domagoj Bradarić,Hellas Verona,IT1,Left-Back,27.1,1.5,1.71,1.11,0.88
+357884,Fernando Calero,RCD Espanyol Barcelona,ES1,Centre-Back,31.3,2.0,1.54,1.09,0.85
+357885,Pablo Fornals,Real Betis Balompié,ES1,Central Midfield,30.9,8.0,5.41,4.21,3.51
+357917,Justin Lonwijk,Fortuna Sittardia Combinatie,NL1,Central Midfield,27.1,0.8,1.0,0.67,0.51
+357992,Raoul Bellanova,Atalanta BC,IT1,Right Midfield,26.7,15.0,11.86,7.93,6.6
+358003,Simone Canestrelli,Pisa Sporting Club,IT1,Centre-Back,26.3,4.5,5.79,3.77,3.01
+358008,Gianluca Gaetano,Cagliari Calcio,IT1,Defensive Midfield,26.7,6.5,7.97,5.09,4.13
+358021,Shawn Adewoye,Fortuna Sittardia Combinatie,NL1,Centre-Back,26.6,0.9,1.23,0.77,0.59
+358032,Cyril Ngonge,Torino FC,IT1,Right Winger,26.6,7.0,7.09,4.63,3.72
+358143,Chidozie Awaziem,FC Nantes,FR1,Centre-Back,30.0,2.5,2.21,1.56,1.26
+358504,Ritsu Doan,Eintracht Frankfurt,L1,Right Winger,28.6,17.0,10.48,7.12,5.72
+358515,Jean-Philippe Krasso,Paris FC,FR1,Centre-Forward,29.5,3.5,3.54,2.38,1.88
+360338,Marcos Peano,RAAL La Louvière,BE1,Goalkeeper,28.3,2.0,2.24,1.4,1.09
+360518,Teun Koopmeiners,Juventus FC,IT1,Defensive Midfield,28.9,14.0,12.56,8.85,7.48
+361068,Jurgen Ekkelenkamp,Udinese Calcio,IT1,Central Midfield,26.8,10.0,10.22,6.55,5.17
+361074,Peer Koopmeiners,AZ Alkmaar,NL1,Defensive Midfield,26.7,12.0,10.45,6.57,5.22
+361093,Sven Botman,Newcastle United,GB1,Centre-Back,27.0,35.0,30.25,21.09,16.84
+361104,Sergiño Dest,PSV Eindhoven,NL1,Right-Back,26.2,18.0,13.8,9.29,7.59
+361112,Evert Linthorst,Go Ahead Eagles,NL1,Central Midfield,26.9,1.2,1.32,0.84,0.66
+361254,Rafa Mir,Elche CF,ES1,Centre-Forward,29.6,4.0,3.69,2.44,1.97
+361256,Berke Özer,LOSC Lille,FR1,Goalkeeper,26.6,10.0,11.07,7.71,6.34
+361260,Ozan Kabak,TSG 1899 Hoffenheim,L1,Centre-Back,26.8,15.0,11.0,7.32,5.89
+361914,Nayef Aguerd,Olympique Marseille,FR1,Centre-Back,30.8,15.0,8.86,6.59,5.61
+362086,Isi Palazón,Rayo Vallecano,ES1,Second Striker,32.1,2.8,2.36,1.65,1.28
+362108,Gabriel Gudmundsson,Leeds United,GB1,Left-Back,27.7,20.0,16.15,10.87,8.49
+363057,Pedro Díaz,Rayo Vallecano,ES1,Central Midfield,28.6,3.0,2.42,1.59,1.26
+364135,Moise Kean,ACF Fiorentina,IT1,Centre-Forward,26.9,32.0,29.08,18.89,15.35
+364245,Jordan Teze,AS Monaco,FR1,Right-Back,27.3,15.0,11.45,7.79,6.36
+364258,Bernardo,TSG 1899 Hoffenheim,L1,Left-Back,31.7,4.0,2.42,1.72,1.37
+364370,Mory Konaté,KV Mechelen,BE1,Defensive Midfield,33.2,0.5,0.72,0.5,0.4
+364896,Adriano Bertaccini,RSC Anderlecht,BE1,Centre-Forward,26.4,4.0,5.77,3.77,2.92
+365108,Dan Ndoye,Nottingham Forest,GB1,Right Winger,26.2,32.0,26.48,18.0,14.35
+365394,In-beom Hwang,Feyenoord Rotterdam,NL1,Defensive Midfield,30.3,7.0,4.88,3.58,2.93
+366278,Rodrigo Pinho,CF Estrela Amadora,PO1,Centre-Forward,35.6,0.15,0.47,0.31,0.25
+366930,Sergio Gómez,Real Sociedad,ES1,Left-Back,26.4,15.0,12.78,8.43,6.5
+367284,Leo Østigård,Genoa CFC,IT1,Centre-Back,27.1,13.0,12.26,8.12,6.55
+367466,Thierry Correia,Valencia CF,ES1,Right-Back,27.9,2.5,2.1,1.35,1.07
+367651,Ignacio de Arruabarrena,FC Arouca,PO1,Goalkeeper,30.0,1.0,1.13,0.79,0.63
+367652,Rodrigo Abascal,Vitória Guimarães SC,PO1,Centre-Back,33.0,0.4,0.72,0.51,0.4
+368482,Riccardo Orsolini,Bologna Football Club 1909,IT1,Right Winger,30.0,15.0,10.45,7.81,6.46
+368891,Arthur Theate,Eintracht Frankfurt,L1,Centre-Back,26.6,17.0,12.45,8.14,6.57
+369081,Federico Valverde,Real Madrid,ES1,Central Midfield,28.5,90.0,50.41,38.25,30.91
+369316,Ferdi Kadıoğlu,Brighton & Hove Albion,GB1,Left-Back,27.3,35.0,27.88,18.91,14.6
+369319,Dylan Vente,SC Heerenveen,NL1,Centre-Forward,27.7,2.5,2.62,1.75,1.36
+369552,Luuk Brouwers,SC Heerenveen,NL1,Attacking Midfield,28.7,1.5,1.38,0.9,0.7
+369554,Mats Deijl,Go Ahead Eagles,NL1,Right-Back,29.5,2.0,1.67,1.1,0.9
+369674,Joakim Maehle,VfL Wolfsburg,L1,Left-Back,29.7,7.0,4.65,2.92,2.39
+369684,Rasmus Nissen Kristensen,Eintracht Frankfurt,L1,Right-Back,29.5,10.0,5.64,3.67,3.05
+370789,Julian Ryerson,Borussia Dortmund,L1,Right-Back,29.2,25.0,15.76,10.95,9.07
+370791,Pablo Rosario,FC Porto,PO1,Defensive Midfield,30.0,8.0,6.48,5.03,4.14
+370846,Timothy Weah,Olympique Marseille,FR1,Right Midfield,26.9,20.0,15.36,11.07,9.06
+371001,Josip Sutalo,Ajax Amsterdam,NL1,Centre-Back,26.9,12.0,9.68,6.59,5.39
+371021,Arijanet Murić,US Sassuolo,IT1,Goalkeeper,28.2,7.5,7.06,4.56,3.64
+371149,Evan Ndicka,Associazione Sportiva Roma,IT1,Centre-Back,27.4,35.0,28.9,21.89,17.6
+371686,Carlens Arcus,Angers SCO,FR1,Right-Back,30.6,1.8,1.45,1.01,0.81
+371851,Jaka Bijol,Leeds United,GB1,Centre-Back,27.9,20.0,17.43,11.94,9.51
+371998,Vinicius Junior,Real Madrid,ES1,Left Winger,26.5,140.0,76.99,59.26,46.56
+372246,Carlos Soler,Real Sociedad,ES1,Central Midfield,30.0,7.0,4.83,3.41,2.67
+372267,Guus Til,PSV Eindhoven,NL1,Attacking Midfield,29.1,15.0,10.4,7.68,6.27
+373187,Maracás,Moreirense FC,PO1,Centre-Back,32.7,0.7,0.91,0.65,0.5
+374954,Kristijan Jakic,FC Augsburg,L1,Defensive Midfield,29.7,6.0,4.4,2.83,2.28
+375382,André Almeida,Valencia CF,ES1,Attacking Midfield,26.6,6.0,4.86,3.07,2.4
+375392,Paulo Moreira,CF Estrela Amadora,PO1,Central Midfield,26.9,1.5,1.8,1.1,0.86
+375885,Ibrahim Sangaré,Nottingham Forest,GB1,Defensive Midfield,29.1,20.0,17.45,11.57,9.69
+376514,Mathías Olivera,SSC Napoli,IT1,Left-Back,29.2,15.0,10.7,7.13,6.08
+377042,Michael Folorunsho,Cagliari Calcio,IT1,Central Midfield,28.9,5.0,4.24,2.78,2.27
+377243,Jakub Piotrowski,Udinese Calcio,IT1,Central Midfield,29.3,4.5,3.91,2.62,2.09
+377393,Pierre Lees-Melou,Paris FC,FR1,Defensive Midfield,33.6,4.5,3.28,2.31,1.84
+377468,Anel Ahmedhodzic,Feyenoord Rotterdam,NL1,Centre-Back,27.8,10.0,8.89,6.06,5.02
+377729,Martijn Kaars,FC St. Pauli,L1,Centre-Forward,27.9,3.0,3.18,2.01,1.59
+378139,Aitor Ruibal,Real Betis Balompié,ES1,Right Winger,30.8,4.0,2.8,2.13,1.74
+378316,Lance Duijvestijn,Fortuna Sittardia Combinatie,NL1,Attacking Midfield,28.0,0.8,0.94,0.58,0.46
+378482,Patrick Sequeira,Casa Pia AC,PO1,Goalkeeper,27.9,3.5,3.71,2.33,1.88
+378710,Richarlison,Tottenham Hotspur,GB1,Centre-Forward,29.7,25.0,21.36,15.2,12.32
+379163,Marius Marin,Pisa Sporting Club,IT1,Defensive Midfield,28.4,2.8,3.12,2.03,1.66
+379315,Edgaras Utkus,Cercle Brugge,BE1,Centre-Back,26.6,1.6,1.82,1.15,0.89
+380118,Ozan Kökcü,FC Volendam,NL1,Attacking Midfield,28.4,0.375,0.59,0.36,0.29
+380598,Santi Comesaña,Villarreal CF,ES1,Central Midfield,30.3,8.0,5.17,4.04,3.36
+381753,Ilia Gruev,Leeds United,GB1,Defensive Midfield,26.7,12.0,13.35,8.6,6.83
+381950,Alexis Saelemaekers,AC Milan,IT1,Right Midfield,27.6,20.0,16.84,11.93,9.35
+381967,Albert Sambi Lokonga,Hamburger SV,L1,Central Midfield,27.2,12.0,7.86,4.81,3.93
+382478,Cédric Zesiger,FC Augsburg,L1,Centre-Back,28.6,5.0,3.61,2.35,1.85
+384593,Alexis Claude-Maurice,FC Augsburg,L1,Attacking Midfield,28.6,15.0,8.68,5.29,4.24
+385105,Gabriel Suazo,Sevilla FC,ES1,Left-Back,29.4,6.0,4.41,2.83,2.27
+386047,Axel Disasi,West Ham United,GB1,Centre-Back,28.9,15.0,11.31,7.46,6.15
+386446,Alessandro Buongiorno,SSC Napoli,IT1,Centre-Back,27.6,30.0,22.91,16.95,13.63
+386455,Riccardo Sottil,US Lecce,IT1,Left Winger,27.6,3.0,3.51,2.32,1.87
+386552,Lassana Coulibaly,US Lecce,IT1,Central Midfield,30.8,2.2,1.88,1.38,1.1
+386914,Sam Lammers,FC Twente Enschede,NL1,Centre-Forward,29.7,4.0,3.95,2.72,2.13
+387047,Danilho Doekhi,1.FC Union Berlin,L1,Centre-Back,28.6,13.0,9.99,6.29,4.95
+387106,Lovro Majer,VfL Wolfsburg,L1,Attacking Midfield,29.0,8.0,5.33,3.42,2.78
+387143,Doğucan Haspolat,KVC Westerlo,BE1,Defensive Midfield,26.9,5.0,6.14,3.99,3.03
+387197,Etienne Vaessen,FC Groningen,NL1,Goalkeeper,31.5,2.5,1.84,1.27,0.99
+388198,Nico Schlotterbeck,Borussia Dortmund,L1,Centre-Back,27.1,55.0,40.12,29.46,23.39
+388294,Omar Traoré,1. Fußballclub Heidenheim 1846,L1,Right-Back,28.9,2.0,1.53,0.95,0.76
+388409,Philipp Sander,Borussia Mönchengladbach,L1,Defensive Midfield,28.9,4.0,3.44,2.19,1.76
+388545,Ricard Sánchez,GD Estoril Praia,PO1,Right-Back,26.9,3.0,3.78,2.35,1.87
+388548,Jandro Orellana,GD Estoril Praia,PO1,Defensive Midfield,26.4,1.0,1.6,1.02,0.79
+390304,Federico Ravaglia,Bologna Football Club 1909,IT1,Goalkeeper,27.2,1.8,2.16,1.47,1.21
+390688,Juan Iglesias,Getafe CF,ES1,Right-Back,28.5,5.0,4.22,2.86,2.18
+391720,Igor Silva,FC Lorient,FR1,Right-Back,30.4,1.2,1.0,0.72,0.57
+391766,Marco Grüll,SV Werder Bremen,L1,Left Winger,28.5,4.0,3.1,1.96,1.55
+391780,Derrick Köhn,1.FC Union Berlin,L1,Left-Back,28.0,4.0,3.17,2.0,1.61
+392085,Nicolò Zaniolo,Udinese Calcio,IT1,Second Striker,27.5,15.0,14.34,9.45,7.6
+392179,Hjalmar Ekdal,Burnley FC,GB1,Centre-Back,28.2,5.0,4.95,3.22,2.6
+392516,Antonino Gallo,US Lecce,IT1,Left-Back,27.0,3.5,4.46,3.01,2.33
+392538,Tommaso Pobega,Bologna Football Club 1909,IT1,Central Midfield,27.5,8.0,7.02,4.89,4.03
+392569,Gabriele Zappa,Cagliari Calcio,IT1,Right-Back,27.1,3.0,3.46,2.27,1.83
+392757,Marc Guéhi,Crystal Palace,GB1,Centre-Back,26.5,70.0,60.06,41.8,31.61
+392765,Emile Smith Rowe,Fulham FC,GB1,Attacking Midfield,26.5,20.0,15.41,10.22,7.95
+392767,Danny Namaso,AJ Auxerre,FR1,Left Winger,26.4,6.0,6.22,3.99,3.13
+392768,Callum Hudson-Odoi,Nottingham Forest,GB1,Left Winger,26.2,30.0,27.32,18.6,15.0
+392770,Angel Gomes,Olympique Marseille,FR1,Attacking Midfield,26.4,10.0,7.59,5.16,4.17
+392771,Ethan Ampadu,Leeds United,GB1,Defensive Midfield,26.3,30.0,28.78,19.57,15.06
+392775,Ryan Sessegnon,Fulham FC,GB1,Left-Back,26.7,22.0,19.39,12.47,9.85
+392956,Enrico Delprato,Parma Calcio 1913,IT1,Right-Back,27.2,6.0,6.08,4.03,3.12
+392966,Nadir Zortea,Bologna Football Club 1909,IT1,Right-Back,27.6,7.0,6.69,4.54,3.76
+393239,Mitchell van Bergen,Sparta Rotterdam,NL1,Right Winger,27.4,1.5,1.52,0.97,0.74
+393321,James Sands,FC St. Pauli,L1,Defensive Midfield,26.5,5.0,4.42,2.74,2.19
+393323,Brenden Aaronson,Leeds United,GB1,Attacking Midfield,26.2,22.0,20.69,13.72,10.71
+393565,Michal Skoras,KAA Gent,BE1,Left Winger,26.9,4.0,4.61,3.06,2.38
+393686,Tobias Lawal,KRC Genk,BE1,Goalkeeper,26.6,2.0,2.27,1.49,1.18
+394134,Felix Bacher,GD Estoril Praia,PO1,Centre-Back,26.2,6.0,6.82,4.27,3.36
+394236,Filip Ugrinic,Valencia CF,ES1,Central Midfield,28.0,6.0,4.92,3.14,2.48
+394327,Boubacar Kamara,Aston Villa,GB1,Defensive Midfield,27.2,40.0,33.41,23.76,19.25
+394328,Rafik Guitane,GD Estoril Praia,PO1,Right Winger,27.6,5.0,5.4,3.46,2.73
+395122,Santiago Colombatto,Real Oviedo,ES1,Defensive Midfield,30.0,2.5,2.06,1.43,1.14
+395234,Batista Mendy,Sevilla FC,ES1,Defensive Midfield,27.0,7.5,6.64,4.28,3.45
+395237,Maxence Caqueret,Como 1907,IT1,Central Midfield,26.9,13.0,12.01,8.54,6.8
+395512,Antoine Bernede,Hellas Verona,IT1,Central Midfield,27.6,3.5,3.47,2.25,1.81
+395523,Wilfried Kanga,KAA Gent,BE1,Centre-Forward,28.9,3.0,4.08,2.69,2.12
+395632,Marios Vrousai,Rio Ave FC,PO1,Right-Back,28.5,3.0,3.09,1.97,1.59
+395695,Elisha Owusu,AJ Auxerre,FR1,Defensive Midfield,29.2,4.0,3.58,2.39,1.95
+396077,Maarten Paes,Ajax Amsterdam,NL1,Goalkeeper,28.7,2.0,1.63,1.04,0.84
+396429,Diogo Calila,CD Santa Clara,PO1,Right-Back,28.3,0.5,0.77,0.49,0.39
+396638,Manor Solomon,ACF Fiorentina,IT1,Left Winger,27.5,8.0,8.2,5.56,4.5
+397033,Sandro Tonali,Newcastle United,GB1,Defensive Midfield,26.7,80.0,65.56,45.61,36.1
+397171,Gideon Mensah,AJ Auxerre,FR1,Left-Back,28.5,4.0,3.37,2.25,1.82
+397225,Alessandro Zanoli,Udinese Calcio,IT1,Right-Back,26.3,4.5,4.8,3.11,2.48
+397486,Dennis Man,PSV Eindhoven,NL1,Right Winger,28.4,15.0,10.87,8.11,6.58
+398065,Harvey Barnes,Newcastle United,GB1,Left Winger,29.1,32.0,28.65,20.61,16.42
+398073,Achraf Hakimi,Paris Saint-Germain,FR1,Right-Back,28.2,80.0,47.28,34.21,27.61
+398184,Ferran Torres,FC Barcelona,ES1,Centre-Forward,26.9,50.0,44.7,33.94,26.58
+399434,Marcus Tavernier,AFC Bournemouth,GB1,Attacking Midfield,27.8,25.0,18.56,12.48,10.13
+399776,Pau Torres,Aston Villa,GB1,Centre-Back,30.0,20.0,14.23,10.99,9.32
+400131,Siebe Van der Heyden,KAA Gent,BE1,Centre-Back,28.6,3.0,3.3,2.18,1.68
+400489,Eljif Elmas,SSC Napoli,IT1,Attacking Midfield,27.3,13.0,11.09,7.47,6.13
+400536,Mads Hermansen,West Ham United,GB1,Goalkeeper,26.5,15.0,13.58,8.87,7.07
+400546,Nikolas Nartey,VfB Stuttgart,L1,Central Midfield,26.9,10.0,7.98,5.33,4.24
+400649,Roman Kvet,FCV Dender EH,BE1,Central Midfield,29.1,1.2,1.31,0.8,0.64
+400680,Kevin Van Den Kerkhof,Royal Charleroi Sporting Club,BE1,Right-Back,30.8,1.8,1.55,1.04,0.82
+401526,Liziero,CD Nacional,PO1,Central Midfield,28.9,1.5,1.68,1.05,0.83
+401529,Dodô,ACF Fiorentina,IT1,Right-Back,28.2,16.0,11.51,7.49,5.93
+401530,Éder Militão,Real Madrid,ES1,Centre-Back,29.0,20.0,13.44,9.51,7.92
+401535,Gabriel Batista,CD Santa Clara,PO1,Goalkeeper,28.6,4.0,4.65,3.0,2.32
+401578,Exequiel Palacios,Bayer 04 Leverkusen,L1,Central Midfield,28.3,25.0,12.64,8.27,6.85
+401598,Lukasz Lakomy,Oud-Heverlee Leuven,BE1,Defensive Midfield,26.0,2.0,2.72,1.65,1.27
+401736,Yaya Sithole,CD Tondela,PO1,Central Midfield,27.9,0.6,0.88,0.56,0.44
+401922,Samuel Chukwueze,Fulham FC,GB1,Right Winger,27.7,18.0,14.75,9.99,7.92
+403151,Robert Sánchez,Chelsea FC,GB1,Goalkeeper,29.2,22.0,18.54,12.76,10.68
+403290,Dario Špikić,Rio Ave FC,PO1,Right Winger,27.8,1.0,1.38,0.87,0.68
+404418,Dávid Hancko,Atlético de Madrid,ES1,Centre-Back,29.1,35.0,25.22,17.56,14.45
+404842,Vitaliy Mykolenko,Everton FC,GB1,Left-Back,27.6,25.0,20.02,13.89,10.66
+404950,Nicolas Seiwald,RB Leipzig,L1,Defensive Midfield,25.7,25.0,20.77,14.8,11.13
+405385,Yukinari Sugawara,SV Werder Bremen,L1,Right-Back,26.6,5.5,4.74,3.0,2.33
+405389,Ayumu Seko,Le Havre AC,FR1,Centre-Back,26.6,5.0,5.52,3.63,2.87
+405398,Takefusa Kubo,Real Sociedad,ES1,Right Winger,25.6,20.0,16.18,10.69,8.3
+405670,Yannik Engelhardt,Borussia Mönchengladbach,L1,Defensive Midfield,25.9,7.0,7.09,4.38,3.48
+405687,Tom Krauß,1.FC Köln,L1,Defensive Midfield,25.6,4.5,4.69,2.94,2.25
+405690,Ole Pohlmann,Rio Ave FC,PO1,Attacking Midfield,25.8,1.5,1.75,1.11,0.84
+405885,Giacomo Raspadori,Atalanta BC,IT1,Second Striker,26.9,22.0,20.96,14.82,11.83
+405892,Alec Van Hoorenbeeck,Heracles Almelo,NL1,Centre-Back,28.0,0.7,0.89,0.55,0.43
+406040,Ademola Lookman,Atalanta BC,IT1,Left Winger,29.2,40.0,31.04,22.39,17.92
+406091,Boyd Lucassen,NAC Breda,NL1,Right-Back,28.5,0.35,0.54,0.33,0.26
+406151,Zé Pedro,Cagliari Calcio,IT1,Centre-Back,29.6,3.0,3.14,2.13,1.73
+406625,Lautaro Martínez,Inter Milan,IT1,Centre-Forward,29.4,85.0,56.68,43.84,35.38
+406634,Matt O'Riley,Olympique Marseille,FR1,Central Midfield,26.2,18.0,14.53,10.07,8.23
+406635,Phil Foden,Manchester City,GB1,Attacking Midfield,26.6,70.0,53.47,40.63,32.4
+406640,Felix Nmecha,Borussia Dortmund,L1,Central Midfield,26.3,50.0,34.65,25.05,19.8
+407098,Jakub Kamiński,1.FC Köln,L1,Left Winger,24.6,17.0,14.04,9.12,6.79
+408562,Marlon Fossey,Standard Liège,BE1,Right-Back,28.4,3.5,3.01,1.86,1.5
+408574,Joey Veerman,PSV Eindhoven,NL1,Central Midfield,28.2,25.0,18.0,13.58,11.03
+409490,Maxime Delanghe,Cercle Brugge,BE1,Goalkeeper,25.7,1.5,1.82,1.14,0.86
+409884,Miguel Nóbrega,Vitória Guimarães SC,PO1,Centre-Back,26.8,0.4,0.87,0.57,0.44
+410225,Ismaïla Sarr,Crystal Palace,GB1,Right Winger,28.9,40.0,27.84,19.72,15.33
+410708,Pascal Struijk,Leeds United,GB1,Centre-Back,27.4,22.0,20.3,14.24,11.13
+411295,Raphinha,FC Barcelona,ES1,Left Winger,30.1,70.0,39.3,31.78,25.27
+411537,Zian Flemming,Burnley FC,GB1,Centre-Forward,28.5,12.0,11.87,8.3,6.6
+411975,Jules Koundé,FC Barcelona,ES1,Right-Back,28.2,60.0,36.93,26.43,21.37
+412045,Pol Lozano,RCD Espanyol Barcelona,ES1,Central Midfield,27.3,6.0,4.67,2.99,2.38
+412513,Thomas Henry,Standard Liège,BE1,Centre-Forward,32.3,0.5,0.75,0.52,0.4
+412660,Keinan Davis,Udinese Calcio,IT1,Centre-Forward,28.9,10.0,10.67,7.11,5.59
+412669,Francisco Trincão,Sporting CP,PO1,Attacking Midfield,27.1,40.0,34.58,26.23,21.04
+412829,Léo Pétrot,Elche CF,ES1,Centre-Back,29.8,1.5,1.4,0.94,0.74
+412937,Shurandy Sambo,Sparta Rotterdam,NL1,Right-Back,25.4,1.3,1.51,0.94,0.71
+412941,Thomas van den Belt,FC Twente Enschede,NL1,Defensive Midfield,25.6,4.5,5.18,3.43,2.59
+412945,Enric Llansana,RSC Anderlecht,BE1,Defensive Midfield,25.8,2.0,2.69,1.75,1.3
+412953,Wouter Burger,TSG 1899 Hoffenheim,L1,Defensive Midfield,25.9,20.0,19.51,13.29,10.34
+413039,Bryan Mbeumo,Manchester United,GB1,Right Winger,27.4,75.0,49.59,36.76,28.88
+413112,Aurélien Tchouaméni,Real Madrid,ES1,Defensive Midfield,27.0,70.0,51.46,37.58,29.83
+413118,Sikou Niakaté,SC Braga,PO1,Centre-Back,27.5,6.0,6.38,4.59,3.73
+413220,James Justin,Leeds United,GB1,Right-Back,28.9,12.0,8.87,5.85,4.69
+413403,Ezri Konsa,Aston Villa,GB1,Centre-Back,29.2,40.0,30.23,21.18,17.57
+413507,Nikola Milenković,Nottingham Forest,GB1,Centre-Back,29.3,28.0,22.46,15.08,12.42
+413565,Jhon Lucumí,Bologna Football Club 1909,IT1,Centre-Back,28.6,22.0,17.87,12.39,10.23
+413843,Keven Schlotterbeck,FC Augsburg,L1,Centre-Back,29.7,6.0,4.3,2.73,2.16
+414908,Marshall Munetsi,Paris FC,FR1,Central Midfield,30.6,15.0,8.8,6.15,4.97
+415194,Bakery Jatta,Hamburger SV,L1,Right Winger,28.6,1.0,1.01,0.63,0.5
+415381,Mats Wieffer,Brighton & Hove Albion,GB1,Right-Back,27.2,25.0,19.02,12.16,9.76
+415383,Hervé Koffi,Angers SCO,FR1,Goalkeeper,30.3,6.0,4.63,3.23,2.64
+415522,Ryotaro Ito,Sint-Truidense VV,BE1,Attacking Midfield,28.9,6.0,5.64,3.81,3.03
+415912,Konstantinos Mavropanos,West Ham United,GB1,Centre-Back,29.1,18.0,14.65,9.95,8.01
+416380,Ragnar Ache,1.FC Köln,L1,Centre-Forward,28.5,9.0,8.42,5.53,4.46
+416386,Abdou Harroui,Hellas Verona,IT1,Central Midfield,29.0,1.6,1.47,0.94,0.76
+416660,Ramiz Zerrouki,FC Twente Enschede,NL1,Defensive Midfield,28.6,6.5,5.94,3.87,3.04
+416802,Thierry Lutonda,RAAL La Louvière,BE1,Left-Back,26.2,0.6,1.0,0.61,0.47
+417346,Jack Harrison,ACF Fiorentina,IT1,Left Winger,30.2,6.5,4.93,3.43,2.82
+417913,Álvaro Valles,Real Betis Balompié,ES1,Goalkeeper,29.5,7.0,5.53,3.75,3.19
+418560,Erling Haaland,Manchester City,GB1,Centre-Forward,26.5,200.0,117.38,90.61,71.18
+418659,Amine Gouiri,Olympique Marseille,FR1,Centre-Forward,26.9,28.0,23.22,17.33,13.52
+418661,Abdoulaye Sissako,Sint-Truidense VV,BE1,Defensive Midfield,28.6,2.0,2.45,1.67,1.29
+419067,Giorgi Tsitaishvili,FC Metz,FR1,Left Winger,26.2,3.0,3.65,2.36,1.83
+419936,Jesús Ramírez,CD Nacional,PO1,Centre-Forward,28.7,5.0,6.41,4.44,3.35
+420002,Jean-Philippe Mateta,Crystal Palace,GB1,Centre-Forward,29.6,30.0,22.59,16.49,12.85
+420064,Caio Henrique,AS Monaco,FR1,Left-Back,29.5,12.0,8.17,5.49,4.7
+420189,Tom van de Looi,FC Famalicão,PO1,Defensive Midfield,27.5,5.0,5.25,3.56,2.83
+420196,Justin de Haas,FC Famalicão,PO1,Centre-Back,27.0,7.0,7.52,5.14,4.1
+420210,Lutsharel Geertruida,Sunderland AFC,GB1,Right-Back,26.5,20.0,14.61,9.71,7.9
+420213,Quinten Timber,Feyenoord Rotterdam,NL1,Central Midfield,25.6,25.0,18.78,13.29,10.32
+420243,Jurriën Timber,Arsenal FC,GB1,Right-Back,25.6,70.0,57.16,42.5,32.26
+421873,Elia Caprile,Cagliari Calcio,IT1,Goalkeeper,25.4,15.0,14.92,10.35,7.98
+422760,Mathis Suray,Go Ahead Eagles,NL1,Left Winger,25.5,3.5,4.33,3.01,2.23
+422850,Ghislain Konan,Gil Vicente FC,PO1,Left-Back,31.1,3.0,2.72,1.9,1.52
+422932,Niklas Vesterlund,FC Utrecht,NL1,Right-Back,27.6,1.5,1.33,0.86,0.69
+422951,Victor Nelsson,Hellas Verona,IT1,Centre-Back,28.3,6.0,6.45,4.17,3.34
+423112,Takuma Ominami,Oud-Heverlee Leuven,BE1,Centre-Back,29.1,1.0,1.28,0.8,0.63
+423440,Martín Zubimendi,Arsenal FC,GB1,Defensive Midfield,28.0,75.0,58.71,43.18,34.27
+423444,Fran Beltrán,Girona FC,ES1,Central Midfield,28.0,4.0,3.09,2.06,1.68
+424042,Nahuel Molina,Atlético de Madrid,ES1,Right-Back,28.8,15.0,9.44,6.17,5.1
+424072,Mathias Pereira Lage,FC St. Pauli,L1,Left Winger,30.1,2.5,1.74,1.18,0.93
+424784,Luis Suárez,Sporting CP,PO1,Centre-Forward,29.1,30.0,31.52,23.28,18.97
+425334,Matty Cash,Aston Villa,GB1,Right-Back,29.4,22.0,15.62,11.14,9.33
+425918,Jakub Kiwior,FC Porto,PO1,Centre-Back,26.9,35.0,30.0,21.01,16.91
+426213,Rodrigo Conceição,CD Tondela,PO1,Right-Back,27.0,0.5,0.84,0.53,0.41
+426280,Melle Meulensteen,Go Ahead Eagles,NL1,Defensive Midfield,27.5,2.5,2.82,1.86,1.48
+426620,Pedro Gonçalves,Sporting CP,PO1,Left Winger,28.6,25.0,23.54,17.85,14.33
+426849,Jari De Busser,Go Ahead Eagles,NL1,Goalkeeper,27.2,4.0,4.14,2.69,2.17
+427568,Aaron Ramsdale,Newcastle United,GB1,Goalkeeper,28.7,12.0,9.72,6.54,5.51
+428502,Boy Kemper,NAC Breda,NL1,Left-Back,27.6,1.0,1.33,0.82,0.63
+428563,Lewis Ferguson,Bologna Football Club 1909,IT1,Central Midfield,27.4,14.0,10.96,7.37,6.14
+428786,Alan,Moreirense FC,PO1,Attacking Midfield,26.9,5.0,5.45,3.51,2.68
+428920,Kevin Mac Allister,Union Saint-Gilloise,BE1,Centre-Back,29.2,12.0,10.45,7.24,6.12
+429014,Morgan Gibbs-White,Nottingham Forest,GB1,Attacking Midfield,27.0,70.0,54.26,37.64,29.8
+429259,Mark McKenzie,FC Toulouse,FR1,Centre-Back,27.9,7.0,6.32,4.25,3.35
+429309,Jordan Holsgrove,GD Estoril Praia,PO1,Defensive Midfield,27.4,5.0,6.66,4.28,3.27
+429874,Ansgar Knauff,Eintracht Frankfurt,L1,Right Winger,25.0,15.0,12.34,8.45,6.38
+429915,Maxim De Cuyper,Brighton & Hove Albion,GB1,Left-Back,26.1,22.0,19.46,12.66,10.12
+429983,Jørgen Strand Larsen,Wolverhampton Wanderers,GB1,Centre-Forward,26.9,40.0,33.8,22.16,17.45
+430280,Hans Nicolussi Caviglia,Parma Calcio 1913,IT1,Defensive Midfield,26.6,6.0,7.68,5.12,4.06
+430797,Sam Kersten,SC Heerenveen,NL1,Centre-Back,29.0,2.0,1.8,1.18,0.93
+432090,Nicolò Fagioli,ACF Fiorentina,IT1,Central Midfield,25.9,16.0,13.58,8.85,7.11
+432092,Roberto Piccoli,ACF Fiorentina,IT1,Centre-Forward,26.0,14.0,14.0,9.03,7.32
+432164,Igor Jesus,Nottingham Forest,GB1,Centre-Forward,25.9,25.0,30.78,21.9,17.17
+432298,Zion Suzuki,Parma Calcio 1913,IT1,Goalkeeper,24.4,20.0,19.31,13.39,10.29
+432403,Rihito Yamamoto,Sint-Truidense VV,BE1,Defensive Midfield,25.1,7.0,9.66,6.89,5.29
+432694,Joshua Kitolano,Sparta Rotterdam,NL1,Defensive Midfield,25.5,2.5,3.02,1.98,1.43
+433177,Bukayo Saka,Arsenal FC,GB1,Right Winger,25.4,110.0,73.57,56.04,42.77
+433188,Curtis Jones,Liverpool FC,GB1,Central Midfield,26.0,35.0,29.73,21.22,16.92
+433584,Alessio Zerbin,US Cremonese,IT1,Right Midfield,27.9,2.0,2.0,1.29,1.04
+433984,Sam Beukema,SSC Napoli,IT1,Centre-Back,28.2,22.0,16.52,11.98,9.99
+434110,Leo Greiml,NAC Breda,NL1,Centre-Back,25.5,0.9,1.3,0.83,0.61
+434116,Alexander Prass,TSG 1899 Hoffenheim,L1,Left Midfield,25.6,9.0,8.0,5.12,4.02
+434224,Maxence Lacroix,Crystal Palace,GB1,Centre-Back,26.8,50.0,44.81,30.12,22.82
+434433,Nikola Krstović,Atalanta BC,IT1,Centre-Forward,26.8,30.0,30.04,22.08,17.07
+434675,Cody Gakpo,Liverpool FC,GB1,Left Winger,27.7,60.0,48.51,36.39,29.66
+435228,Ardian Ismajli,Torino FC,IT1,Centre-Back,30.3,5.0,4.13,2.99,2.44
+435338,Gabriel,Arsenal FC,GB1,Centre-Back,29.1,75.0,51.63,37.17,30.6
+435492,Alimami Gory,Paris FC,FR1,Left Winger,30.4,1.5,1.48,1.12,0.85
+435772,Charles De Ketelaere,Atalanta BC,IT1,Attacking Midfield,25.9,30.0,24.13,17.05,13.76
+436064,Ramon Hendriks,VfB Stuttgart,L1,Centre-Back,25.5,25.0,20.79,14.21,11.09
+438001,Santiago Bueno,Wolverhampton Wanderers,GB1,Centre-Back,28.2,10.0,9.95,6.32,5.1
+439022,Marcão,Sevilla FC,ES1,Centre-Back,30.6,2.5,1.85,1.31,1.05
+439292,Sydney van Hooijdonk,NAC Breda,NL1,Centre-Forward,26.9,1.0,1.4,0.87,0.68
+439465,Gaizka Larrazabal,Casa Pia AC,PO1,Right-Back,29.1,4.0,4.18,2.63,2.09
+441170,Valentin Rosier,CA Osasuna,ES1,Right-Back,30.4,3.0,2.19,1.56,1.23
+441216,Thijs Oosting,PEC Zwolle,NL1,Attacking Midfield,26.7,0.9,1.23,0.75,0.58
+441986,Yann Bisseck,Inter Milan,IT1,Centre-Back,26.1,50.0,46.99,34.96,27.87
+442703,Ylber Ramadani,US Lecce,IT1,Defensive Midfield,30.8,1.8,1.88,1.38,1.09
+443331,Patrick Osterhage,SC Freiburg,L1,Defensive Midfield,27.0,12.0,9.23,6.15,5.03
+443710,Angelo Stiller,VfB Stuttgart,L1,Defensive Midfield,25.8,45.0,38.24,26.57,20.79
+444523,Lucas Paquetá,West Ham United,GB1,Attacking Midfield,29.4,32.0,19.4,12.91,10.48
+445126,Emanuele Valeri,Parma Calcio 1913,IT1,Left-Back,28.1,3.0,3.58,2.38,1.9
+446491,Daan Heymans,KRC Genk,BE1,Attacking Midfield,27.6,6.0,6.58,4.77,3.71
+447661,Douglas Luiz,Aston Villa,GB1,Central Midfield,28.7,18.0,12.3,8.26,7.0
+448258,Josha Vagnoman,VfB Stuttgart,L1,Right-Back,26.1,10.0,8.44,5.37,4.27
+448466,Jovane Cabral,CF Estrela Amadora,PO1,Left Winger,28.6,1.0,1.41,0.88,0.7
+448468,Jefferson Encada,CF Estrela Amadora,PO1,Right-Back,28.8,0.4,0.74,0.46,0.37
+448628,Javi Galán,CA Osasuna,ES1,Left-Back,32.2,1.8,1.36,0.94,0.74
+448632,Yehvann Diouf,OGC Nice,FR1,Goalkeeper,27.2,7.0,6.53,4.25,3.56
+448705,Diant Ramaj,1. Fußballclub Heidenheim 1846,L1,Goalkeeper,25.3,7.0,7.0,4.35,3.36
+449444,Raul Florucz,Union Saint-Gilloise,BE1,Centre-Forward,25.6,4.0,6.12,4.52,3.37
+449592,Cameron Puertas,SV Werder Bremen,L1,Central Midfield,28.4,7.0,4.91,2.99,2.45
+449796,Alejandro Catena,CA Osasuna,ES1,Centre-Back,32.2,2.6,2.23,1.6,1.25
+450050,Jean-Ricner Bellegarde,Wolverhampton Wanderers,GB1,Central Midfield,28.6,16.0,10.42,6.62,5.46
+450958,Ross Sykes,Union Saint-Gilloise,BE1,Centre-Back,27.8,4.5,4.64,3.56,2.86
+451276,Dominik Szoboszlai,Liverpool FC,GB1,Attacking Midfield,26.2,100.0,67.2,49.46,39.9
+451677,Christos Tzolis,Club Brugge KV,BE1,Left Winger,25.0,40.0,47.32,36.4,27.46
+452483,David Affengruber,Elche CF,ES1,Centre-Back,25.8,20.0,19.0,12.68,9.66
+452584,Bruny Nsimba,FCV Dender EH,BE1,Centre-Forward,26.8,2.5,3.41,2.35,1.8
+453121,Koen Kostons,PEC Zwolle,NL1,Centre-Forward,27.3,1.5,1.99,1.24,0.94
+454336,Killian Sardella,RSC Anderlecht,BE1,Right-Back,24.7,2.5,2.66,1.75,1.31
+454863,András Schäfer,1.FC Union Berlin,L1,Central Midfield,27.8,4.5,3.35,2.1,1.67
+455181,Jorge de Frutos,Rayo Vallecano,ES1,Right Winger,29.9,12.0,8.16,5.46,4.36
+455661,Nick Woltemade,Newcastle United,GB1,Centre-Forward,24.9,55.0,60.79,45.08,34.27
+457673,Gabriel Strefezza,Parma Calcio 1913,IT1,Right Winger,29.7,6.5,6.11,4.13,3.32
+457736,Tijjani Noslin,Società Sportiva Lazio S.p.A.,IT1,Right Winger,27.5,8.0,7.45,4.95,3.98
+458734,Tommy St. Jago,KV Mechelen,BE1,Centre-Back,27.0,2.0,2.31,1.5,1.16
+459128,Marco Brescianini,ACF Fiorentina,IT1,Central Midfield,27.0,9.0,7.83,4.96,4.06
+459151,Nicolò Cambiaghi,Bologna Football Club 1909,IT1,Left Winger,26.1,14.0,14.0,9.45,7.84
+459463,Cucho Hernández,Real Betis Balompié,ES1,Centre-Forward,27.7,18.0,16.01,11.99,9.76
+459658,Andrea Cambiaso,Juventus FC,IT1,Left-Back,26.9,20.0,19.32,13.97,11.31
+459665,Patrizio Masini,Genoa CFC,IT1,Central Midfield,26.0,4.2,4.55,2.97,2.38
+459763,Marco Carnesecchi,Atalanta BC,IT1,Goalkeeper,26.5,30.0,25.89,17.86,14.33
+459988,Gennaro Borrelli,Cagliari Calcio,IT1,Centre-Forward,26.9,3.0,4.66,3.02,2.44
+460245,Moritz Jenz,VfL Wolfsburg,L1,Centre-Back,27.7,5.0,3.89,2.45,1.95
+460848,Anton Tanghe,Zulte Waregem,BE1,Centre-Back,28.0,0.7,1.0,0.64,0.49
+460939,Tijjani Reijnders,Manchester City,GB1,Central Midfield,28.5,50.0,38.73,29.36,23.78
+461496,Morten Hjulmand,Sporting CP,PO1,Defensive Midfield,27.6,45.0,38.05,28.18,22.57
+461607,Estéban Lepaul,Stade Rennais FC,FR1,Centre-Forward,26.7,35.0,32.86,24.51,18.71
+461644,Tyrone Owusu,SC Telstar,NL1,Central Midfield,27.9,0.6,0.83,0.51,0.4
+461883,Calvin Bassey,Fulham FC,GB1,Centre-Back,27.0,28.0,23.39,15.83,12.35
+461903,João Silva,CD Tondela,PO1,Centre-Back,28.0,1.5,1.67,1.07,0.84
+462070,Nicolás Fonseca,Real Oviedo,ES1,Defensive Midfield,28.2,3.0,2.88,1.86,1.5
+462348,Mostafa Mohamed,FC Nantes,FR1,Centre-Forward,29.1,3.5,3.16,2.09,1.69
+462823,Gustav Isaksen,Società Sportiva Lazio S.p.A.,IT1,Right Winger,25.7,15.0,13.31,8.86,7.05
+463133,Wagane Faye,RAAL La Louvière,BE1,Centre-Back,33.2,0.4,0.67,0.46,0.36
+463233,Daniel Bielica,NAC Breda,NL1,Goalkeeper,27.7,0.8,1.1,0.67,0.52
+463527,Kjell Scherpen,Union Saint-Gilloise,BE1,Goalkeeper,27.0,8.0,8.19,5.66,4.59
+463600,Lucas Chevalier,Paris Saint-Germain,FR1,Goalkeeper,25.2,25.0,20.49,14.45,11.04
+463601,Guillaume Dietsch,FCV Dender EH,BE1,Goalkeeper,25.8,0.25,0.7,0.43,0.33
+463605,Bafodé Diakité,AFC Bournemouth,GB1,Centre-Back,26.0,25.0,21.16,14.14,11.31
+463613,Yann Gboho,FC Toulouse,FR1,Left Winger,26.0,18.0,15.62,10.53,8.27
+463618,Khéphren Thuram,Juventus FC,IT1,Central Midfield,25.8,38.0,33.32,24.07,19.09
+463620,Willem Geubbels,Paris FC,FR1,Centre-Forward,25.4,5.0,6.07,4.41,3.19
+463665,Oumar Solet,Udinese Calcio,IT1,Centre-Back,26.9,23.0,20.19,13.94,10.78
+463738,Mardochée Nzita,Royal Charleroi Sporting Club,BE1,Left-Back,26.9,1.5,1.84,1.13,0.86
+464444,Brynjólfur Willumsson,FC Groningen,NL1,Centre-Forward,26.4,0.9,1.33,0.96,0.7
+464469,Torbjørn Heggem,Bologna Football Club 1909,IT1,Centre-Back,28.0,13.0,12.5,8.46,7.05
+465326,Richonell Margaret,Go Ahead Eagles,NL1,Centre-Forward,26.4,0.6,1.07,0.71,0.54
+465555,Djordje Petrovic,AFC Bournemouth,GB1,Goalkeeper,27.3,28.0,23.56,16.24,12.55
+465717,Jayden Bogle,Leeds United,GB1,Right-Back,26.5,15.0,14.34,9.17,7.21
+465830,Mattéo Guendouzi,Società Sportiva Lazio S.p.A.,IT1,Central Midfield,27.8,27.0,17.87,12.36,9.62
+466783,Arnau Tenas,Villarreal CF,ES1,Goalkeeper,25.6,4.0,4.17,2.88,2.25
+466794,Eric García,FC Barcelona,ES1,Centre-Back,26.0,40.0,33.88,24.51,19.35
+466801,Sergi Altimira,Real Betis Balompié,ES1,Central Midfield,25.4,20.0,16.03,10.79,8.4
+466802,Adrián Bernabé,Parma Calcio 1913,IT1,Central Midfield,25.6,15.0,13.83,9.17,6.93
+466805,Nico González,Manchester City,GB1,Defensive Midfield,25.0,40.0,36.83,27.45,20.58
+466810,Ansu Fati,AS Monaco,FR1,Left Winger,24.2,15.0,16.67,12.25,8.92
+467434,Rocco Reitz,Borussia Mönchengladbach,L1,Central Midfield,24.6,20.0,15.87,10.22,7.81
+467437,Malik Tillman,Bayer 04 Leverkusen,L1,Attacking Midfield,24.6,30.0,19.91,14.91,11.03
+467563,Armel Bella-Kotchap,Hellas Verona,IT1,Centre-Back,25.1,7.0,8.25,5.49,4.23
+467623,Lyle Foster,Burnley FC,GB1,Centre-Forward,26.4,8.0,9.81,6.26,4.99
+467632,Cristian Cásseres Jr.,FC Toulouse,FR1,Central Midfield,27.0,9.0,7.93,5.15,4.11
+467992,Samuele Ricci,AC Milan,IT1,Defensive Midfield,25.4,22.0,22.23,16.13,12.45
+468309,Lucas Rosa,Ajax Amsterdam,NL1,Right-Back,26.8,5.0,3.72,2.47,1.95
+469050,Nathan Collins,Brentford FC,GB1,Centre-Back,25.7,30.0,28.91,21.04,15.19
+469781,Marcos Senesi,AFC Bournemouth,GB1,Centre-Back,29.7,25.0,20.16,14.13,11.2
+469822,David Neres,SSC Napoli,IT1,Right Winger,29.9,23.0,16.38,11.99,9.75
+470038,Ransford Königsdörffer,Hamburger SV,L1,Centre-Forward,25.3,5.0,5.57,3.67,2.7
+470394,Kenneth Taylor,Società Sportiva Lazio S.p.A.,IT1,Central Midfield,24.7,25.0,23.27,16.91,12.85
+470607,Brennan Johnson,Crystal Palace,GB1,Right Winger,25.7,30.0,24.73,17.13,12.59
+470796,Boris Popović,FC Arouca,PO1,Centre-Back,26.9,1.0,1.46,0.95,0.74
+471055,Marvin Pieringer,1. Fußballclub Heidenheim 1846,L1,Centre-Forward,27.3,3.0,2.97,1.86,1.48
+472249,Jan Thielmann,1.FC Köln,L1,Right Winger,24.6,5.0,5.18,3.28,2.46
+472423,Reece James,Chelsea FC,GB1,Right-Back,27.1,60.0,47.5,31.71,25.25
+473050,Kevin Schade,Brentford FC,GB1,Left Winger,25.1,35.0,33.74,24.28,17.95
+473169,Brian Brobbey,Sunderland AFC,GB1,Centre-Forward,25.0,30.0,28.97,20.45,15.16
+474662,Hugo Magnetti,Stade Brestois 29,FR1,Central Midfield,28.6,6.0,4.94,3.17,2.57
+474701,Crysencio Summerville,West Ham United,GB1,Left Winger,25.2,35.0,33.84,22.77,17.1
+474800,Facundo Medina,Olympique Marseille,FR1,Centre-Back,27.6,18.0,13.91,10.29,8.56
+475188,Kiernan Dewsbury-Hall,Everton FC,GB1,Central Midfield,28.4,35.0,28.26,19.16,14.81
+475208,Bryan Reynolds,KVC Westerlo,BE1,Right-Back,25.6,3.5,4.15,2.72,2.02
+475410,Matteo Tramoni,Pisa Sporting Club,IT1,Attacking Midfield,27.0,4.5,4.5,2.85,2.31
+475411,Wesley Fofana,Chelsea FC,GB1,Centre-Back,26.1,28.0,25.58,17.82,14.02
+475959,Josko Gvardiol,Manchester City,GB1,Centre-Back,25.0,70.0,61.16,45.97,34.61
+476355,Cícero,CD Tondela,PO1,Defensive Midfield,29.7,0.5,0.89,0.57,0.45
+476836,Aron Dønnum,FC Toulouse,FR1,Right Midfield,28.7,5.0,4.29,2.84,2.22
+477460,Warleson,Cercle Brugge,BE1,Goalkeeper,30.4,2.0,1.63,1.12,0.89
+477758,Aaron Wan-Bissaka,West Ham United,GB1,Right-Back,29.1,15.0,10.63,6.85,5.57
+478317,Diogo Travassos,Moreirense FC,PO1,Right-Back,22.8,6.0,9.06,6.04,4.26
+478365,Francisco Moura,FC Porto,PO1,Left-Back,27.4,9.0,8.21,5.91,4.92
+478573,Ryan Gravenberch,Liverpool FC,GB1,Defensive Midfield,24.7,80.0,74.3,54.77,42.14
+479643,Alexandre Penetra,AZ Alkmaar,NL1,Centre-Back,25.4,10.0,10.49,6.98,5.24
+479648,Félix Correia,LOSC Lille,FR1,Left Winger,26.0,10.0,11.58,8.18,6.68
+479999,Eberechi Eze,Arsenal FC,GB1,Attacking Midfield,28.6,65.0,44.5,34.09,27.55
+480116,Lloyd Kelly,Juventus FC,IT1,Centre-Back,28.3,23.0,21.33,14.98,12.26
+480267,Ronald Araujo,FC Barcelona,ES1,Centre-Back,27.9,20.0,13.75,10.86,8.9
+480692,Luis Díaz,Bayern Munich,L1,Left Winger,30.0,70.0,42.65,34.86,28.12
+480762,Lisandro Martínez,Manchester United,GB1,Centre-Back,29.0,40.0,24.84,17.03,14.07
+480763,Juan Foyth,Villarreal CF,ES1,Centre-Back,29.0,8.0,5.51,3.76,3.17
+480975,Allahyar Sayyadmanesh,KVC Westerlo,BE1,Right Winger,25.6,3.5,4.38,2.84,2.05
+481116,Youssef Maziz,Oud-Heverlee Leuven,BE1,Attacking Midfield,28.6,1.0,1.18,0.72,0.57
+481171,Nathan Rôdes,FCV Dender EH,BE1,Defensive Midfield,29.1,0.6,0.88,0.55,0.44
+481513,Koffi Kouao,FC Metz,FR1,Right-Back,28.7,2.5,2.18,1.39,1.14
+481628,Tiago Araújo,KAA Gent,BE1,Left-Back,25.8,2.5,3.18,1.96,1.53
+482838,Ivan Mesik,Heracles Almelo,NL1,Centre-Back,25.6,0.6,1.06,0.65,0.48
+483046,Josip Stanisic,Bayern Munich,L1,Right-Back,26.8,40.0,26.17,18.28,14.65
+483348,Djed Spence,Tottenham Hotspur,GB1,Left-Back,26.4,30.0,23.39,15.82,12.66
+484547,Jeremie Frimpong,Liverpool FC,GB1,Right-Back,26.1,35.0,27.08,18.63,15.02
+485395,Gustaf Lagerbielke,SC Braga,PO1,Centre-Back,26.8,10.0,12.19,8.46,6.87
+485584,Anass Salah-Eddine,PSV Eindhoven,NL1,Left-Back,25.0,12.0,10.13,6.67,5.2
+485585,Ian Maatsen,Aston Villa,GB1,Left-Back,24.9,30.0,26.81,18.21,13.99
+485586,Syb van Ottele,Fortuna Sittardia Combinatie,NL1,Centre-Back,25.0,0.6,0.95,0.61,0.45
+485587,Dirk Proper,NEC Nijmegen,NL1,Defensive Midfield,24.9,1.5,1.92,1.27,0.94
+485706,Amadou Onana,Aston Villa,GB1,Defensive Midfield,25.4,45.0,39.18,27.87,21.12
+485960,Lilian Brassier,Stade Rennais FC,FR1,Centre-Back,27.2,12.0,10.39,7.19,5.78
+485963,Pape Gueye,Villarreal CF,ES1,Central Midfield,28.0,40.0,24.03,18.05,14.46
+485965,Nicolas Cozza,FC Nantes,FR1,Centre-Back,28.0,2.5,2.4,1.58,1.28
+486031,Nico González,Atlético de Madrid,ES1,Left Winger,28.8,22.0,13.28,9.65,8.06
+486039,Anouar Ait El Hadj,Union Saint-Gilloise,BE1,Attacking Midfield,24.7,5.0,5.99,4.28,3.3
+486046,Maarten Vandevoordt,RB Leipzig,L1,Goalkeeper,24.9,15.0,11.6,7.63,6.03
+486049,Jérémy Doku,Manchester City,GB1,Left Winger,24.6,75.0,68.16,52.21,40.26
+486051,Marco Kana,RSC Anderlecht,BE1,Centre-Back,24.4,3.0,4.33,2.85,2.08
+486053,Nayel Mehssatou,Standard Liège,BE1,Central Midfield,24.8,1.5,1.89,1.18,0.87
+486604,Vitezslav Jaros,Ajax Amsterdam,NL1,Goalkeeper,25.5,5.0,4.93,3.29,2.56
+487167,Cezary Miszta,Rio Ave FC,PO1,Goalkeeper,25.2,5.0,6.07,4.0,2.98
+487180,Nabil Touaizi,FC Alverca,PO1,Right Midfield,26.0,0.8,1.43,0.87,0.67
+487465,Pedro Neto,Chelsea FC,GB1,Right Winger,26.9,60.0,53.22,37.53,30.2
+487469,Vitinha,Paris Saint-Germain,FR1,Defensive Midfield,26.9,140.0,80.83,60.53,48.5
+487474,Francisco Conceição,Juventus FC,IT1,Right Winger,24.1,30.0,28.76,21.67,16.0
+487843,Lorenzo Colombo,Genoa CFC,IT1,Centre-Forward,24.9,10.0,13.37,9.17,6.85
+487924,Jan Zamburek,Heracles Almelo,NL1,Central Midfield,25.9,0.4,0.72,0.43,0.33
+487969,Randal Kolo Muani,Tottenham Hotspur,GB1,Centre-Forward,28.1,20.0,18.5,12.98,10.72
+488298,Maksim Paskotsi,KAA Gent,BE1,Centre-Back,24.0,3.5,5.42,3.6,2.57
+488362,Conor Gallagher,Tottenham Hotspur,GB1,Central Midfield,26.9,32.0,24.96,17.22,13.82
+488626,Jesús Areso,Athletic Bilbao,ES1,Right-Back,27.5,5.0,3.73,2.56,2.06
+488785,Martin Frese,Hellas Verona,IT1,Left-Back,29.0,2.5,2.45,1.57,1.28
+489359,Ao Tanaka,Leeds United,GB1,Central Midfield,28.4,13.0,10.06,6.58,5.35
+490384,Koni De Winter,AC Milan,IT1,Centre-Back,24.6,23.0,22.31,15.73,12.08
+490423,Ignace Van der Brempt,Como 1907,IT1,Right-Back,24.8,3.0,4.01,2.76,2.14
+490426,Krépin Diatta,AS Monaco,FR1,Right Midfield,27.9,6.0,4.73,3.22,2.6
+491292,Ilias Bronkhorst,Excelsior Rotterdam,NL1,Right-Back,29.7,0.7,0.77,0.48,0.38
+491298,Ewoud Pletinckx,Oud-Heverlee Leuven,BE1,Centre-Back,26.3,1.8,2.43,1.54,1.18
+492715,Atsuki Ito,KAA Gent,BE1,Central Midfield,28.4,2.5,2.41,1.52,1.2
+493003,Daniel Muñoz,Crystal Palace,GB1,Right-Back,30.6,22.0,13.22,9.41,7.51
+494237,Wilson Isidor,Sunderland AFC,GB1,Centre-Forward,26.4,18.0,18.27,12.65,9.85
+494880,Jorge Cuenca,Fulham FC,GB1,Centre-Back,27.2,8.0,7.75,5.22,4.18
+495601,Víctor Gómez,SC Braga,PO1,Right-Back,26.8,10.0,11.92,8.15,6.51
+495621,Antonio Blanco,Deportivo Alavés,ES1,Defensive Midfield,26.5,10.0,11.09,7.18,5.51
+495625,Víctor Chust,Elche CF,ES1,Centre-Back,26.9,3.5,3.87,2.58,1.97
+495666,William Saliba,Arsenal FC,GB1,Centre-Back,25.8,100.0,69.4,50.44,39.34
+495667,Lucas Da Cunha,Como 1907,IT1,Central Midfield,25.6,20.0,19.98,15.01,11.5
+495839,Andrias Edmundsson,Hellas Verona,IT1,Centre-Back,26.1,3.0,4.04,2.65,2.11
+496094,Karim Adeyemi,Borussia Dortmund,L1,Right Winger,25.0,40.0,32.07,24.29,18.21
+496706,Montassar Talbi,FC Lorient,FR1,Centre-Back,28.6,8.0,6.84,4.57,3.66
+497175,Aurélien Scheidler,Royal Charleroi Sporting Club,BE1,Centre-Forward,28.6,2.0,2.48,1.55,1.17
+497291,Nicolás Domínguez,Nottingham Forest,GB1,Central Midfield,28.6,15.0,10.29,6.92,5.79
+497663,Mujaid Sadick,KRC Genk,BE1,Centre-Back,26.8,5.0,5.69,3.87,3.06
+498237,David Carmo,Real Oviedo,ES1,Centre-Back,27.5,5.0,4.12,2.73,2.18
+500053,Pavel Sulc,Olympique Lyon,FR1,Attacking Midfield,26.1,20.0,17.97,13.31,10.44
+500067,Chidera Ejuke,Sevilla FC,ES1,Left Winger,29.0,4.0,3.2,2.04,1.63
+500689,Evann Guessand,Aston Villa,GB1,Right Winger,25.5,25.0,21.9,15.84,11.97
+501418,Adrià Pedrosa,Elche CF,ES1,Left-Back,28.7,2.8,2.5,1.6,1.29
+501737,Leo Kokubo,Sint-Truidense VV,BE1,Goalkeeper,26.0,5.0,5.66,3.89,3.03
+501749,Seiji Kimura,KVC Westerlo,BE1,Centre-Back,25.4,1.5,1.92,1.24,0.91
+502247,Louis Patris,Union Saint-Gilloise,BE1,Right-Back,25.6,2.5,2.85,1.92,1.44
+502288,Bryan Limbombe,Heracles Almelo,NL1,Right Winger,25.7,0.4,0.78,0.48,0.36
+502298,Thomas Van den Keybus,KVC Westerlo,BE1,Central Midfield,25.7,0.7,0.98,0.63,0.47
+502670,Khvicha Kvaratskhelia,Paris Saint-Germain,FR1,Left Winger,25.9,140.0,80.49,62.36,48.26
+502722,Luka Sucic,Real Sociedad,ES1,Central Midfield,24.4,10.0,10.44,6.82,5.13
+502821,Riccardo Calafiori,Arsenal FC,GB1,Left-Back,24.7,55.0,50.2,34.84,27.24
+503075,Isak Hien,Atalanta BC,IT1,Centre-Back,28.0,22.0,17.67,12.17,10.03
+503160,Paul Nebel,1.FSV Mainz 05,L1,Attacking Midfield,24.3,18.0,14.93,10.31,7.58
+503162,Christopher Scott,Royal Antwerp FC,BE1,Left Midfield,24.6,2.2,2.9,1.82,1.33
+503482,Min-jae Kim,Bayern Munich,L1,Centre-Back,30.2,20.0,10.64,7.96,6.66
+503638,Mohamed Ihattaren,Fortuna Sittardia Combinatie,NL1,Attacking Midfield,24.9,3.0,3.93,2.59,1.93
+503640,Neraysho Kasanwirjo,Fortuna Sittardia Combinatie,NL1,Centre-Back,24.9,1.5,1.89,1.16,0.86
+503680,Neco Williams,Nottingham Forest,GB1,Left-Back,25.8,28.0,27.63,18.75,14.62
+503686,Dan Ballard,Sunderland AFC,GB1,Centre-Back,27.3,20.0,18.63,12.68,10.07
+503733,Anthony Gordon,Newcastle United,GB1,Left Winger,25.9,65.0,59.91,44.16,33.76
+503743,Morgan Rogers,Aston Villa,GB1,Attacking Midfield,24.5,90.0,70.38,52.1,39.69
+503749,Jacob Ramsey,Newcastle United,GB1,Central Midfield,25.6,35.0,29.32,20.4,15.43
+503770,Folarin Balogun,AS Monaco,FR1,Centre-Forward,25.5,40.0,39.14,28.55,22.09
+503858,Antef Tsoungui,GD Estoril Praia,PO1,Centre-Back,24.0,1.0,1.9,1.27,0.89
+503871,Morten Frendrup,Genoa CFC,IT1,Defensive Midfield,25.8,15.0,15.14,10.16,8.0
+503883,Senne Lammens,Manchester United,GB1,Goalkeeper,24.5,35.0,34.98,26.17,18.91
+503975,Joe Hodge,CD Tondela,PO1,Defensive Midfield,24.3,0.7,1.49,0.94,0.68
+503981,Tino Livramento,Newcastle United,GB1,Right-Back,24.2,45.0,36.36,25.61,18.3
+503987,Noni Madueke,Arsenal FC,GB1,Right Winger,24.9,50.0,46.88,35.23,26.66
+504073,Eduardo Quaresma,Sporting CP,PO1,Centre-Back,24.9,17.0,17.08,12.47,9.64
+504075,Rafael Brito,Casa Pia AC,PO1,Defensive Midfield,25.0,0.6,1.27,0.8,0.59
+504087,Tomás Araújo,SL Benfica,PO1,Centre-Back,24.7,30.0,28.62,20.74,15.54
+504153,Joe Scally,Borussia Mönchengladbach,L1,Right-Back,24.0,7.0,7.8,5.18,3.8
+504245,Fredrik Hammar,KV Mechelen,BE1,Defensive Midfield,25.9,3.0,4.04,2.68,2.07
+504849,Kaoru Mitoma,Brighton & Hove Albion,GB1,Left Winger,29.7,22.0,14.44,9.9,8.12
+505219,James Garner,Everton FC,GB1,Defensive Midfield,25.8,45.0,43.07,30.01,22.95
+506248,Edu Expósito,RCD Espanyol Barcelona,ES1,Central Midfield,30.5,5.0,3.48,2.46,1.93
+507341,Fabian Rieder,FC Augsburg,L1,Attacking Midfield,24.9,12.0,10.45,6.81,5.0
+507455,Lewin Blum,Royal Charleroi Sporting Club,BE1,Right-Back,25.5,2.0,2.17,1.36,1.03
+507486,Simon Sohm,Bologna Football Club 1909,IT1,Central Midfield,25.8,8.0,7.44,4.92,3.98
+509022,Federico Gatti,Juventus FC,IT1,Centre-Back,28.6,14.0,11.51,8.46,7.13
+509463,Ousseynou Niang,Union Saint-Gilloise,BE1,Left Midfield,25.3,6.0,7.31,5.06,3.85
+513031,Antonio Sánchez,RCD Mallorca,ES1,Central Midfield,29.7,2.0,1.46,0.96,0.76
+514285,Quilindschy Hartman,Burnley FC,GB1,Left-Back,25.2,16.0,15.59,10.01,7.64
+514514,Iván Barbero,FC Arouca,PO1,Centre-Forward,28.4,1.0,1.62,1.03,0.82
+514888,Oliver Sørensen,Parma Calcio 1913,IT1,Central Midfield,24.9,6.5,7.23,5.1,3.84
+515544,Trai Hume,Sunderland AFC,GB1,Right-Back,24.8,22.0,20.57,15.03,11.12
+516716,Bremer,Juventus FC,IT1,Centre-Back,29.8,35.0,26.06,18.42,15.08
+517753,Óscar Valentín,Rayo Vallecano,ES1,Central Midfield,32.4,2.0,1.35,0.94,0.73
+517894,Matheus Cunha,Manchester United,GB1,Centre-Forward,27.6,75.0,56.96,41.37,32.74
+518505,Jamie Leweling,VfB Stuttgart,L1,Right Winger,25.9,40.0,30.48,22.39,17.77
+518644,Largie Ramazani,Valencia CF,ES1,Left Winger,25.9,8.0,8.46,5.51,4.32
+519184,Amar Dedić,SL Benfica,PO1,Right-Back,24.4,16.0,16.71,11.74,9.0
+520624,Bruno Guimarães,Newcastle United,GB1,Central Midfield,29.2,70.0,45.66,32.42,26.36
+520662,Pepê,FC Porto,PO1,Right Winger,29.9,17.0,11.64,8.48,7.06
+520840,José Copete,Valencia CF,ES1,Centre-Back,27.3,5.0,4.22,2.84,2.23
+521225,Jakob Kiilerich,Zulte Waregem,BE1,Centre-Back,26.7,1.0,1.48,0.93,0.71
+521407,Walid Cheddira,US Lecce,IT1,Centre-Forward,29.0,2.0,2.32,1.51,1.22
+521964,Malick Thiaw,Newcastle United,GB1,Centre-Back,25.4,45.0,44.64,32.49,24.48
+522784,Taty Castellanos,West Ham United,GB1,Centre-Forward,28.3,28.0,23.93,15.88,12.53
+523318,Anastasios Douvikas,Como 1907,IT1,Centre-Forward,27.5,25.0,24.37,18.65,14.6
+524000,Dani Vivian,Athletic Bilbao,ES1,Centre-Back,27.5,20.0,15.15,10.41,8.38
+524285,Luca Netz,Borussia Mönchengladbach,L1,Left-Back,23.7,8.0,8.81,5.63,4.27
+524290,Fisnik Asllani,TSG 1899 Hoffenheim,L1,Centre-Forward,24.4,35.0,35.7,25.28,18.94
+524315,Hidemasa Morita,Sporting CP,PO1,Central Midfield,31.7,8.0,5.45,3.98,3.3
+525140,Goduine Koyalipou,Angers SCO,FR1,Centre-Forward,26.9,2.5,2.86,1.85,1.48
+525155,Grégoire Coudert,Stade Brestois 29,FR1,Goalkeeper,27.8,4.0,3.79,2.52,2.03
+525247,Maximilian Kilman,West Ham United,GB1,Centre-Back,29.7,13.0,10.2,6.74,5.51
+525299,Miguel Gutiérrez,SSC Napoli,IT1,Left-Back,25.5,22.0,19.15,13.71,10.65
+525578,Pathé Ciss,Rayo Vallecano,ES1,Central Midfield,32.8,1.8,1.3,0.89,0.69
+525602,Alejandro Marqués,GD Estoril Praia,PO1,Centre-Forward,26.5,1.5,1.98,1.29,1.0
+526050,Kervin Arriaga,Levante UD,ES1,Defensive Midfield,29.0,2.0,2.05,1.31,1.04
+526566,Darko Nejasmic,NEC Nijmegen,NL1,Defensive Midfield,28.0,4.0,3.7,2.53,1.96
+526845,Noah Atubolu,SC Freiburg,L1,Goalkeeper,24.6,25.0,21.98,15.35,11.44
+527966,Andrei Rațiu,Rayo Vallecano,ES1,Right-Back,28.6,18.0,11.86,7.63,5.95
+528181,Edoardo Corvi,Parma Calcio 1913,IT1,Goalkeeper,25.8,1.5,1.96,1.3,1.01
+528833,Lazar Samardžić,Atalanta BC,IT1,Attacking Midfield,24.9,16.0,14.57,10.06,7.8
+529223,Dean James,Go Ahead Eagles,NL1,Left-Back,26.7,1.7,1.79,1.13,0.89
+529425,Ennio van der Gouw,Rio Ave FC,PO1,Goalkeeper,26.9,0.4,0.83,0.53,0.42
+529895,Daniel Elfadli,Hamburger SV,L1,Centre-Back,29.8,3.0,2.55,1.66,1.34
+530173,Julian Niehues,1. Fußballclub Heidenheim 1846,L1,Defensive Midfield,25.8,1.5,1.71,1.07,0.81
+530742,Fisayo Dele-Bashiru,Società Sportiva Lazio S.p.A.,IT1,Central Midfield,25.9,6.0,6.38,4.18,3.32
+531404,Marc Aguado,Elche CF,ES1,Defensive Midfield,26.9,3.5,4.16,2.63,2.08
+532775,Melvin Bard,OGC Nice,FR1,Left-Back,26.2,10.0,9.31,5.97,4.97
+532776,Amine Adli,AFC Bournemouth,GB1,Left Winger,26.7,20.0,17.96,11.86,9.56
+532826,Mason Greenwood,Olympique Marseille,FR1,Right Winger,25.3,55.0,52.33,40.0,30.07
+532937,Johan Vásquez,Genoa CFC,IT1,Centre-Back,28.2,12.0,11.11,7.43,5.92
+533295,Patrick Wimmer,VfL Wolfsburg,L1,Right Winger,25.6,12.0,10.03,6.37,4.89
+533568,Nahuel Tenaglia,Deportivo Alavés,ES1,Right-Back,30.9,3.0,2.36,1.7,1.32
+533738,Jonathan David,Juventus FC,IT1,Centre-Forward,27.0,30.0,26.61,19.94,16.3
+534033,Alexis Mac Allister,Liverpool FC,GB1,Central Midfield,28.1,70.0,49.19,35.25,28.14
+535706,Sami Lahssaini,RAAL La Louvière,BE1,Central Midfield,28.3,0.7,0.95,0.59,0.47
+535955,Nuno Tavares,Società Sportiva Lazio S.p.A.,IT1,Left-Back,27.0,12.0,9.88,6.36,5.31
+536477,Arthur Zagré,Excelsior Rotterdam,NL1,Left-Back,25.3,2.0,2.35,1.46,1.07
+536482,Junior Dina Ebimbe,Stade Brestois 29,FR1,Right Midfield,26.2,6.0,6.0,3.91,3.1
+536508,Han-Noah Massengo,FC Augsburg,L1,Central Midfield,25.5,8.0,6.99,4.54,3.4
+536835,Amad Diallo,Manchester United,GB1,Right Winger,24.5,45.0,39.03,28.14,20.43
+537382,Bryan Gil,Girona FC,ES1,Left Winger,25.9,8.0,7.65,4.84,3.83
+537477,João Goulart,Casa Pia AC,PO1,Centre-Back,27.0,1.5,1.91,1.23,0.96
+537598,Fábio Vieira,Hamburger SV,L1,Attacking Midfield,26.6,18.0,12.75,8.12,6.41
+537602,João Mário,Bologna Football Club 1909,IT1,Right-Back,27.0,8.0,6.71,4.42,3.69
+537844,Anatoliy Trubin,SL Benfica,PO1,Goalkeeper,25.5,25.0,26.08,19.1,14.36
+538006,Kwasi Sibo,Real Oviedo,ES1,Central Midfield,28.6,1.4,1.28,0.82,0.65
+538072,Ibrahim Karamoko,Standard Liège,BE1,Centre-Back,25.5,3.0,3.75,2.44,1.8
+538253,Simão,Avs Futebol,PO1,Goalkeeper,33.5,0.2,0.45,0.31,0.24
+538918,Sebastiano Esposito,Cagliari Calcio,IT1,Second Striker,24.5,15.0,17.81,12.4,9.4
+538977,Georginio Rutter,Brighton & Hove Albion,GB1,Centre-Forward,24.7,30.0,29.52,19.89,15.0
+539134,Daniel Maldini,Società Sportiva Lazio S.p.A.,IT1,Attacking Midfield,25.3,9.0,9.06,6.09,4.68
+539232,Jessy Deminguet,FC Metz,FR1,Central Midfield,29.0,2.0,1.75,1.14,0.91
+539665,Fredrik Oppegård,AJ Auxerre,FR1,Left-Back,24.4,1.5,1.97,1.34,0.99
+539795,Bryan Okoh,AJ Auxerre,FR1,Centre-Back,23.7,4.0,6.51,4.56,3.33
+539798,Luca Jaquez,VfB Stuttgart,L1,Centre-Back,23.6,10.0,11.21,7.59,5.59
+539807,Christian Marques,CD Tondela,PO1,Centre-Back,24.0,2.0,3.19,2.05,1.44
+540056,Giorgi Gocholeishvili,Hamburger SV,L1,Right-Back,25.9,2.0,1.87,1.16,0.89
+540927,Kaj de Rooij,PEC Zwolle,NL1,Left Winger,26.1,1.0,1.49,0.92,0.7
+540941,Mikkel Damsgaard,Brentford FC,GB1,Attacking Midfield,26.5,30.0,22.39,14.69,11.26
+541020,Yannick Leliendal,FC Volendam,NL1,Left-Back,24.7,1.0,1.54,0.96,0.7
+541134,Souffian El Karouani,FC Utrecht,NL1,Left-Back,26.2,15.0,13.75,9.32,7.59
+541231,Sepp van den Berg,Brentford FC,GB1,Centre-Back,25.1,32.0,32.68,24.35,17.45
+541555,Enzo Boyomo,CA Osasuna,ES1,Centre-Back,25.3,15.0,14.48,9.61,7.11
+542338,David Toshevski,FCV Dender EH,BE1,Centre-Forward,25.5,0.6,1.11,0.71,0.52
+542452,Jonathan Fischer,FC Metz,FR1,Goalkeeper,25.2,2.0,2.52,1.66,1.25
+542684,Jacob Trenskow,SC Heerenveen,NL1,Right Winger,26.1,7.5,7.69,5.5,4.22
+542858,Simon Graves,PEC Zwolle,NL1,Centre-Back,27.7,1.5,1.6,1.0,0.78
+543302,Jeppe Erenbjerg,Zulte Waregem,BE1,Attacking Midfield,26.7,4.0,5.11,3.32,2.58
+543311,Anosike Ementa,Zulte Waregem,BE1,Centre-Forward,24.7,2.5,4.14,2.69,1.99
+543499,Mohammed Kudus,Tottenham Hotspur,GB1,Right Winger,26.5,50.0,42.91,29.64,23.24
+543771,Kristjan Asllani,Torino FC,IT1,Defensive Midfield,24.9,12.0,14.3,9.45,7.35
+544106,Óscar Gil,Oud-Heverlee Leuven,BE1,Right-Back,28.7,0.8,1.0,0.62,0.49
+544784,Zaidu Sanusi,FC Porto,PO1,Left-Back,29.6,3.0,2.98,2.06,1.72
+544895,Paulinho Bóia,CD Nacional,PO1,Left Winger,28.6,1.2,1.64,1.04,0.78
+545538,Lameck Banda,US Lecce,IT1,Left Winger,26.0,3.5,4.82,3.13,2.49
+545647,Sergio Carreira,Celta de Vigo,ES1,Right-Back,26.3,12.0,9.58,6.41,5.21
+546186,Georgios Vagiannidis,Sporting CP,PO1,Right-Back,25.3,8.0,9.11,6.39,4.75
+546926,Jay Idzes,US Sassuolo,IT1,Centre-Back,26.6,14.0,13.34,8.8,7.05
+547499,Bart van Rooij,FC Twente Enschede,NL1,Right-Back,25.6,10.0,9.44,6.37,4.81
+547754,Ianis Stoica,CF Estrela Amadora,PO1,Left Winger,24.1,1.5,2.62,1.69,1.2
+547985,Fabiano Parisi,ACF Fiorentina,IT1,Left-Back,26.2,6.0,7.04,4.45,3.59
+548111,Álex Baena,Atlético de Madrid,ES1,Left Winger,25.5,40.0,30.19,21.35,16.25
+548188,Germán Valera,Elche CF,ES1,Left Winger,24.8,6.0,7.95,5.24,3.91
+548193,Zeno Debast,Sporting CP,PO1,Centre-Back,23.2,28.0,29.57,21.67,15.5
+548254,Nathan Ngoy,LOSC Lille,FR1,Centre-Back,23.6,25.0,27.53,19.88,14.47
+548348,Kiliann Sildillia,PSV Eindhoven,NL1,Right-Back,24.7,7.0,7.13,4.9,3.79
+549006,Gonçalo Inácio,Sporting CP,PO1,Centre-Back,25.4,40.0,38.38,29.02,21.75
+549027,Martim Neto,Elche CF,ES1,Central Midfield,24.0,4.0,5.6,3.85,2.78
+549038,Rodrigo Pinheiro,FC Famalicão,PO1,Right-Back,24.4,5.0,6.49,4.4,3.18
+550106,Matteo Cancellieri,Società Sportiva Lazio S.p.A.,IT1,Right Winger,24.9,7.0,8.2,5.58,4.33
+550108,Nicola Zalewski,Atalanta BC,IT1,Left Midfield,25.0,20.0,20.46,14.42,11.24
+550550,Gonçalo Ramos,Paris Saint-Germain,FR1,Centre-Forward,25.6,30.0,27.61,20.89,15.11
+550580,Shuto Machino,Borussia Mönchengladbach,L1,Centre-Forward,27.3,4.0,3.83,2.39,1.9
+550829,Matej Kovar,PSV Eindhoven,NL1,Goalkeeper,26.7,8.0,7.36,5.11,4.17
+551505,Mousa Tamari,Stade Rennais FC,FR1,Right Winger,29.6,10.0,7.57,5.19,4.18
+552425,Jon Moncayola,CA Osasuna,ES1,Central Midfield,28.7,7.0,5.9,3.83,2.95
+552472,Nahuel Estévez,Parma Calcio 1913,IT1,Defensive Midfield,31.2,1.4,1.41,0.99,0.79
+552655,Troy Parrott,AZ Alkmaar,NL1,Centre-Forward,24.9,25.0,27.5,20.73,14.96
+553062,Vítor Carvalho,SC Braga,PO1,Defensive Midfield,29.6,4.0,4.11,3.03,2.47
+553285,Tim Lemperle,TSG 1899 Hoffenheim,L1,Centre-Forward,24.9,17.0,15.17,10.18,7.77
+553875,Pedro Porro,Tottenham Hotspur,GB1,Right-Back,27.3,35.0,28.83,19.39,15.51
+555500,Jorge Herrando,CA Osasuna,ES1,Centre-Back,25.9,3.5,4.08,2.63,2.03
+555820,Martín Payero,US Cremonese,IT1,Central Midfield,28.4,5.0,4.11,2.65,2.17
+556385,Destiny Udogie,Tottenham Hotspur,GB1,Left-Back,24.1,30.0,26.86,18.86,13.82
+557057,Roger Brugué,Levante UD,ES1,Left Winger,30.2,2.0,1.56,1.08,0.86
+557149,Kang-in Lee,Paris Saint-Germain,FR1,Attacking Midfield,25.9,28.0,21.64,15.97,12.35
+557407,Devyne Rensch,Associazione Sportiva Roma,IT1,Right-Back,24.0,8.5,10.37,7.45,5.43
+557459,Micky van de Ven,Tottenham Hotspur,GB1,Centre-Back,25.7,50.0,50.94,35.86,27.96
+557612,Sékou Mara,AJ Auxerre,FR1,Centre-Forward,24.5,4.0,5.93,3.97,3.0
+557613,Quentin Merlin,Stade Rennais FC,FR1,Left-Back,24.7,15.0,14.82,10.0,7.62
+559324,Youri Regeer,Ajax Amsterdam,NL1,Defensive Midfield,23.4,5.0,6.35,4.39,3.19
+559325,Gibson Yah,FC Volendam,NL1,Defensive Midfield,23.3,1.3,2.22,1.4,1.01
+559327,Youri Baas,Ajax Amsterdam,NL1,Centre-Back,23.8,20.0,19.31,14.4,10.4
+559334,Rio Hillen,NAC Breda,NL1,Centre-Back,23.9,0.6,1.16,0.74,0.52
+559979,Abdel Abqar,Getafe CF,ES1,Centre-Back,27.9,3.5,3.22,2.1,1.68
+560417,Alemão,Rayo Vallecano,ES1,Centre-Forward,28.8,4.0,3.71,2.5,1.99
+560593,Hicham Boudaoui,OGC Nice,FR1,Central Midfield,27.3,12.0,8.93,5.8,4.75
+561613,Joan García,FC Barcelona,ES1,Goalkeeper,25.7,45.0,36.62,26.88,20.37
+562742,Leo Román,RCD Mallorca,ES1,Goalkeeper,26.5,6.0,6.32,4.03,3.11
+563137,Robert Navarro,Athletic Bilbao,ES1,Right Winger,24.8,6.0,7.08,4.93,3.79
+563139,José Marsà,KV Mechelen,BE1,Centre-Back,24.9,3.5,4.7,3.1,2.26
+563963,Mohammed Salisu,AS Monaco,FR1,Centre-Back,27.8,10.0,8.41,5.82,4.92
+564305,Michel Adopo,Cagliari Calcio,IT1,Central Midfield,26.5,7.0,7.42,4.89,3.83
+564489,Kamal Sowah,NAC Breda,NL1,Central Midfield,27.0,0.75,1.03,0.62,0.48
+564545,Edmond Tapsoba,Bayer 04 Leverkusen,L1,Centre-Back,28.0,35.0,25.43,17.92,14.21
+564785,Kristian Thorstvedt,US Sassuolo,IT1,Central Midfield,27.8,12.0,10.46,7.0,5.54
+565016,Ibe Hautekiet,Standard Liège,BE1,Centre-Back,24.8,4.0,5.07,3.41,2.52
+565093,Bart Verbruggen,Brighton & Hove Albion,GB1,Goalkeeper,24.4,40.0,38.17,27.68,19.45
+565434,Anthony Descotte,FC Volendam,NL1,Centre-Forward,23.5,0.6,1.3,0.84,0.6
+565436,Alonzo Engwanda,FC Utrecht,NL1,Defensive Midfield,24.0,8.0,10.12,7.19,5.16
+565821,Mika Biereth,AS Monaco,FR1,Centre-Forward,23.9,15.0,16.79,12.1,8.73
+566013,Shunsuke Mito,Sparta Rotterdam,NL1,Left Winger,24.3,2.0,3.01,2.16,1.45
+566615,Mikael Egill Ellertsson,Genoa CFC,IT1,Central Midfield,24.9,6.0,7.53,5.08,3.83
+566677,Nelson Abbey,Rio Ave FC,PO1,Centre-Back,23.4,1.5,2.6,1.7,1.2
+566723,Michael Olise,Bayern Munich,L1,Right Winger,25.1,150.0,89.69,68.73,51.67
+566911,Yassin Oukili,Fortuna Sittardia Combinatie,NL1,Central Midfield,26.0,0.7,0.88,0.54,0.42
+566930,Julius Dirksen,Go Ahead Eagles,NL1,Centre-Back,24.0,0.8,1.4,0.91,0.64
+566931,Xavi Simons,Tottenham Hotspur,GB1,Attacking Midfield,23.7,40.0,37.78,27.94,20.46
+567129,Josh Doig,US Sassuolo,IT1,Left-Back,24.7,4.5,5.42,3.73,2.83
+567576,Elliot Anderson,Nottingham Forest,GB1,Central Midfield,24.2,75.0,62.64,45.1,32.74
+568157,Yéremy Pino,Crystal Palace,GB1,Right Winger,24.2,30.0,29.8,20.34,14.61
+568158,Javi López,Real Oviedo,ES1,Left-Back,24.8,5.0,4.99,3.31,2.44
+568177,Cole Palmer,Chelsea FC,GB1,Attacking Midfield,24.7,100.0,68.72,52.8,37.8
+568333,Adam Obert,Cagliari Calcio,IT1,Left-Back,24.4,7.0,9.59,6.43,4.88
+568693,Pape Matar Sarr,Tottenham Hotspur,GB1,Central Midfield,24.3,30.0,26.61,18.34,13.9
+568696,Cheikh Sabaly,FC Metz,FR1,Left Winger,27.9,3.0,3.2,2.13,1.7
+568698,Issa Soumaré,Le Havre AC,FR1,Left Winger,26.3,8.0,8.31,5.37,4.3
+568835,Pablo Martínez,Levante UD,ES1,Central Midfield,28.9,3.0,2.89,1.87,1.48
+569140,Lassine Sinayoko,AJ Auxerre,FR1,Centre-Forward,27.1,10.0,11.22,7.19,5.83
+569376,Yanis Begraoui,GD Estoril Praia,PO1,Centre-Forward,25.5,12.0,14.91,10.52,7.71
+569383,Chrislain Matsima,FC Augsburg,L1,Centre-Back,24.7,22.0,16.83,11.19,8.58
+569384,Lucien Agoumé,Sevilla FC,ES1,Defensive Midfield,24.9,15.0,15.46,10.06,7.59
+569389,Sofiane Diop,OGC Nice,FR1,Left Winger,26.6,15.0,12.24,7.96,6.32
+569470,Luka Kulenovic,Heracles Almelo,NL1,Centre-Forward,27.3,0.65,1.02,0.63,0.49
+569598,Youssouf Fofana,AC Milan,IT1,Defensive Midfield,28.0,23.0,20.03,14.16,11.23
+569845,Charles Vanhoutte,OGC Nice,FR1,Defensive Midfield,28.3,7.0,6.91,4.48,3.8
+569939,Tommaso Barbieri,US Cremonese,IT1,Right-Back,24.4,3.8,4.96,3.29,2.48
+570572,Taiga Hata,Sint-Truidense VV,BE1,Left-Back,25.0,2.5,3.35,2.2,1.66
+570597,Matisse Didden,FC Utrecht,NL1,Centre-Back,25.3,3.0,3.39,2.32,1.72
+570781,Ilay Camara,RSC Anderlecht,BE1,Right-Back,24.0,3.5,4.45,2.89,2.12
+571020,Oihan Sancet,Athletic Bilbao,ES1,Attacking Midfield,26.7,25.0,15.48,10.72,8.48
+571149,Gjivai Zechiël,FC Utrecht,NL1,Central Midfield,22.6,10.0,12.33,8.75,6.45
+571271,Ivan Smolcic,Como 1907,IT1,Right-Back,26.4,3.5,3.74,2.53,2.03
+571604,Giorgio Scalvini,Atalanta BC,IT1,Centre-Back,23.1,38.0,39.01,29.33,20.14
+572675,Maxi Araújo,Sporting CP,PO1,Left-Back,26.9,35.0,31.45,23.83,19.3
+573775,Hugo Duro,Valencia CF,ES1,Centre-Forward,27.2,12.0,10.95,7.7,5.98
+574501,Lukas Willen,Zulte Waregem,BE1,Centre-Back,23.7,0.6,1.33,0.84,0.6
+574671,Strahinja Pavlović,AC Milan,IT1,Centre-Back,25.7,40.0,35.86,27.37,20.39
+575998,Leonardo Balerdi,Olympique Marseille,FR1,Centre-Back,28.0,18.0,13.85,9.7,8.05
+576024,Julián Alvarez,Atlético de Madrid,ES1,Centre-Forward,27.0,100.0,68.39,52.06,41.07
+576028,Thiago Almada,Atlético de Madrid,ES1,Left Winger,25.7,15.0,12.72,8.78,6.76
+576314,Jan Paul van Hecke,Brighton & Hove Albion,GB1,Centre-Back,26.6,45.0,39.1,26.84,20.25
+576682,Jasper Dahlhaus,Fortuna Sittardia Combinatie,NL1,Left-Back,25.1,1.4,1.64,1.04,0.76
+577394,Denso Kasius,AZ Alkmaar,NL1,Right-Back,24.3,6.0,6.28,3.99,2.89
+577455,Ringo Meerveld,SC Heerenveen,NL1,Attacking Midfield,24.1,5.0,5.49,3.84,2.67
+578391,Rayan Aït-Nouri,Manchester City,GB1,Left-Back,25.6,40.0,34.76,24.55,18.98
+578392,Maximilian Beier,Borussia Dortmund,L1,Centre-Forward,24.3,40.0,38.96,30.06,22.1
+578419,Federico Viñas,Real Oviedo,ES1,Centre-Forward,28.6,4.0,4.04,2.65,2.14
+578539,Chris Richards,Crystal Palace,GB1,Centre-Back,26.8,28.0,23.77,16.13,12.34
+578544,Noah Naujoks,Excelsior Rotterdam,NL1,Attacking Midfield,24.7,1.5,1.83,1.22,0.89
+578804,Sven Mijnans,AZ Alkmaar,NL1,Attacking Midfield,26.9,15.0,12.02,8.57,6.6
+579084,Fabio Ferraro,FCV Dender EH,BE1,Left-Back,24.4,1.2,1.92,1.18,0.85
+579089,Christiaan Ravych,Cercle Brugge,BE1,Centre-Back,24.5,2.5,3.42,2.21,1.62
+579287,Daniel Svensson,Borussia Dortmund,L1,Left-Back,24.9,22.0,18.88,13.85,10.62
+579459,Albian Hajdari,TSG 1899 Hoffenheim,L1,Centre-Back,23.7,25.0,24.37,16.67,11.56
+579565,Ísak Jóhannesson,1.FC Köln,L1,Central Midfield,23.8,8.0,8.55,5.35,4.03
+579928,Sebastian Nanasi,RC Strasbourg Alsace,FR1,Left Winger,24.7,15.0,15.13,10.67,7.93
+579930,Armand Laurienté,US Sassuolo,IT1,Left Winger,28.1,19.0,17.48,11.91,9.5
+580193,Bright Arrey-Mbi,SC Braga,PO1,Centre-Back,23.8,9.0,12.52,9.11,6.5
+580434,Tobe Leysen,Oud-Heverlee Leuven,BE1,Goalkeeper,24.9,5.0,6.12,3.9,2.92
+580451,Martin Baturina,Como 1907,IT1,Attacking Midfield,23.9,30.0,29.05,20.76,15.16
+580560,Jon Pacheco,Deportivo Alavés,ES1,Centre-Back,26.0,5.0,4.99,3.27,2.54
+580765,Henry Lawrence,Standard Liège,BE1,Right-Back,25.3,4.0,4.15,2.69,1.99
+581121,Tiago Esgaio,FC Arouca,PO1,Right-Back,31.5,1.0,1.14,0.78,0.61
+581140,Joelson Fernandes,Gil Vicente FC,PO1,Left Winger,23.9,1.0,2.0,1.37,0.96
+581357,Jan Schöppner,1. Fußballclub Heidenheim 1846,L1,Central Midfield,27.6,3.0,2.66,1.68,1.34
+581678,Jude Bellingham,Real Madrid,ES1,Attacking Midfield,23.6,130.0,68.73,53.11,38.65
+583189,Anthony Elanga,Newcastle United,GB1,Right Winger,24.7,32.0,30.27,21.47,15.97
+583255,Antoine Semenyo,AFC Bournemouth,GB1,Right Winger,27.0,80.0,59.74,43.22,32.54
+583404,Marcus Pedersen,Torino FC,IT1,Right-Back,26.5,3.5,4.11,2.67,2.12
+583699,Andrej Ilic,1.FC Union Berlin,L1,Centre-Forward,26.8,9.0,9.13,5.94,4.69
+583899,Adnane Abid,Standard Liège,BE1,Right Winger,23.4,2.5,3.75,2.44,1.69
+583901,Yannick Cappelle,Zulte Waregem,BE1,Left-Back,23.5,0.65,1.29,0.83,0.59
+584769,Dwight McNeil,Everton FC,GB1,Left Winger,27.2,18.0,14.21,9.52,7.65
+585068,Aiham Ousou,Royal Charleroi Sporting Club,BE1,Centre-Back,27.0,3.0,3.78,2.38,1.81
+585949,Pierre Kalulu,Juventus FC,IT1,Centre-Back,26.6,32.0,34.94,25.02,20.02
+585959,Arnaud Kalimuendo,Eintracht Frankfurt,L1,Centre-Forward,25.0,25.0,21.13,15.31,11.05
+585973,Johann Lepenant,FC Nantes,FR1,Defensive Midfield,24.2,7.0,8.24,5.57,4.04
+585982,Carlos Augusto,Inter Milan,IT1,Left-Back,28.0,23.0,18.3,12.88,10.55
+586429,Ryan Flamingo,PSV Eindhoven,NL1,Centre-Back,24.0,14.0,13.95,10.26,7.12
+586853,Vitinha,Genoa CFC,IT1,Centre-Forward,26.8,8.0,8.93,5.85,4.58
+588426,Saúl Coco,Torino FC,IT1,Centre-Back,27.9,7.5,8.1,5.47,4.29
+588989,Jhon Arias,Wolverhampton Wanderers,GB1,Right Winger,29.3,15.0,11.13,7.05,5.74
+589128,Ayase Ueda,Feyenoord Rotterdam,NL1,Centre-Forward,28.4,17.0,13.9,10.43,8.52
+589273,Maxence Maisonneuve,RAAL La Louvière,BE1,Centre-Back,27.9,0.6,0.97,0.62,0.47
+590302,Kiko Bondoso,Moreirense FC,PO1,Left Winger,31.2,0.8,0.98,0.67,0.52
+590690,Víctor García,Levante UD,ES1,Right Winger,29.3,1.5,1.32,0.86,0.68
+590777,Guus Offerhaus,SC Telstar,NL1,Centre-Back,26.0,0.8,1.39,0.87,0.64
+591363,Daan Rots,FC Twente Enschede,NL1,Right Winger,25.5,5.0,5.36,3.82,2.91
+591880,Mimeirhel Benita,Heracles Almelo,NL1,Right-Back,23.2,0.5,0.95,0.61,0.43
+591916,Aitor Paredes,Athletic Bilbao,ES1,Centre-Back,26.7,7.5,7.29,5.07,4.03
+591957,Victor Parada,Deportivo Alavés,ES1,Left-Back,24.8,4.0,5.15,3.31,2.45
+592387,Sebastian Sebulonsen,1.FC Köln,L1,Right-Back,27.0,5.5,4.1,2.51,2.02
+592400,Abdelkahar Kadri,KAA Gent,BE1,Attacking Midfield,26.6,2.5,2.55,1.64,1.29
+592403,Adem Zorgane,Union Saint-Gilloise,BE1,Central Midfield,27.0,12.0,11.37,8.07,6.53
+592498,Tiago Manso,CD Tondela,PO1,Right-Back,27.1,0.9,1.28,0.79,0.62
+592534,Nicolai Remberg,Hamburger SV,L1,Defensive Midfield,26.6,9.0,8.19,4.99,3.99
+592924,Andreas Jungdal,KVC Westerlo,BE1,Goalkeeper,24.9,3.5,4.81,3.18,2.37
+592975,Woyo Coulibaly,US Sassuolo,IT1,Right-Back,27.6,2.0,1.85,1.23,0.98
+592979,Himad Abdelli,Angers SCO,FR1,Attacking Midfield,27.2,5.0,3.85,2.57,2.06
+593286,Owen Maës,RAAL La Louvière,BE1,Attacking Midfield,28.3,0.5,0.74,0.45,0.36
+593412,Ilyas Chaira,Real Oviedo,ES1,Left Winger,26.0,4.0,4.5,2.93,2.17
+593482,Azzedine Ounahi,Girona FC,ES1,Central Midfield,26.7,10.0,8.84,5.35,4.3
+593519,Sem Steijn,Feyenoord Rotterdam,NL1,Attacking Midfield,25.2,11.0,9.59,6.84,5.23
+593824,Patrick Brouwer,SC Telstar,NL1,Attacking Midfield,25.8,0.75,1.29,0.82,0.62
+593837,Couhaib Driouech,PSV Eindhoven,NL1,Left Winger,24.8,7.5,10.24,7.49,5.51
+594926,Naïs Djouahra,FC Arouca,PO1,Left Winger,27.2,1.5,2.0,1.28,1.0
+595028,Charles-Andreas Brym,NAC Breda,NL1,Centre-Forward,28.4,0.35,0.72,0.45,0.35
+595238,Lennard Hartjes,Excelsior Rotterdam,NL1,Central Midfield,23.8,0.8,1.29,0.83,0.59
+595650,Nikola Stulic,US Lecce,IT1,Centre-Forward,25.4,3.5,5.02,3.48,2.6
+595809,Beto,Everton FC,GB1,Centre-Forward,29.0,18.0,15.81,11.34,8.87
+595940,Zico Buurmeester,PEC Zwolle,NL1,Central Midfield,24.6,1.3,1.59,1.0,0.74
+596122,Pep Chavarría,Rayo Vallecano,ES1,Left-Back,28.8,10.0,7.46,4.76,3.87
+596148,Djevencio van der Kust,Heracles Almelo,NL1,Left-Back,25.7,0.35,0.75,0.47,0.35
+596153,Justin Njinmah,SV Werder Bremen,L1,Right Winger,26.2,5.0,4.29,2.63,2.09
+596178,Rick Meissen,Excelsior Rotterdam,NL1,Centre-Back,24.9,0.8,1.42,0.89,0.64
+597000,Eric Martel,1.FC Köln,L1,Defensive Midfield,24.7,8.0,8.7,5.45,4.15
+597104,Walid Ould-Chikh,Heracles Almelo,NL1,Attacking Midfield,27.2,0.55,0.82,0.52,0.41
+597432,Leopold Querfeld,1.FC Union Berlin,L1,Centre-Back,23.1,20.0,18.84,13.3,9.45
+597659,Charlie Cresswell,FC Toulouse,FR1,Centre-Back,24.4,25.0,24.18,17.59,12.57
+598577,Florian Wirtz,Liverpool FC,GB1,Attacking Midfield,23.7,100.0,73.41,55.37,40.41
+598791,Tsuyoshi Watanabe,Feyenoord Rotterdam,NL1,Centre-Back,29.9,10.0,7.36,5.35,4.55
+599231,Ferran Jutglà,Celta de Vigo,ES1,Right Winger,28.0,10.0,7.75,5.3,4.39
+599733,Arkadiusz Pyrka,FC St. Pauli,L1,Right-Back,24.3,3.5,3.95,2.59,1.88
+601495,Luciano Valente,Feyenoord Rotterdam,NL1,Central Midfield,23.3,18.0,17.25,12.99,9.62
+601883,Matheus Nunes,Manchester City,GB1,Right-Back,28.4,50.0,40.38,28.02,22.56
+602105,Antony,Real Betis Balompié,ES1,Right Winger,26.9,40.0,30.02,22.02,18.06
+603696,Alberto Reina,Real Oviedo,ES1,Central Midfield,29.2,2.0,1.76,1.13,0.89
+604113,Jamil Siebert,US Lecce,IT1,Centre-Back,24.8,4.5,6.09,4.21,3.21
+605184,Jean-Clair Todibo,West Ham United,GB1,Centre-Back,27.0,22.0,18.31,12.34,9.93
+605265,Louis Oppie,FC St. Pauli,L1,Left-Back,24.7,2.5,2.66,1.68,1.26
+605268,Igor Matanovic,SC Freiburg,L1,Centre-Forward,23.8,22.0,24.51,17.87,12.84
+605395,Casper Widell,Excelsior Rotterdam,NL1,Centre-Back,23.7,1.5,2.25,1.49,1.03
+605396,Samuel Dahl,SL Benfica,PO1,Left-Back,23.9,13.0,17.32,12.6,9.14
+606718,Toti,Wolverhampton Wanderers,GB1,Centre-Back,28.0,18.0,13.79,9.19,7.51
+606719,Gustavo Klismahn,CD Santa Clara,PO1,Central Midfield,27.2,0.5,0.89,0.55,0.43
+606752,Rodrigo Zalazar,SC Braga,PO1,Attacking Midfield,27.4,30.0,25.36,19.36,15.28
+606967,Arbnor Muja,Sint-Truidense VV,BE1,Right Winger,28.1,2.5,2.34,1.6,1.28
+607034,Akor Adams,Sevilla FC,ES1,Centre-Forward,27.0,15.0,13.75,8.96,7.19
+607144,Espen van Ee,FC Arouca,PO1,Central Midfield,23.5,1.2,1.92,1.27,0.89
+607223,Rayan Cherki,Manchester City,GB1,Attacking Midfield,23.4,90.0,76.85,59.87,43.72
+607224,Hannibal,Burnley FC,GB1,Attacking Midfield,24.0,15.0,16.31,10.87,7.92
+607226,Loum Tchaouna,Burnley FC,GB1,Right Winger,23.4,13.0,14.11,9.44,6.65
+607720,Jonas Urbig,Bayern Munich,L1,Goalkeeper,23.4,18.0,16.2,11.34,8.33
+607854,Éderson,Atalanta BC,IT1,Central Midfield,27.5,45.0,29.16,20.32,16.24
+608407,Derensili Sanches Fernandes,Excelsior Rotterdam,NL1,Right Winger,25.6,0.9,1.34,0.83,0.62
+609361,José Fontán,FC Arouca,PO1,Centre-Back,26.9,1.8,2.42,1.61,1.25
+609518,Luís Esteves,Gil Vicente FC,PO1,Attacking Midfield,28.8,6.0,6.0,4.01,3.2
+609691,Wilguens Paugain,Zulte Waregem,BE1,Right-Back,25.4,0.8,1.16,0.73,0.55
+610417,Andrew,Gil Vicente FC,PO1,Goalkeeper,25.5,5.0,5.57,3.77,2.82
+610442,Rasmus Højlund,SSC Napoli,IT1,Centre-Forward,24.0,60.0,69.49,54.91,39.91
+610795,Tomoya Ando,FC St. Pauli,L1,Centre-Back,28.0,3.0,2.81,1.78,1.42
+610849,Liam Delap,Chelsea FC,GB1,Centre-Forward,23.9,28.0,32.18,23.0,16.12
+611793,James Hill,AFC Bournemouth,GB1,Centre-Back,25.0,23.0,24.64,17.19,12.58
+611855,Sidny Lopes Cabral,CF Estrela Amadora,PO1,Left-Back,24.3,4.0,7.07,4.71,3.48
+612517,Bashir Humphreys,Burnley FC,GB1,Centre-Back,23.8,12.0,15.81,10.49,7.71
+613192,Jens Castrop,Borussia Mönchengladbach,L1,Central Midfield,23.5,10.0,9.97,6.22,4.65
+613781,Vasilios Zagaritis,SC Heerenveen,NL1,Left-Back,25.7,3.0,3.42,2.25,1.68
+615350,Cenk Özkacar,1.FC Köln,L1,Centre-Back,26.3,4.0,3.8,2.36,1.86
+616340,Julian Baas,Sparta Rotterdam,NL1,Central Midfield,24.8,0.7,0.98,0.63,0.46
+616341,Nuno Mendes,Paris Saint-Germain,FR1,Left-Back,24.6,80.0,58.99,44.76,34.4
+616344,Tiago Tomás,VfB Stuttgart,L1,Right Winger,24.6,15.0,13.43,9.83,7.42
+616369,Ander Barrenetxea,Real Sociedad,ES1,Left Winger,25.1,18.0,16.29,10.64,8.18
+616631,Matteo Ruggeri,Atlético de Madrid,ES1,Left-Back,24.5,28.0,24.67,17.33,13.16
+617074,Ilaix Moriba,Celta de Vigo,ES1,Central Midfield,24.0,15.0,14.18,10.17,7.47
+617081,Diego López,Valencia CF,ES1,Right Winger,24.7,9.0,8.95,6.11,4.6
+617377,Taishi Brandon Nozawa,Royal Antwerp FC,BE1,Goalkeeper,24.1,3.5,5.31,3.4,2.48
+617679,Zé Carlos,Gil Vicente FC,PO1,Right-Back,28.5,2.0,1.88,1.25,0.98
+618083,Sem Scheperman,Heracles Almelo,NL1,Defensive Midfield,24.6,0.6,1.07,0.66,0.48
+618341,Mario Gila,Società Sportiva Lazio S.p.A.,IT1,Centre-Back,26.4,30.0,24.03,16.26,12.89
+618472,Castello Lukeba,RB Leipzig,L1,Centre-Back,24.1,50.0,38.62,27.59,19.21
+618494,Tyler Morton,Olympique Lyon,FR1,Defensive Midfield,24.2,30.0,30.66,21.89,15.76
+618809,Manu Sánchez,Levante UD,ES1,Left-Back,26.4,6.0,5.86,3.78,2.88
+620164,Haissem Hassan,Real Oviedo,ES1,Right Winger,24.9,3.5,4.14,2.62,1.96
+620217,Robin Hranac,TSG 1899 Hoffenheim,L1,Centre-Back,27.0,10.0,8.26,5.36,4.29
+620295,Mio Backhaus,SV Werder Bremen,L1,Goalkeeper,22.8,15.0,15.23,9.67,7.21
+620313,Lucas Gourna-Douath,Le Havre AC,FR1,Defensive Midfield,23.5,6.0,7.97,5.49,4.02
+620317,Brayann Pereira,NEC Nijmegen,NL1,Centre-Back,23.7,1.0,1.87,1.24,0.88
+620322,Malo Gusto,Chelsea FC,GB1,Right-Back,23.7,35.0,35.93,26.43,19.01
+620832,Ryan Fosso,Fortuna Sittardia Combinatie,NL1,Defensive Midfield,24.6,2.0,2.45,1.56,1.14
+621802,Olivier Deman,SV Werder Bremen,L1,Left-Back,26.8,3.5,3.43,2.17,1.71
+621965,Daan Dierckx,Standard Liège,BE1,Centre-Back,23.9,1.5,2.22,1.49,1.02
+621993,Andrew Omobamidele,RC Strasbourg Alsace,FR1,Centre-Back,24.6,8.0,8.85,6.24,4.76
+622380,Cesare Casadei,Torino FC,IT1,Central Midfield,24.0,15.0,14.9,10.52,7.63
+622988,Fran Pérez,Rayo Vallecano,ES1,Right Winger,24.4,2.5,3.03,2.03,1.43
+622992,Pablo Gozálbez,FC Arouca,PO1,Attacking Midfield,25.7,0.7,1.1,0.7,0.53
+623024,Jesús Vázquez,Valencia CF,ES1,Left-Back,24.0,4.0,4.49,3.06,2.16
+623072,Nikolaos Athanasiou,Rio Ave FC,PO1,Left-Back,25.8,1.2,1.87,1.17,0.89
+623325,Georgiy Sudakov,SL Benfica,PO1,Attacking Midfield,24.4,25.0,24.17,18.27,13.7
+623570,Iliman Ndiaye,Everton FC,GB1,Right Winger,26.9,55.0,44.72,30.23,23.21
+623773,Kristoffer Lund,1.FC Köln,L1,Left-Back,24.7,4.0,4.69,2.98,2.19
+624037,Joris Chotard,Stade Brestois 29,FR1,Defensive Midfield,25.3,7.0,8.15,5.51,4.25
+624258,Conor Bradley,Liverpool FC,GB1,Right-Back,23.5,25.0,24.67,16.71,12.37
+624690,Manu Koné,Associazione Sportiva Roma,IT1,Central Midfield,25.7,50.0,40.64,30.19,22.8
+624913,Parfait Guiagon,Royal Charleroi Sporting Club,BE1,Left Winger,25.9,5.0,6.12,3.75,2.89
+624942,Raúl Moro,CA Osasuna,ES1,Left Winger,24.1,3.5,4.87,3.33,2.38
+625014,Julen Agirrezabala,Valencia CF,ES1,Goalkeeper,26.1,9.0,7.77,4.97,3.97
+625202,Lautaro Valenti,Parma Calcio 1913,IT1,Centre-Back,28.0,2.0,2.23,1.52,1.2
+625651,Urko González de Zárate,RCD Espanyol Barcelona,ES1,Defensive Midfield,25.8,12.0,11.8,7.77,6.0
+625660,Jon Ander Olasagasti,Levante UD,ES1,Central Midfield,26.4,2.5,2.71,1.73,1.33
+626724,João Pedro,Chelsea FC,GB1,Centre-Forward,25.3,80.0,79.1,60.28,44.15
+626913,Boulaye Dia,Società Sportiva Lazio S.p.A.,IT1,Centre-Forward,30.2,5.0,4.56,3.24,2.65
+626953,Álvaro Núñez,Elche CF,ES1,Right-Back,26.5,4.0,3.81,2.41,1.87
+627069,Teo Quintero,Sparta Rotterdam,NL1,Centre-Back,27.9,1.3,1.49,0.96,0.72
+627207,Ricardo Pepi,PSV Eindhoven,NL1,Centre-Forward,24.0,30.0,31.8,23.85,16.47
+627224,Gabriel Silva,CD Santa Clara,PO1,Left Winger,24.8,7.0,9.35,6.39,4.62
+627228,Yan Couto,Borussia Dortmund,L1,Right-Back,24.6,17.0,12.86,8.75,6.94
+627329,Jordi Liongola,RAAL La Louvière,BE1,Right Midfield,26.7,1.5,1.93,1.22,0.94
+627442,Benjamin Sesko,Manchester United,GB1,Centre-Forward,23.6,75.0,69.75,54.26,37.21
+628366,Lucas Beltrán,Valencia CF,ES1,Centre-Forward,25.8,8.0,8.04,5.12,4.04
+628498,Jofre Carreras,RCD Espanyol Barcelona,ES1,Right Winger,25.6,3.0,2.95,1.96,1.48
+628886,Iván Romero,Levante UD,ES1,Centre-Forward,25.8,8.0,9.09,5.89,4.44
+629773,Lukas Hornicek,SC Braga,PO1,Goalkeeper,24.5,18.0,20.78,14.79,11.19
+631002,Raúl García,CA Osasuna,ES1,Centre-Forward,26.2,3.0,4.49,3.06,2.35
+631007,Filippo Terracciano,US Cremonese,IT1,Centre-Back,23.9,4.5,6.63,4.63,3.36
+631049,Gonzalo Crettaz,NEC Nijmegen,NL1,Goalkeeper,26.9,4.0,3.95,2.55,1.99
+631404,Gorby,SC Braga,PO1,Central Midfield,24.5,9.0,10.78,7.83,5.91
+631821,Vladyslav Vanat,Girona FC,ES1,Centre-Forward,25.0,15.0,16.72,12.18,8.82
+631904,Anselmo García MacNulty,PEC Zwolle,NL1,Centre-Back,23.9,1.5,2.17,1.42,0.99
+631927,Saud Abdulhamid,RC Lens,FR1,Right-Back,27.5,9.0,7.35,5.07,4.14
+631996,Brandon Aguilera,Rio Ave FC,PO1,Central Midfield,23.6,1.5,2.2,1.46,1.02
+632349,Jarell Quansah,Bayer 04 Leverkusen,L1,Centre-Back,24.0,45.0,37.01,27.56,19.69
+632831,Nicolò Bertola,Udinese Calcio,IT1,Centre-Back,23.8,7.0,9.89,6.9,4.92
+632896,Alejandro Francés,Girona FC,ES1,Centre-Back,24.5,3.0,4.41,2.89,2.16
+633056,Tamás Nikitscher,Rio Ave FC,PO1,Defensive Midfield,27.2,0.8,1.36,0.86,0.67
+633530,Jordan Zemura,Udinese Calcio,IT1,Left-Back,27.2,5.0,5.0,3.25,2.6
+633668,Giovanni Fabbian,Bologna Football Club 1909,IT1,Attacking Midfield,24.0,10.0,10.69,7.39,5.17
+633992,Enzo Le Fée,Sunderland AFC,GB1,Central Midfield,27.0,28.0,25.07,16.97,13.24
+634131,Aimar Oroz,CA Osasuna,ES1,Attacking Midfield,25.1,7.5,7.21,4.73,3.48
+634427,Miguel Rodríguez,FC Utrecht,NL1,Right Winger,23.7,4.5,4.52,3.31,2.31
+634431,Beñat Turrientes,Real Sociedad,ES1,Central Midfield,25.0,10.0,10.25,6.43,5.0
+634461,Borja Sainz,FC Porto,PO1,Left Winger,25.9,20.0,20.71,15.36,12.38
+635645,Aurèle Amenda,Eintracht Frankfurt,L1,Centre-Back,23.5,10.0,10.67,7.05,5.09
+636688,Alejandro Balde,FC Barcelona,ES1,Left-Back,23.2,50.0,44.01,31.35,22.94
+636695,Marc Casadó,FC Barcelona,ES1,Defensive Midfield,23.3,18.0,18.45,13.44,9.61
+636703,Fermín López,FC Barcelona,ES1,Attacking Midfield,23.7,100.0,71.75,55.39,40.63
+637788,Gustavo Mendonça,Avs Futebol,PO1,Central Midfield,23.9,0.5,1.07,0.69,0.49
+638589,Ángel Algobia,Avs Futebol,PO1,Defensive Midfield,27.6,0.5,0.93,0.6,0.47
+638793,Tajon Buchanan,Villarreal CF,ES1,Right Winger,27.9,12.0,7.99,6.04,4.93
+639246,Hyeon-gyu Oh,KRC Genk,BE1,Centre-Forward,25.8,15.0,17.51,12.07,9.41
+639733,Peque Fernández,Sevilla FC,ES1,Second Striker,24.3,3.0,4.74,3.17,2.27
+640026,Shola Shoretire,PEC Zwolle,NL1,Left Winger,23.0,2.0,2.6,1.7,1.19
+640109,Martín Satriano,Getafe CF,ES1,Centre-Forward,25.9,10.0,10.83,7.41,5.94
+640428,Eduardo Camavinga,Real Madrid,ES1,Central Midfield,24.2,50.0,38.24,28.52,20.04
+640556,Rav van den Berg,1.FC Köln,L1,Centre-Back,22.5,7.0,8.78,5.64,4.09
+640565,Mohamed Nassoh,NAC Breda,NL1,Attacking Midfield,24.0,0.7,1.08,0.72,0.49
+642591,Maranhão,CD Tondela,PO1,Right Winger,27.9,1.5,1.75,1.11,0.87
+643574,Kaishu Sano,1.FSV Mainz 05,L1,Defensive Midfield,26.0,40.0,29.33,18.72,14.37
+644032,Cheikh Niasse,Hellas Verona,IT1,Defensive Midfield,27.0,2.0,2.39,1.52,1.21
+644401,Keane Lewis-Potter,Brentford FC,GB1,Left Midfield,25.9,25.0,25.14,17.17,13.05
+644408,Oliver Provstgaard,Società Sportiva Lazio S.p.A.,IT1,Centre-Back,23.6,16.0,16.51,11.8,8.49
+644771,Odilon Kossounou,Atalanta BC,IT1,Centre-Back,26.0,15.0,13.72,9.26,7.69
+645686,Lamare Bogarde,Aston Villa,GB1,Defensive Midfield,23.0,18.0,21.03,15.59,11.42
+645774,Eren Dinkçi,1. Fußballclub Heidenheim 1846,L1,Right Winger,25.1,6.0,6.12,3.83,2.86
+646402,Abner,Olympique Lyon,FR1,Left-Back,26.6,10.0,9.76,6.76,5.61
+646707,Wouter Goes,AZ Alkmaar,NL1,Centre-Back,22.6,15.0,15.33,10.68,7.56
+646739,Ángel Alarcón,FC Utrecht,NL1,Left Winger,22.7,6.0,7.77,5.14,3.68
+646747,Rafa Obrador,Torino FC,IT1,Left-Back,22.9,5.0,7.9,5.38,4.0
+646750,Cristhian Mosquera,Arsenal FC,GB1,Centre-Back,22.6,40.0,38.88,29.45,20.77
+646991,Robin Roefs,Sunderland AFC,GB1,Goalkeeper,24.0,28.0,30.1,22.36,15.26
+647435,Tyrhys Dolan,RCD Espanyol Barcelona,ES1,Right Winger,25.1,10.0,10.17,6.4,4.89
+648195,Enzo Fernández,Chelsea FC,GB1,Central Midfield,26.0,90.0,68.55,49.21,38.57
+648812,Sabit Abdulai,FC Alverca,PO1,Defensive Midfield,27.7,0.7,1.1,0.71,0.55
+649020,Boubacar Traoré,FC Metz,FR1,Defensive Midfield,25.4,4.0,4.81,3.26,2.45
+649022,Moussa Ndiaye,RSC Anderlecht,BE1,Left-Back,24.6,4.0,4.22,2.76,2.09
+649026,Moustapha Mbow,Paris FC,FR1,Centre-Back,26.9,9.0,8.47,5.57,4.41
+649672,Nicolás Capaldo,Hamburger SV,L1,Centre-Back,28.3,8.0,6.41,3.88,3.15
+650568,António Silva,SL Benfica,PO1,Centre-Back,23.2,25.0,28.61,21.63,15.48
+650712,Myron van Brederode,KV Mechelen,BE1,Left Winger,23.5,4.5,6.97,4.66,3.31
+651005,Cher Ndour,ACF Fiorentina,IT1,Central Midfield,22.5,20.0,20.75,14.27,10.51
+652054,Martin Vitík,Bologna Football Club 1909,IT1,Centre-Back,24.0,13.0,15.19,10.94,8.01
+652061,Adam Karabec,Olympique Lyon,FR1,Attacking Midfield,23.5,7.0,8.79,6.44,4.72
+652275,Hákon Arnar Haraldsson,LOSC Lille,FR1,Attacking Midfield,23.8,25.0,24.44,18.37,13.43
+652331,Javi Rueda,Celta de Vigo,ES1,Right-Back,24.7,6.0,7.0,4.76,3.75
+653610,Igor Paixão,Olympique Marseille,FR1,Left Winger,26.6,35.0,29.25,21.89,17.55
+653725,Tika de Jonge,FC Groningen,NL1,Central Midfield,23.9,1.8,2.28,1.53,1.02
+654234,Anton Kade,FC Augsburg,L1,Attacking Midfield,23.0,10.0,9.78,6.46,4.56
+654539,Adrien Truffert,AFC Bournemouth,GB1,Left-Back,25.2,30.0,28.23,20.72,15.19
+654902,Aurelio Oehlers,FC Volendam,NL1,Right Winger,22.9,0.5,1.1,0.7,0.5
+654982,Bilal El Khannouss,VfB Stuttgart,L1,Attacking Midfield,22.7,35.0,30.66,23.16,16.5
+654991,Samuel Mbangula,SV Werder Bremen,L1,Left Winger,23.0,8.0,9.3,6.34,4.63
+655006,Diego Moreira,RC Strasbourg Alsace,FR1,Left Midfield,22.4,25.0,28.9,20.77,14.43
+655021,Kamiel Van De Perre,Union Saint-Gilloise,BE1,Central Midfield,22.9,8.0,10.33,7.36,5.52
+655143,Josué Homawoo,Standard Liège,BE1,Centre-Back,29.2,2.0,2.0,1.3,1.0
+655217,Samson Baidoo,RC Lens,FR1,Centre-Back,22.8,25.0,27.53,20.57,14.56
+655488,Gabriel Martinelli,Arsenal FC,GB1,Left Winger,25.6,45.0,43.09,33.1,24.69
+655902,Emin Bayram,KVC Westerlo,BE1,Centre-Back,23.8,4.0,6.1,4.17,2.9
+656132,Aske Adelgaard,Go Ahead Eagles,NL1,Left-Back,23.2,1.0,1.62,1.07,0.74
+656409,Léo Realpe,FC Famalicão,PO1,Centre-Back,25.9,5.0,5.98,3.87,3.03
+656800,Tristan Gooijer,PEC Zwolle,NL1,Right-Back,22.4,1.5,2.01,1.32,0.92
+657155,Sidney Lima,CD Santa Clara,PO1,Centre-Back,30.0,3.5,3.51,2.48,1.95
+657430,Samú Costa,RCD Mallorca,ES1,Defensive Midfield,26.1,15.0,14.34,9.35,7.19
+657957,Jakob Breum,Go Ahead Eagles,NL1,Attacking Midfield,23.2,5.0,6.16,4.32,3.17
+658115,Abel Bretones,CA Osasuna,ES1,Left-Back,26.4,3.5,3.55,2.26,1.76
+658536,Simon Adingra,AS Monaco,FR1,Left Winger,25.0,22.0,19.21,13.2,10.43
+658674,Luan Patrick,CF Estrela Amadora,PO1,Centre-Back,25.0,2.0,2.95,1.86,1.37
+659089,Ilya Zabarnyi,Paris Saint-Germain,FR1,Centre-Back,24.4,40.0,33.76,24.8,17.67
+659459,Carney Chukwuemeka,Borussia Dortmund,L1,Central Midfield,23.2,20.0,18.92,13.24,9.68
+659513,Soumaïla Coulibaly,Stade Brestois 29,FR1,Centre-Back,23.3,6.0,7.83,5.47,3.99
+659516,Warren Bondo,US Cremonese,IT1,Central Midfield,23.3,6.0,7.22,4.84,3.52
+659521,Edouard Michut,Fortuna Sittardia Combinatie,NL1,Central Midfield,23.9,1.2,1.57,1.01,0.72
+659542,Elye Wahi,OGC Nice,FR1,Centre-Forward,24.0,18.0,21.36,14.99,10.95
+659543,Matthis Abline,FC Nantes,FR1,Centre-Forward,23.8,20.0,22.57,15.62,11.25
+659813,Piero Hincapié,Arsenal FC,GB1,Centre-Back,25.0,50.0,49.35,35.94,27.25
+660746,Fedde Leysen,Union Saint-Gilloise,BE1,Centre-Back,23.5,3.5,5.14,3.79,2.67
+660860,Diego Coppola,Paris FC,FR1,Centre-Back,23.1,18.0,19.82,13.95,10.5
+660867,Julio Enciso,RC Strasbourg Alsace,FR1,Attacking Midfield,23.0,25.0,24.43,16.95,12.18
+661145,Jon Aramburu,Real Sociedad,ES1,Right-Back,24.5,15.0,12.72,8.72,6.41
+661171,Willian Pacho,Paris Saint-Germain,FR1,Centre-Back,25.3,80.0,59.16,43.76,33.06
+661207,Oscar Bobb,Fulham FC,GB1,Right Winger,23.5,28.0,26.64,18.6,12.8
+661243,Diego Duarte,Avs Futebol,PO1,Centre-Forward,24.8,0.25,0.9,0.58,0.42
+661427,David Møller Wolfe,Wolverhampton Wanderers,GB1,Left-Back,24.7,8.0,9.59,6.28,4.72
+662131,Ahmetcan Kaplan,NEC Nijmegen,NL1,Centre-Back,24.0,7.0,8.31,5.68,4.03
+662242,Rassoul Ndiaye,Le Havre AC,FR1,Central Midfield,25.1,8.0,9.44,6.25,4.71
+662261,Rafa Marín,Villarreal CF,ES1,Centre-Back,24.7,12.0,12.4,8.61,6.83
+662446,Juan Castillo,Vitória Guimarães SC,PO1,Goalkeeper,24.0,0.5,1.21,0.81,0.58
+663254,Dinis Pinto,Moreirense FC,PO1,Right-Back,26.4,3.0,3.75,2.44,1.94
+663581,Vini Souza,VfL Wolfsburg,L1,Defensive Midfield,27.6,7.0,5.56,3.49,2.84
+664708,Equi Fernández,Bayer 04 Leverkusen,L1,Defensive Midfield,24.5,20.0,17.33,11.7,9.15
+666539,Beni Mukendi,Vitória Guimarães SC,PO1,Central Midfield,24.7,4.0,4.79,3.16,2.37
+667121,Rodrigo Gomes,Wolverhampton Wanderers,GB1,Left Midfield,23.5,15.0,16.78,11.72,8.23
+667287,Yasin Ayari,Brighton & Hove Albion,GB1,Central Midfield,23.3,35.0,34.99,24.16,17.09
+667457,Leon Avdullahu,TSG 1899 Hoffenheim,L1,Defensive Midfield,22.9,30.0,28.02,20.05,14.24
+667965,Oussama Targhalline,Feyenoord Rotterdam,NL1,Defensive Midfield,24.7,16.0,14.42,9.7,7.7
+667967,Yassine Kechta,Le Havre AC,FR1,Central Midfield,24.9,4.0,4.68,3.17,2.37
+668167,Samir Chergui,Paris FC,FR1,Centre-Back,27.9,3.0,3.08,2.13,1.68
+668178,Rodri Alonso,Moreirense FC,PO1,Central Midfield,24.0,2.0,3.15,2.09,1.47
+668179,Carlos Álvarez,Levante UD,ES1,Attacking Midfield,23.4,15.0,13.75,8.97,6.57
+668207,Petar Sučić,Inter Milan,IT1,Central Midfield,23.2,40.0,39.38,29.09,21.08
+668547,Máximo Perrone,Como 1907,IT1,Defensive Midfield,24.0,35.0,37.69,27.91,19.97
+668587,Nazinho,Cercle Brugge,BE1,Left-Back,23.5,6.0,9.23,6.01,4.41
+668606,Yuito Suzuki,SC Freiburg,L1,Second Striker,25.2,24.0,21.72,15.33,11.52
+668951,Matías Soulé,Associazione Sportiva Roma,IT1,Right Winger,23.8,35.0,35.44,27.46,20.22
+669380,Konstantinos Koulierakis,VfL Wolfsburg,L1,Centre-Back,23.1,25.0,21.92,14.32,10.36
+669956,Leonardo Lelo,SC Braga,PO1,Left-Back,26.8,6.0,7.03,4.74,3.78
+670096,Tanner Tessmann,Olympique Lyon,FR1,Defensive Midfield,25.3,10.0,10.93,7.66,5.94
+670103,Andreas Schjelderup,SL Benfica,PO1,Left Winger,22.6,30.0,35.24,26.44,19.29
+670681,João Neves,Paris Saint-Germain,FR1,Central Midfield,22.3,140.0,81.83,62.83,45.65
+670683,Hugo Félix,CD Tondela,PO1,Attacking Midfield,22.9,0.8,1.58,1.01,0.73
+670710,André Gomes,FC Alverca,PO1,Goalkeeper,22.2,3.0,5.98,3.93,2.82
+670847,Mohamed-Ali Cho,OGC Nice,FR1,Right Winger,23.0,15.0,15.62,10.93,7.94
+670858,Lewis Hall,Newcastle United,GB1,Left-Back,22.4,40.0,40.46,29.25,21.04
+671590,Daouda Guindo,Stade Brestois 29,FR1,Left-Back,24.3,4.5,5.62,3.87,2.8
+671594,Kamory Doumbia,Stade Brestois 29,FR1,Attacking Midfield,23.9,9.0,10.02,6.82,4.95
+671669,Noah Saviolo,Vitória Guimarães SC,PO1,Left Winger,22.9,10.0,14.25,9.1,6.71
+671682,Thomas Claes,Zulte Waregem,BE1,Central Midfield,22.8,1.5,2.29,1.46,1.05
+671735,Jorg Schreuders,FC Groningen,NL1,Left Winger,22.4,1.7,2.49,1.7,1.14
+671737,David van der Werff,FC Groningen,NL1,Right Winger,22.4,2.0,2.66,1.75,1.16
+671738,Thom van Bergen,FC Groningen,NL1,Centre-Forward,23.0,3.0,5.03,3.57,2.42
+671915,Enzo Barrenechea,SL Benfica,PO1,Defensive Midfield,25.7,12.0,13.2,9.57,7.46
+672381,Jonathan Rowe,Bologna Football Club 1909,IT1,Left Winger,23.7,28.0,29.68,21.17,15.6
+673382,Yira Sor,KRC Genk,BE1,Left Winger,26.5,2.5,2.94,1.99,1.56
+673492,Morato,Nottingham Forest,GB1,Centre-Back,25.5,14.0,15.02,10.1,7.94
+673511,Chiheb Labidi,CD Nacional,PO1,Central Midfield,25.6,0.5,0.99,0.62,0.46
+674806,Santiago Pierotti,US Lecce,IT1,Right Winger,25.8,4.0,4.7,3.1,2.44
+675844,Adam Carlén,Excelsior Rotterdam,NL1,Defensive Midfield,26.6,0.4,0.77,0.48,0.37
+676042,Juanlu Sánchez,Sevilla FC,ES1,Right-Back,23.4,10.0,11.03,7.04,5.19
+676411,Dailon Livramento,Casa Pia AC,PO1,Centre-Forward,25.7,0.8,1.44,0.91,0.67
+678406,Sergi Cardona,Villarreal CF,ES1,Left-Back,27.5,9.0,7.52,5.17,4.31
+678641,Justin Hubner,Fortuna Sittardia Combinatie,NL1,Centre-Back,23.3,1.0,1.73,1.1,0.78
+679050,Gary Magnée,Cercle Brugge,BE1,Right-Back,27.3,2.2,2.57,1.62,1.23
+679423,Tarik Muharemović,US Sassuolo,IT1,Centre-Back,23.9,25.0,28.49,20.77,14.84
+680218,Matthieu Epolo,Standard Liège,BE1,Goalkeeper,22.0,8.0,10.71,6.96,4.87
+682032,Marley Aké,Zulte Waregem,BE1,Left Winger,26.0,2.5,3.12,2.04,1.55
+682568,Cedric Hatenboer,SC Telstar,NL1,Defensive Midfield,21.8,2.0,3.22,2.04,1.51
+683571,Tolu Arokodare,Wolverhampton Wanderers,GB1,Centre-Forward,26.1,20.0,20.33,13.24,10.5
+683840,Pedri,FC Barcelona,ES1,Central Midfield,24.1,150.0,75.94,56.08,40.99
+683895,Emmanuel Agbadou,Wolverhampton Wanderers,GB1,Centre-Back,29.6,16.0,12.12,7.89,6.48
+684061,Lucas Soares,CD Santa Clara,PO1,Right-Back,28.7,1.5,1.49,0.96,0.76
+684159,Kevin Rodríguez,Union Saint-Gilloise,BE1,Centre-Forward,26.9,6.0,7.82,5.8,4.63
+684210,Jaidon Anthony,Burnley FC,GB1,Left Winger,27.1,20.0,20.07,12.97,10.29
+684315,Nnamdi Collins,Eintracht Frankfurt,L1,Centre-Back,23.0,20.0,19.13,13.19,9.78
+684348,João Mendes,Vitória Guimarães SC,PO1,Left-Back,26.8,2.5,2.86,1.85,1.44
+685106,Nacho Miras,KV Mechelen,BE1,Goalkeeper,29.5,3.5,3.44,2.25,1.79
+687609,Isaac Romero,Sevilla FC,ES1,Centre-Forward,26.7,5.0,5.27,3.4,2.67
+687626,Moisés Caicedo,Chelsea FC,GB1,Defensive Midfield,25.2,100.0,76.72,56.47,41.71
+688707,Salis Abdul Samed,OGC Nice,FR1,Defensive Midfield,26.8,4.0,4.42,2.94,2.4
+688881,Vinícius Lopes,CD Santa Clara,PO1,Right Winger,27.7,2.5,2.59,1.71,1.36
+690124,Daniel Rivas,Avs Futebol,PO1,Left-Back,25.1,0.5,1.04,0.66,0.49
+690799,Anthony Rouault,Stade Rennais FC,FR1,Centre-Back,25.6,12.0,11.38,8.16,6.37
+691316,Luis Henrique,Inter Milan,IT1,Right Midfield,25.1,22.0,19.36,13.84,10.69
+691841,Yanis Zouaoui,Le Havre AC,FR1,Left-Back,28.7,2.5,2.25,1.48,1.2
+691892,Nathaniel Brown,Eintracht Frankfurt,L1,Left-Back,23.6,40.0,33.63,23.85,17.61
+691958,Noah Cadiou,FC Lorient,FR1,Central Midfield,28.2,3.0,2.96,1.95,1.55
+692070,Clemens Riedel,RCD Espanyol Barcelona,ES1,Centre-Back,23.5,4.0,5.85,3.85,2.84
+692737,Aljoscha Kemlein,1.FC Union Berlin,L1,Defensive Midfield,22.5,12.0,13.11,8.28,6.2
+694039,Nils Rossen,SC Telstar,NL1,Defensive Midfield,22.5,0.7,1.45,0.92,0.65
+694186,Kristian Hlynsson,FC Twente Enschede,NL1,Attacking Midfield,23.0,6.0,8.1,5.79,4.16
+694507,Rayan Philippe,Hamburger SV,L1,Right Winger,26.2,4.0,3.61,2.26,1.78
+695454,Chiquinho,FC Alverca,PO1,Left Winger,26.9,5.0,6.13,3.95,3.07
+696589,Tim Iroegbunam,Everton FC,GB1,Central Midfield,23.6,18.0,20.25,13.88,10.1
+697277,Joel Chima Fujita,FC St. Pauli,L1,Central Midfield,24.9,10.0,9.32,5.72,4.38
+698164,Freddie Potts,West Ham United,GB1,Defensive Midfield,23.3,10.0,13.81,9.22,6.72
+698259,Thomas Kristensen,Udinese Calcio,IT1,Centre-Back,25.0,12.0,13.41,9.36,7.0
+698539,Mateja Stjepanović,Moreirense FC,PO1,Defensive Midfield,22.9,3.0,5.54,3.76,2.65
+698678,Hugo Bueno,Wolverhampton Wanderers,GB1,Left-Back,24.3,12.0,13.86,9.01,6.61
+699632,Abraham Marcus,CF Estrela Amadora,PO1,Right Winger,27.0,1.0,1.58,0.97,0.76
+699679,Bernardo Schappo,CF Estrela Amadora,PO1,Centre-Back,27.8,0.75,1.22,0.78,0.61
+699704,Gabri Veiga,FC Porto,PO1,Attacking Midfield,24.6,30.0,29.39,21.49,16.5
+699783,Raphael Onyedika,Club Brugge KV,BE1,Defensive Midfield,25.7,23.0,22.27,15.58,12.23
+700106,Brajan Gruda,RB Leipzig,L1,Attacking Midfield,22.6,28.0,25.29,18.34,13.08
+700789,Nor Maviram,CD Tondela,PO1,Left-Back,25.8,0.4,0.97,0.59,0.45
+701055,Anton Gaaei,Ajax Amsterdam,NL1,Right-Back,24.2,5.0,5.51,3.85,2.79
+701819,Daniele Ghilardi,Associazione Sportiva Roma,IT1,Centre-Back,24.0,18.0,19.01,14.45,10.39
+701979,Geny Catamo,Sporting CP,PO1,Right Winger,26.0,25.0,23.6,17.67,14.07
+702441,Sinaly Diomandé,AJ Auxerre,FR1,Centre-Back,25.8,6.0,6.95,4.52,3.52
+702869,Ismael Saibari,PSV Eindhoven,NL1,Attacking Midfield,26.0,40.0,31.03,23.84,18.43
+703324,Figueiredo,FC Alverca,PO1,Left Winger,25.4,4.0,5.42,3.45,2.61
+703778,Timo Jansink,Heracles Almelo,NL1,Goalkeeper,23.6,0.15,0.61,0.39,0.28
+704155,Andréas Hountondji,FC St. Pauli,L1,Centre-Forward,24.5,3.0,3.67,2.4,1.75
+704270,Sambou Soumano,FC Lorient,FR1,Centre-Forward,26.0,3.5,4.88,3.22,2.48
+704772,Rome-Jayden Owusu-Oduro,AZ Alkmaar,NL1,Goalkeeper,22.5,6.0,8.04,5.25,3.66
+705063,Samuele Angori,Pisa Sporting Club,IT1,Left Midfield,23.3,4.5,6.85,4.57,3.34
+705395,Gerard Martín,FC Barcelona,ES1,Centre-Back,24.9,35.0,29.51,21.77,16.55
+705416,Samuel Gueulette,RAAL La Louvière,BE1,Central Midfield,26.7,0.5,0.8,0.5,0.39
+705991,Matisse Samoise,KAA Gent,BE1,Right Midfield,25.2,2.5,2.78,1.78,1.33
+706063,Rein Van Helden,Sint-Truidense VV,BE1,Centre-Back,24.5,3.0,4.09,2.83,2.08
+707159,Jarne Steuckers,KRC Genk,BE1,Right Winger,24.9,5.0,5.98,4.16,3.1
+707274,César Tárrega,Valencia CF,ES1,Centre-Back,24.9,9.0,10.0,6.93,5.11
+707572,Pau Víctor,SC Braga,PO1,Centre-Forward,25.1,15.0,19.89,14.19,11.12
+707621,Tuur Rommens,KVC Westerlo,BE1,Left-Back,23.8,7.0,7.8,5.02,3.64
+707844,Mandela Keita,Parma Calcio 1913,IT1,Defensive Midfield,24.7,20.0,20.15,14.32,10.99
+708005,Tyrese Noslin,SC Telstar,NL1,Right Midfield,24.4,0.75,1.38,0.85,0.63
+708072,Nicolò Savona,Nottingham Forest,GB1,Right-Back,23.8,15.0,15.61,10.84,7.94
+708086,Romano Floriani Mussolini,US Cremonese,IT1,Right-Back,24.0,2.5,3.67,2.47,1.8
+708265,Bradley Barcola,Paris Saint-Germain,FR1,Left Winger,24.4,70.0,60.54,45.85,34.97
+708454,Romeo Vermant,Club Brugge KV,BE1,Centre-Forward,23.0,9.0,13.89,10.2,7.58
+708455,Mathis Servais,KV Mechelen,BE1,Attacking Midfield,22.1,4.0,6.46,4.33,3.09
+708635,Lorenzo Bernasconi,Atalanta BC,IT1,Left Midfield,23.2,20.0,23.51,16.72,12.47
+708989,Deveron Fonville,NEC Nijmegen,NL1,Centre-Back,23.7,1.5,2.37,1.59,1.11
+709166,Hyun-ju Lee,FC Arouca,PO1,Attacking Midfield,23.9,2.5,3.73,2.51,1.85
+709187,Nico Williams,Athletic Bilbao,ES1,Left Winger,24.5,40.0,33.35,23.52,17.25
+709372,Carlos Romero,RCD Espanyol Barcelona,ES1,Left-Back,25.2,25.0,20.86,15.09,10.85
+709726,Hugo Ekitiké,Liverpool FC,GB1,Centre-Forward,24.6,80.0,77.08,59.26,44.74
+709727,Kévin Boma,GD Estoril Praia,PO1,Centre-Back,24.2,6.0,8.33,5.4,3.9
+709957,Álex Valle,Como 1907,IT1,Left-Back,22.7,12.0,15.61,11.08,7.95
+710677,Iker Muñoz,CA Osasuna,ES1,Defensive Midfield,24.4,2.0,2.62,1.74,1.27
+710886,Leo Sauer,Feyenoord Rotterdam,NL1,Left Winger,21.1,7.0,9.59,7.24,5.18
+711337,Evanilson,AFC Bournemouth,GB1,Centre-Forward,27.3,35.0,32.75,22.18,17.36
+711374,Jon Gorrotxategi,Real Sociedad,ES1,Defensive Midfield,25.0,25.0,24.02,15.6,11.82
+711544,Jake O'Brien,Everton FC,GB1,Right-Back,25.7,18.0,16.72,11.84,8.78
+711625,José Ángel Carmona,Sevilla FC,ES1,Right-Back,25.0,12.0,11.23,7.41,5.56
+711969,Lorenz Assignon,VfB Stuttgart,L1,Right-Back,26.6,9.0,6.68,4.32,3.48
+711980,Guéla Doué,RC Strasbourg Alsace,FR1,Right-Back,24.3,20.0,19.12,13.42,9.9
+711996,Warmed Omari,Hamburger SV,L1,Centre-Back,26.7,4.0,3.84,2.38,1.88
+711999,Lesley Ugochukwu,Burnley FC,GB1,Defensive Midfield,22.8,22.0,25.95,17.59,12.4
+712107,Luiz Júnior,Villarreal CF,ES1,Goalkeeper,26.0,12.0,11.18,7.51,6.19
+713644,Bryan Zaragoza,Celta de Vigo,ES1,Left Winger,25.4,8.0,8.42,5.96,4.57
+716276,Yerson Mosquera,Wolverhampton Wanderers,GB1,Centre-Back,25.7,12.0,13.41,8.65,6.6
+717118,Darlin Yongwa,FC Lorient,FR1,Left-Back,26.3,5.0,4.76,3.06,2.42
+717329,Nicolò Tresoldi,Club Brugge KV,BE1,Centre-Forward,22.4,25.0,38.03,28.84,21.22
+717411,Yegor Yarmolyuk,Brentford FC,GB1,Central Midfield,22.9,32.0,33.06,24.01,16.15
+717604,Luc Marijnissen,FCV Dender EH,BE1,Centre-Back,24.0,1.5,2.48,1.58,1.12
+718034,Abde Rebbach,Deportivo Alavés,ES1,Left Winger,28.4,2.5,2.51,1.65,1.32
+718303,Ernest Poku,Bayer 04 Leverkusen,L1,Right Winger,23.0,25.0,24.1,17.97,13.13
+719209,Thijmen Blokzijl,FC Groningen,NL1,Centre-Back,21.9,4.0,6.11,4.28,2.97
+719456,Thibo Somers,Royal Antwerp FC,BE1,Right Midfield,27.8,3.0,3.11,1.99,1.58
+719646,Bernardo,CD Tondela,PO1,Goalkeeper,24.5,5.0,7.26,4.6,3.45
+719999,Andrés Castrín,Sevilla FC,ES1,Centre-Back,23.6,6.0,7.8,5.26,3.85
+720038,Pablo Torre,RCD Mallorca,ES1,Attacking Midfield,23.8,5.0,6.31,4.2,3.06
+720518,Roberto Fernández,RCD Espanyol Barcelona,ES1,Centre-Forward,24.5,10.0,12.41,8.42,6.15
+720791,Olivier Aertssen,PEC Zwolle,NL1,Right-Back,22.4,0.65,1.21,0.76,0.55
+723487,Mathias Delorge,KAA Gent,BE1,Central Midfield,22.5,7.0,8.85,5.92,4.32
+724035,Andreas Ntoi,Rio Ave FC,PO1,Centre-Back,24.0,5.0,7.63,5.02,3.48
+724106,Luca Lipani,US Sassuolo,IT1,Defensive Midfield,21.7,7.5,11.92,8.1,5.91
+724129,Matias Fernandez-Pardo,LOSC Lille,FR1,Centre-Forward,22.0,35.0,39.95,30.28,22.55
+724520,Abde Ezzalzouli,Real Betis Balompié,ES1,Left Winger,25.1,40.0,37.56,28.25,21.79
+725049,Roni,Avs Futebol,PO1,Defensive Midfield,27.8,1.0,1.48,0.95,0.74
+725816,Bernt Klaverboer,SC Heerenveen,NL1,Goalkeeper,21.3,3.0,5.24,3.47,2.47
+726697,Cristian Devenish,Avs Futebol,PO1,Centre-Back,26.0,0.8,1.41,0.89,0.68
+727089,Noah Sadiki,Sunderland AFC,GB1,Central Midfield,22.1,35.0,34.11,24.95,17.08
+727528,Robert-Jan Vanwesemael,Sint-Truidense VV,BE1,Right-Back,24.8,3.0,3.74,2.6,1.96
+728485,Danilo Veiga,US Lecce,IT1,Right-Back,24.3,2.5,3.45,2.52,1.79
+728733,Brooke Norton-Cuffy,Genoa CFC,IT1,Right-Back,23.0,15.0,14.81,10.12,7.55
+728864,Lequincio Zeefuik,Heracles Almelo,NL1,Centre-Forward,22.1,0.85,1.65,1.06,0.72
+728924,Lucas Hey,RSC Anderlecht,BE1,Centre-Back,23.8,2.5,3.59,2.52,1.73
+729010,Tom de Graaff,PEC Zwolle,NL1,Goalkeeper,22.1,1.0,1.84,1.19,0.84
+729140,Maga,Vitória Guimarães SC,PO1,Right-Back,24.2,1.5,2.06,1.4,0.99
+729814,Georges Mikautadze,Villarreal CF,ES1,Centre-Forward,26.2,30.0,28.3,21.8,17.14
+730484,Aaron Zehnter,VfL Wolfsburg,L1,Left-Back,22.2,5.0,6.22,4.08,2.96
+730581,Loïc Badé,Bayer 04 Leverkusen,L1,Centre-Back,26.8,20.0,14.32,10.17,8.18
+730861,Milos Kerkez,Liverpool FC,GB1,Left-Back,23.2,35.0,35.38,26.08,18.61
+730893,Tyrick Mitchell,Crystal Palace,GB1,Left-Back,27.4,25.0,20.74,14.02,10.73
+732096,Santi García,Gil Vicente FC,PO1,Attacking Midfield,25.4,4.0,4.97,3.31,2.43
+733309,Takahiro Akimoto,Oud-Heverlee Leuven,BE1,Left-Back,29.0,1.5,1.48,0.93,0.73
+733410,Lawrence Agyekum,Cercle Brugge,BE1,Central Midfield,23.2,1.5,2.33,1.47,1.07
+733576,Alberto Moleiro,Villarreal CF,ES1,Left Winger,23.3,50.0,47.76,36.61,26.3
+733579,Clayton,Rio Ave FC,PO1,Centre-Forward,28.0,6.0,8.57,6.08,4.71
+735568,Natan,Real Betis Balompié,ES1,Centre-Back,25.9,25.0,22.45,16.06,12.58
+735570,João Gomes,Wolverhampton Wanderers,GB1,Central Midfield,25.9,40.0,31.29,20.62,15.33
+735571,Rodrigo Muniz,Fulham FC,GB1,Centre-Forward,25.7,20.0,19.45,13.11,9.89
+735573,Richard Ríos,SL Benfica,PO1,Defensive Midfield,26.6,25.0,28.31,20.7,16.87
+735700,Maxence Rivera,SC Heerenveen,NL1,Left Winger,24.6,3.0,4.11,2.76,2.02
+738774,Zeno Van Den Bosch,Royal Antwerp FC,BE1,Centre-Back,23.5,6.0,8.55,5.59,4.02
+739443,Igor Thiago,Brentford FC,GB1,Centre-Forward,25.6,65.0,64.57,48.41,34.31
+739769,Ilan Kebbal,Paris FC,FR1,Right Winger,28.5,12.0,9.39,6.03,4.84
+740159,David Sousa,Casa Pia AC,PO1,Centre-Back,25.5,1.0,1.75,1.11,0.82
+741142,Zaid Romero,Getafe CF,ES1,Centre-Back,27.1,2.5,2.4,1.61,1.26
+741238,Omari Hutchinson,Nottingham Forest,GB1,Attacking Midfield,23.2,30.0,28.75,20.06,14.95
+741257,Álex Jiménez,AFC Bournemouth,GB1,Right-Back,21.7,22.0,22.97,16.37,11.63
+741289,Youssef Enríquez,Deportivo Alavés,ES1,Left-Back,21.3,4.0,6.26,4.14,3.07
+741517,Alfonso Trezza,FC Arouca,PO1,Right Winger,27.6,1.5,1.77,1.15,0.92
+741587,Juho Talvitie,NAC Breda,NL1,Right Winger,21.8,0.7,1.25,0.81,0.58
+742201,Giuliano Simeone,Atlético de Madrid,ES1,Right Winger,24.1,40.0,35.64,26.74,19.43
+742451,Carlos Forbs,Club Brugge KV,BE1,Right Winger,22.8,20.0,24.62,18.48,13.87
+743091,Emirhan İlkhan,Torino FC,IT1,Central Midfield,22.6,6.0,9.31,6.25,4.71
+743122,Kyriani Sabbe,Club Brugge KV,BE1,Right-Back,22.0,8.0,11.45,8.07,5.99
+743381,Jorne Spileers,Club Brugge KV,BE1,Centre-Back,22.0,3.0,5.82,4.09,2.9
+743384,Chemsdine Talbi,Sunderland AFC,GB1,Right Winger,21.7,25.0,27.09,19.01,13.65
+743395,Noah Mbamba,FCV Dender EH,BE1,Central Midfield,22.0,2.0,2.93,1.81,1.3
+743413,Nico O'Reilly,Manchester City,GB1,Left-Back,21.8,70.0,72.05,54.6,40.92
+743496,Kévin Danois,AJ Auxerre,FR1,Central Midfield,22.6,20.0,19.26,13.57,9.88
+743498,Wilson Odobert,Tottenham Hotspur,GB1,Left Winger,22.1,18.0,22.64,15.84,12.19
+743500,William Mikelbrencis,Hamburger SV,L1,Right-Back,22.9,3.0,4.73,3.18,2.36
+743515,Robin Risser,RC Lens,FR1,Goalkeeper,22.1,30.0,32.59,24.23,16.87
+743599,Emersonn,FC Toulouse,FR1,Centre-Forward,22.5,8.0,12.5,8.7,6.28
+743600,Andrey Santos,Chelsea FC,GB1,Central Midfield,22.7,40.0,40.21,29.51,20.67
+743629,Josimar Alcócer,KVC Westerlo,BE1,Left Winger,22.5,3.0,5.37,3.53,2.52
+744149,Adam Wharton,Crystal Palace,GB1,Defensive Midfield,22.9,70.0,70.69,48.82,35.41
+744728,Arijon Ibrahimovic,1. Fußballclub Heidenheim 1846,L1,Attacking Midfield,21.1,10.0,11.47,7.29,5.53
+745173,Mamadou Coulibaly,AS Monaco,FR1,Central Midfield,22.7,15.0,16.92,11.85,8.88
+745178,Edan Diop,Cercle Brugge,BE1,Central Midfield,22.4,3.0,5.64,3.66,2.66
+745181,Soungoutou Magassa,West Ham United,GB1,Defensive Midfield,23.3,17.0,18.75,12.7,9.25
+745200,Maghnes Akliouche,AS Monaco,FR1,Right Winger,24.9,50.0,45.14,33.09,25.68
+745202,Yllan Okou,RAAL La Louvière,BE1,Centre-Back,24.1,2.0,3.02,1.96,1.38
+746642,Isaac James,FC Alverca,PO1,Left-Back,22.4,0.6,1.43,0.92,0.66
+746695,Kamaldeen Sulemana,Atalanta BC,IT1,Left Winger,24.9,17.0,15.73,10.96,8.48
+746712,Pietro Comuzzo,ACF Fiorentina,IT1,Centre-Back,21.9,18.0,20.14,14.14,10.56
+746891,Cristian Volpato,US Sassuolo,IT1,Attacking Midfield,23.2,10.0,12.51,8.36,6.13
+746910,Mohamed Amoura,VfL Wolfsburg,L1,Centre-Forward,26.7,20.0,16.45,10.42,8.52
+747016,Sami Ouaissa,NEC Nijmegen,NL1,Right Midfield,22.3,8.0,10.23,7.24,5.19
+747243,Gyan de Regt,Excelsior Rotterdam,NL1,Left Winger,23.4,0.9,1.85,1.21,0.86
+748382,Amin Sarr,Hellas Verona,IT1,Centre-Forward,25.9,2.4,2.89,1.86,1.46
+748445,Yassine Titraoui,Royal Charleroi Sporting Club,BE1,Central Midfield,23.5,7.0,8.64,5.69,4.14
+748604,Devon Koswal,SC Telstar,NL1,Centre-Back,23.4,0.45,1.02,0.66,0.47
+748804,Mika Godts,Ajax Amsterdam,NL1,Left Winger,21.6,35.0,38.95,29.89,21.97
+749552,Alieu Fadera,US Sassuolo,IT1,Left Winger,25.2,4.5,5.76,3.94,2.96
+750878,Obed Nkambadio,Paris FC,FR1,Goalkeeper,23.9,5.0,6.26,4.36,3.08
+750904,Tom Louchet,OGC Nice,FR1,Right Midfield,23.7,7.0,8.42,5.82,4.3
+752442,André Lacximicant,GD Estoril Praia,PO1,Left Winger,25.7,0.8,1.43,0.9,0.67
+756990,Alan Varela,FC Porto,PO1,Defensive Midfield,25.5,32.0,30.79,22.97,17.47
+760508,Joel Ideho,FC Volendam,NL1,Left Winger,23.5,0.3,0.82,0.52,0.36
+761326,Stav Lemkin,FC Twente Enschede,NL1,Centre-Back,23.8,6.0,7.3,5.03,3.53
+763079,Abdukodir Khusanov,Manchester City,GB1,Centre-Back,22.9,50.0,51.97,39.6,28.18
+763182,Josué Casimir,AJ Auxerre,FR1,Right Winger,25.3,3.0,3.34,2.28,1.71
+764859,Williot Swedberg,Celta de Vigo,ES1,Left Winger,23.0,20.0,23.21,17.1,12.55
+765743,Dies Janse,FC Groningen,NL1,Centre-Back,21.0,6.5,9.73,6.5,4.6
+766412,Théo Le Bris,FC Lorient,FR1,Right Midfield,24.3,5.0,5.83,4.05,2.88
+766583,Kike Salas,Sevilla FC,ES1,Centre-Back,24.7,14.0,13.2,8.85,6.54
+768380,Arouna Sangante,Le Havre AC,FR1,Centre-Back,24.8,8.0,9.18,6.31,4.78
+770436,Simon Ebonog,Le Havre AC,FR1,Central Midfield,22.4,4.5,5.99,4.2,3.01
+775605,Pablo Barrios,Atlético de Madrid,ES1,Central Midfield,23.6,55.0,46.07,33.91,24.27
+775981,Arthur Piedfort,KVC Westerlo,BE1,Defensive Midfield,22.0,4.0,7.32,4.94,3.59
+776890,Nicolas Jackson,Bayern Munich,L1,Centre-Forward,25.6,40.0,35.79,27.3,20.47
+777005,Mert Kömür,FC Augsburg,L1,Attacking Midfield,21.5,12.0,12.7,8.18,6.2
+779752,Soufiane Hetli,SC Telstar,NL1,Centre-Forward,25.6,0.45,0.91,0.57,0.42
+780136,Aleksandar Stanković,Club Brugge KV,BE1,Defensive Midfield,21.5,32.0,44.21,33.48,24.67
+780147,Rafiki Saïd,Standard Liège,BE1,Left Winger,26.8,5.0,5.76,3.64,2.8
+780548,Omri Gandelman,KAA Gent,BE1,Attacking Midfield,26.7,3.0,3.28,2.11,1.62
+781812,Matties Volckaert,KAA Gent,BE1,Centre-Back,24.3,2.0,2.84,1.94,1.31
+782476,Yoann Cathline,FC Utrecht,NL1,Left Winger,24.5,6.0,6.52,4.34,3.29
+783396,Ramón Terrats,RCD Espanyol Barcelona,ES1,Central Midfield,26.2,3.0,3.07,1.93,1.5
+785353,Pablo Ibáñez,Deportivo Alavés,ES1,Central Midfield,28.3,4.0,3.14,2.04,1.62
+786436,Ismaël Doukouré,RC Strasbourg Alsace,FR1,Centre-Back,23.5,20.0,21.7,16.08,11.12
+787151,Lukas Ullrich,Borussia Mönchengladbach,L1,Left-Back,22.8,6.0,6.5,4.29,3.14
+790411,Déron Payne,FC Volendam,NL1,Right-Back,24.3,0.35,0.77,0.5,0.35
+790669,Kayne van Oevelen,FC Volendam,NL1,Goalkeeper,23.4,2.0,2.76,1.76,1.25
+791528,Telmo Arcanjo,Vitória Guimarães SC,PO1,Right Winger,25.6,3.0,3.33,2.22,1.66
+792380,Aleksandar Pavlovic,Bayern Munich,L1,Defensive Midfield,22.7,90.0,64.94,49.92,35.32
+793099,Stije Resink,FC Groningen,NL1,Defensive Midfield,23.6,7.0,9.09,5.98,4.13
+793702,Tristan van Gilst,Heracles Almelo,NL1,Left Winger,23.9,0.35,0.84,0.56,0.38
+796297,Jobe Bellingham,Borussia Dortmund,L1,Central Midfield,21.3,40.0,34.39,25.21,18.81
+796865,Lamine Sy,AJ Auxerre,FR1,Right-Back,24.4,2.5,2.99,2.01,1.49
+798043,Tom Rothe,1.FC Union Berlin,L1,Left-Back,22.2,10.0,10.23,6.62,4.9
+798404,Alidu Seidu,Stade Rennais FC,FR1,Centre-Back,26.6,6.0,6.11,4.15,3.32
+798925,Fodé Doucouré,Le Havre AC,FR1,Right-Back,26.0,2.0,2.26,1.46,1.13
+798929,Gvidas Gineitis,Torino FC,IT1,Central Midfield,22.8,5.5,6.91,4.76,3.5
+800176,André,Wolverhampton Wanderers,GB1,Defensive Midfield,25.5,25.0,24.44,16.49,12.18
+800995,Ro-Zangelo Daal,AZ Alkmaar,NL1,Left Winger,22.9,3.0,3.94,2.65,1.86
+801031,Lewis Schouten,Excelsior Rotterdam,NL1,Centre-Back,23.0,0.7,1.24,0.8,0.57
+801734,Mathys Tel,Tottenham Hotspur,GB1,Centre-Forward,21.7,22.0,27.88,19.77,14.53
+801886,Isak Jensen,AZ Alkmaar,NL1,Left Winger,23.1,5.0,6.37,4.3,2.96
+804661,Simon Elisor,FC Famalicão,PO1,Centre-Forward,27.5,1.5,1.95,1.29,1.01
+804711,Ousmane Camara,Angers SCO,FR1,Centre-Back,23.9,8.0,10.32,7.09,5.18
+805065,Iyad Mohamed,Casa Pia AC,PO1,Defensive Midfield,25.9,0.4,0.95,0.59,0.45
+805451,Maas Willemsen,SC Heerenveen,NL1,Centre-Back,23.7,4.5,5.56,3.86,2.69
+805484,Roggerio Nyakossi,Oud-Heverlee Leuven,BE1,Centre-Back,23.0,5.0,7.28,4.75,3.41
+805714,Renato Veiga,Villarreal CF,ES1,Centre-Back,23.5,25.0,24.89,18.62,13.34
+805908,Bradley Locko,Stade Brestois 29,FR1,Left-Back,24.7,6.0,7.49,4.92,3.76
+806245,Irakli Yegoian,Excelsior Rotterdam,NL1,Attacking Midfield,22.8,1.8,2.39,1.53,1.08
+806793,Clément Akpa,AJ Auxerre,FR1,Centre-Back,25.1,9.0,9.14,6.27,4.83
+807124,Alioune Ndoye,Vitória Guimarães SC,PO1,Centre-Forward,25.3,1.0,2.0,1.39,1.02
+807165,Bamo Meïté,FC Lorient,FR1,Centre-Back,25.1,7.0,8.59,5.7,4.37
+807386,Conrad Harder,RB Leipzig,L1,Centre-Forward,21.8,17.0,18.86,13.77,10.05
+807688,Yassin Belkhdim,Angers SCO,FR1,Central Midfield,24.9,7.0,7.74,5.07,3.83
+807689,Frank Magri,FC Toulouse,FR1,Centre-Forward,27.4,3.0,3.44,2.33,1.81
+808348,Mamadou Sangaré,RC Lens,FR1,Central Midfield,24.6,40.0,34.31,24.57,18.14
+808445,Adriel,Avs Futebol,PO1,Goalkeeper,26.0,0.9,1.56,0.96,0.73
+810092,Warren Zaïre-Emery,Paris Saint-Germain,FR1,Central Midfield,20.9,80.0,66.21,51.32,37.29
+810411,Pablo Pagis,FC Lorient,FR1,Left Winger,24.1,15.0,18.73,13.25,9.46
+811778,Álvaro Carreras,Real Madrid,ES1,Left-Back,23.8,50.0,43.72,32.44,22.95
+811779,Alejandro Garnacho,Chelsea FC,GB1,Left Winger,22.5,28.0,32.08,23.55,16.91
+813137,Niccolò Pisilli,Associazione Sportiva Roma,IT1,Central Midfield,22.3,30.0,30.1,22.95,16.64
+813152,Makan Aïko,CD Tondela,PO1,Left Winger,26.0,0.9,1.62,1.0,0.75
+814491,Isa Sakamoto,KVC Westerlo,BE1,Attacking Midfield,23.4,4.0,5.84,3.94,2.87
+815078,Jordy Makengo,SC Freiburg,L1,Left-Back,25.5,6.0,5.78,3.74,2.89
+815384,Matheus Dias,CD Nacional,PO1,Defensive Midfield,24.7,1.5,2.34,1.55,1.14
+816135,Pedro Lima,Avs Futebol,PO1,Central Midfield,23.8,3.0,4.81,3.08,2.24
+816572,Gilberto Batista,Moreirense FC,PO1,Centre-Back,23.1,1.5,2.49,1.69,1.17
+816585,Can Uzun,Eintracht Frankfurt,L1,Attacking Midfield,21.2,45.0,40.46,29.98,21.17
+816974,Tygo Land,FC Groningen,NL1,Central Midfield,21.0,2.5,3.51,2.34,1.64
+817665,Pablo,Gil Vicente FC,PO1,Centre-Forward,23.0,18.0,23.05,16.27,11.81
+818445,Milan Zonneveld,SC Telstar,NL1,Centre-Forward,23.3,0.45,1.42,1.0,0.69
+818448,Alessandro Marcandalli,Genoa CFC,IT1,Centre-Back,24.2,14.0,16.58,11.2,8.28
+818495,Otávio,Paris FC,FR1,Centre-Back,24.7,10.0,10.22,6.92,5.34
+819636,Dzenan Pejcinovic,VfL Wolfsburg,L1,Centre-Forward,21.9,15.0,18.19,13.19,9.42
+820146,Check Keita,Royal Charleroi Sporting Club,BE1,Centre-Back,23.8,3.5,5.32,3.55,2.54
+820374,Kobbie Mainoo,Manchester United,GB1,Central Midfield,21.7,70.0,59.35,42.43,30.94
+820474,Zakaria El Ouahdi,KRC Genk,BE1,Right-Back,25.0,17.0,16.14,10.85,8.23
+820957,Derry Scherhant,SC Freiburg,L1,Left Winger,24.2,7.5,9.0,6.35,4.68
+822331,Omar El Hilali,RCD Espanyol Barcelona,ES1,Right-Back,23.3,15.0,14.36,9.74,7.12
+822458,Bamba Dieng,FC Lorient,FR1,Centre-Forward,26.8,15.0,14.2,9.53,7.38
+822959,Tom Bischof,Bayern Munich,L1,Central Midfield,21.6,40.0,32.39,24.39,17.59
+823231,Dango Ouattara,Brentford FC,GB1,Right Winger,24.9,35.0,34.55,24.29,17.43
+823486,Michael Kayode,Brentford FC,GB1,Right-Back,22.5,40.0,39.5,28.98,19.65
+826224,Arnau Martínez,Girona FC,ES1,Right-Back,23.7,10.0,10.93,7.26,5.3
+827734,Ange-Yoan Bonny,Inter Milan,IT1,Centre-Forward,23.2,35.0,44.99,34.94,24.51
+829434,Facundo Cáseres,Gil Vicente FC,PO1,Central Midfield,25.6,2.5,2.81,1.87,1.39
+829838,Hennes Behrens,1. Fußballclub Heidenheim 1846,L1,Left-Back,22.0,5.0,6.72,4.29,3.18
+829874,Lilian Raolisoa,Angers SCO,FR1,Right-Back,26.6,4.0,4.15,2.67,2.13
+830365,Alisson Santos,SSC Napoli,IT1,Left Winger,24.3,28.0,31.83,23.62,16.73
+830890,Marvin Senaya,AJ Auxerre,FR1,Right-Back,26.0,3.0,3.23,2.12,1.65
+834397,Mike Penders,RC Strasbourg Alsace,FR1,Goalkeeper,21.5,25.0,27.05,19.73,14.17
+834487,Hugo Rincón,Girona FC,ES1,Right-Back,24.0,3.5,4.54,2.98,2.17
+834491,Alejandro Rego,Athletic Bilbao,ES1,Central Midfield,23.6,5.0,5.74,3.97,2.89
+834742,Mateo Joseph,RCD Mallorca,ES1,Centre-Forward,23.2,3.5,5.9,3.91,2.87
+834752,Unai Gómez,Athletic Bilbao,ES1,Attacking Midfield,23.6,5.0,5.46,3.76,2.75
+834764,Javi Guerra,Valencia CF,ES1,Central Midfield,23.7,25.0,24.01,16.57,11.69
+836441,Gaspar,US Lecce,IT1,Centre-Back,29.3,3.0,3.23,2.16,1.76
+836547,Serginho,CD Santa Clara,PO1,Central Midfield,27.1,3.0,4.07,2.58,1.97
+840687,Luís Semedo,Moreirense FC,PO1,Centre-Forward,23.4,0.6,1.41,0.98,0.66
+840688,Malcolm Viltard,FCV Dender EH,BE1,Defensive Midfield,24.2,1.5,2.39,1.5,1.06
+842341,Maxime Estève,Burnley FC,GB1,Centre-Back,24.6,28.0,28.36,19.33,14.3
+842420,Nathan-Dylan Saliba,RSC Anderlecht,BE1,Central Midfield,22.9,7.5,9.2,6.09,4.29
+844516,Luis Vázquez,Getafe CF,ES1,Centre-Forward,25.7,2.5,3.08,2.01,1.56
+844637,Marc Pubill,Atlético de Madrid,ES1,Centre-Back,23.6,35.0,33.86,24.66,17.77
+845568,Marko Milovanović,FC Alverca,PO1,Centre-Forward,23.5,2.5,4.85,3.41,2.42
+845654,Kenan Yıldız,Juventus FC,IT1,Left Winger,21.7,75.0,77.48,59.37,43.96
+846310,Oscar Højlund,Eintracht Frankfurt,L1,Central Midfield,22.0,15.0,14.48,9.39,6.95
+847279,Oumar Diakité,Cercle Brugge,BE1,Centre-Forward,23.1,5.0,8.79,6.28,4.46
+847484,Pedro Bondo,FC Famalicão,PO1,Left-Back,22.2,2.0,3.03,2.08,1.46
+848509,Jackson Tchatchoua,Wolverhampton Wanderers,GB1,Right-Back,25.3,12.0,12.04,7.86,5.76
+849410,Valentín Barco,RC Strasbourg Alsace,FR1,Central Midfield,22.5,40.0,35.3,25.18,17.41
+849428,Max Balard,NAC Breda,NL1,Defensive Midfield,26.2,0.9,1.39,0.84,0.65
+849520,Santiago Castro,Bologna Football Club 1909,IT1,Centre-Forward,22.3,32.0,40.36,30.61,22.05
+851220,Amine Sbaï,Angers SCO,FR1,Left Winger,26.2,4.0,4.28,2.81,2.21
+852953,Ilias Sebaoui,Sint-Truidense VV,BE1,Left Winger,25.3,3.5,4.69,3.35,2.5
+854325,Étienne Camara,Royal Charleroi Sporting Club,BE1,Defensive Midfield,23.8,4.0,6.32,4.06,2.93
+855015,Farès Chaïbi,Eintracht Frankfurt,L1,Attacking Midfield,24.1,15.0,13.99,9.98,7.27
+855256,Alex Scott,AFC Bournemouth,GB1,Central Midfield,23.4,50.0,48.28,35.53,24.24
+855308,Arthur Atta,Udinese Calcio,IT1,Central Midfield,24.0,25.0,26.35,19.35,13.59
+855731,Jordan Bos,Feyenoord Rotterdam,NL1,Left-Back,24.2,12.0,13.18,9.19,6.95
+856530,Mateo Pellegrino,Parma Calcio 1913,IT1,Centre-Forward,25.2,15.0,15.98,11.32,8.69
+858252,Diogo Spencer,Avs Futebol,PO1,Right-Back,22.8,0.9,1.85,1.17,0.84
+859035,Kees Smit,AZ Alkmaar,NL1,Central Midfield,21.0,25.0,24.36,16.56,12.2
+859536,Oucasse Mendy,RAAL La Louvière,BE1,Left Winger,25.6,1.0,1.49,0.91,0.69
+860992,Nicolás Valentini,Hellas Verona,IT1,Centre-Back,25.8,3.0,3.82,2.5,1.97
+861410,Arda Güler,Real Madrid,ES1,Attacking Midfield,21.9,90.0,69.26,53.76,39.77
+861981,Alan Matturro,Levante UD,ES1,Centre-Back,22.3,4.0,6.29,4.13,3.0
+862352,Dylan Nandín,FC Arouca,PO1,Centre-Forward,24.9,1.0,1.9,1.23,0.9
+862628,Marvin Elimbi,Gil Vicente FC,PO1,Centre-Back,23.9,4.0,5.76,3.99,2.75
+863759,Bruno Ogbus,SC Freiburg,L1,Centre-Back,21.1,15.0,15.22,10.49,7.74
+864112,Başar Önal,NEC Nijmegen,NL1,Left Winger,22.5,7.0,10.46,7.63,5.4
+864306,Rafik Belghali,Hellas Verona,IT1,Right-Back,24.6,7.0,7.62,5.02,3.83
+865281,Jochem Ritmeester van de Kamp,SC Telstar,NL1,Attacking Midfield,23.2,1.5,2.07,1.36,0.95
+866246,Lucas Bergvall,Tottenham Hotspur,GB1,Central Midfield,21.0,35.0,36.99,26.1,19.53
+866328,Younes Taha,FC Groningen,NL1,Right Winger,24.1,4.0,5.32,3.67,2.61
+867137,Alessandro Circati,Parma Calcio 1913,IT1,Centre-Back,23.3,12.0,15.12,10.34,7.65
+867357,Nacho Ferri,KVC Westerlo,BE1,Centre-Forward,22.3,6.0,11.1,7.74,5.5
+867688,Jack Hinshelwood,Brighton & Hove Albion,GB1,Defensive Midfield,21.8,28.0,33.82,23.46,17.12
+868101,Sorriso,FC Famalicão,PO1,Left Winger,25.9,5.0,6.3,4.26,3.32
+868622,Taichi Fukui,FC Arouca,PO1,Central Midfield,22.5,5.0,7.44,5.0,3.61
+869067,Oliver Braude,SC Heerenveen,NL1,Right-Back,22.9,5.0,6.07,4.22,2.96
+872171,Lucas Beraldo,Paris Saint-Germain,FR1,Centre-Back,23.1,22.0,22.39,16.69,12.01
+875332,Arthur Chaves,FC Augsburg,L1,Centre-Back,26.0,5.0,4.58,2.97,2.31
+875334,Semih Kılıçsoy,Cagliari Calcio,IT1,Centre-Forward,21.4,11.0,14.93,10.58,7.91
+875511,Paulo Victor,CD Santa Clara,PO1,Left-Back,25.8,0.8,1.3,0.82,0.63
+875581,Adrian Blake,FC Utrecht,NL1,Left Winger,21.5,2.0,2.93,2.03,1.45
+876298,Matteo Prati,Cagliari Calcio,IT1,Defensive Midfield,23.1,5.5,7.85,5.45,4.01
+876631,Habib Diarra,Sunderland AFC,GB1,Central Midfield,23.0,35.0,34.43,23.8,16.91
+877124,Rosen Bozhinov,Royal Antwerp FC,BE1,Centre-Back,22.0,4.0,6.55,4.22,3.06
+877139,Alberto Costa,FC Porto,PO1,Right-Back,23.3,18.0,21.87,16.26,11.88
+877140,Gonçalo Nogueira,Vitória Guimarães SC,PO1,Central Midfield,23.1,4.0,6.38,4.2,3.06
+879236,Zé Vítor,CD Nacional,PO1,Centre-Back,25.9,2.5,3.54,2.29,1.74
+880245,Mateus Fernandes,West Ham United,GB1,Central Midfield,22.5,50.0,51.35,36.7,25.94
+881297,Adam Daghim,VfL Wolfsburg,L1,Right Winger,21.3,7.5,8.75,5.49,4.2
+886047,Antonio Espigares,Gil Vicente FC,PO1,Centre-Back,22.4,0.5,1.43,0.96,0.66
+887638,Davide Bartesaghi,AC Milan,IT1,Left-Back,21.1,22.0,24.93,18.44,13.42
+888785,Promise David,Union Saint-Gilloise,BE1,Centre-Forward,25.5,17.0,17.49,12.79,10.0
+890290,Dean Huijsen,Real Madrid,ES1,Centre-Back,21.8,60.0,57.05,43.87,31.36
+890557,Óscar Rivas,Vitória Guimarães SC,PO1,Centre-Back,26.8,1.0,1.49,0.97,0.75
+891835,Nick Verschuren,FC Volendam,NL1,Centre-Back,22.0,1.0,1.89,1.21,0.85
+891998,Antoine Mendy,OGC Nice,FR1,Centre-Back,22.6,10.0,13.09,8.74,6.62
+892160,Luka Vuskovic,Hamburger SV,L1,Centre-Back,19.9,60.0,50.55,35.13,24.74
+892221,Hugo Sotelo,Celta de Vigo,ES1,Central Midfield,23.1,5.0,5.8,4.0,2.83
+892929,Hugo Álvarez,Celta de Vigo,ES1,Left Winger,23.5,8.0,9.7,6.82,4.89
+892932,Miguel Román,Celta de Vigo,ES1,Central Midfield,24.1,15.0,14.22,9.61,7.1
+893659,Yaimar Medina,KRC Genk,BE1,Left-Back,22.2,4.0,7.0,4.69,3.37
+893661,Joel Ordóñez,Club Brugge KV,BE1,Centre-Back,22.7,33.0,35.89,28.25,20.19
+894914,Antonio Nusa,RB Leipzig,L1,Left Winger,21.8,32.0,29.58,21.15,15.33
+895326,Joel Roca,Girona FC,ES1,Left Winger,21.6,6.0,8.82,5.89,4.41
+895334,Yarek Gasiorowski,PSV Eindhoven,NL1,Centre-Back,22.0,18.0,19.52,14.77,10.85
+895937,Marco Palestra,Cagliari Calcio,IT1,Right-Back,21.9,35.0,35.7,24.57,19.03
+897051,Alan Minda,Cercle Brugge,BE1,Right Winger,23.7,3.0,4.89,3.31,2.37
+897424,Assan Ouédraogo,RB Leipzig,L1,Central Midfield,20.7,28.0,29.0,20.68,15.14
+897510,Mihajlo Cvetkovic,RSC Anderlecht,BE1,Centre-Forward,20.0,10.0,17.61,12.41,9.0
+898721,Chissumba,FC Alverca,PO1,Left-Back,21.6,5.0,7.15,4.78,3.49
+899163,Marcus Linday,SC Heerenveen,NL1,Central Midfield,23.6,5.0,5.69,3.82,2.63
+900072,Philip Brittijn,Fortuna Sittardia Combinatie,NL1,Central Midfield,22.8,1.6,2.11,1.36,0.96
+900195,Kevin,Fulham FC,GB1,Left Winger,24.0,25.0,29.84,21.79,15.02
+900909,Paul Wanner,PSV Eindhoven,NL1,Central Midfield,21.1,22.0,22.03,16.44,11.95
+901019,Neil El Aynaoui,Associazione Sportiva Roma,IT1,Central Midfield,25.5,23.0,20.12,14.94,11.56
+902401,Jakob Napoleon Romsaas,Royal Charleroi Sporting Club,BE1,Attacking Midfield,22.7,1.2,2.02,1.27,0.92
+903223,Martin Delavallée,Royal Charleroi Sporting Club,BE1,Goalkeeper,22.8,1.5,2.35,1.5,1.08
+903513,Tristan Degreef,RSC Anderlecht,BE1,Right Winger,22.0,3.0,5.33,3.45,2.46
+903611,Nilson Angulo,RSC Anderlecht,BE1,Left Winger,23.6,17.0,17.97,11.92,8.7
+903693,Senny Mayulu,Paris Saint-Germain,FR1,Central Midfield,20.7,40.0,39.41,29.05,21.39
+904662,Louis Mouton,Angers SCO,FR1,Attacking Midfield,24.6,4.0,4.42,2.97,2.23
+904802,Jorrel Hato,Chelsea FC,GB1,Left-Back,20.9,40.0,38.12,28.09,19.91
+905011,Ibrahim Maza,Bayer 04 Leverkusen,L1,Attacking Midfield,21.1,45.0,38.37,27.98,20.5
+905997,Pablo Durán,Celta de Vigo,ES1,Centre-Forward,25.6,4.0,4.7,3.27,2.52
+906948,Gabri Martínez,SC Braga,PO1,Left Winger,24.0,7.0,10.84,8.25,5.91
+907813,Pablo Marín,Real Sociedad,ES1,Attacking Midfield,23.5,7.0,6.94,4.53,3.25
+908936,Zé Carlos,Gil Vicente FC,PO1,Central Midfield,25.2,0.8,1.33,0.87,0.64
+910176,Thérence Koudou,KV Mechelen,BE1,Right-Back,22.1,4.0,6.89,4.55,3.18
+910905,Mamadou Sarr,RC Strasbourg Alsace,FR1,Centre-Back,21.4,22.0,22.39,16.08,11.86
+911328,Mohamed Kaba,FC Nantes,FR1,Central Midfield,25.2,2.5,2.85,1.87,1.41
+912703,Alan Núñez,CD Nacional,PO1,Right-Back,22.3,1.0,2.02,1.3,0.92
+912902,Guillaume Restes,FC Toulouse,FR1,Goalkeeper,21.9,18.0,20.08,14.22,10.33
+913495,Emran Soglo,Zulte Waregem,BE1,Left-Back,21.5,0.7,1.57,1.03,0.76
+913660,Redouane Halhal,KV Mechelen,BE1,Centre-Back,23.9,5.0,7.2,4.85,3.37
+914562,Désiré Doué,Paris Saint-Germain,FR1,Right Winger,21.6,120.0,84.86,66.86,48.43
+914934,Henrik Meister,Pisa Sporting Club,IT1,Centre-Forward,23.2,3.8,5.96,4.11,2.98
+916623,Keisuke Goto,Sint-Truidense VV,BE1,Centre-Forward,21.6,10.0,17.37,12.32,9.42
+917778,Rémy Labeau Lascary,Stade Brestois 29,FR1,Centre-Forward,23.9,4.0,6.28,4.3,3.12
+917911,Anis Hadj Moussa,Feyenoord Rotterdam,NL1,Right Winger,24.9,23.0,20.26,14.83,11.58
+918969,Lamine Camara,AS Monaco,FR1,Central Midfield,23.0,40.0,35.88,26.08,18.69
+919262,André Luiz,Rio Ave FC,PO1,Right Winger,24.9,6.0,8.88,5.97,4.48
+919515,Jeanuël Belocian,VfL Wolfsburg,L1,Centre-Back,21.9,12.0,12.93,8.29,6.18
+920470,Tochukwu Nnadi,Zulte Waregem,BE1,Defensive Midfield,23.6,4.5,6.72,4.26,3.16
+921655,Ismaël Koné,US Sassuolo,IT1,Central Midfield,24.6,25.0,21.95,15.77,11.8
+921995,Luc De Fougerolles,FCV Dender EH,BE1,Centre-Back,21.3,1.0,2.06,1.32,0.95
+922693,Archie Gray,Tottenham Hotspur,GB1,Defensive Midfield,20.9,35.0,40.55,29.22,21.78
+922769,Lewis Miley,Newcastle United,GB1,Central Midfield,20.7,25.0,30.65,21.65,16.15
+923831,Leny Yoro,Manchester United,GB1,Centre-Back,21.2,50.0,52.74,38.87,28.41
+923838,Steve Ngoura,Cercle Brugge,BE1,Centre-Forward,21.9,5.0,9.41,6.14,4.56
+923945,Noahkai Banks,FC Augsburg,L1,Centre-Back,20.1,20.0,20.82,13.7,10.18
+924117,Finn Jeltsch,VfB Stuttgart,L1,Centre-Back,20.5,35.0,31.88,23.38,16.88
+924447,Tunde Akinsola,Avs Futebol,PO1,Left Winger,23.9,0.8,1.71,1.08,0.77
+924857,Lennon Miller,Udinese Calcio,IT1,Central Midfield,20.4,10.0,13.58,9.09,6.91
+925862,Esmir Bajraktarevic,PSV Eindhoven,NL1,Right Winger,21.9,8.0,11.26,8.2,5.92
+926389,Noé Lebreton,NEC Nijmegen,NL1,Attacking Midfield,22.7,4.0,5.9,4.23,2.98
+926491,Sem van Duijn,SC Telstar,NL1,Centre-Forward,22.8,0.8,1.76,1.15,0.83
+926952,Patrick Dorgu,Manchester United,GB1,Left Winger,22.2,35.0,36.4,26.95,19.37
+926978,Lucas Høgsberg,RC Strasbourg Alsace,FR1,Centre-Back,20.6,18.0,20.31,15.39,11.06
+926993,Victor Froholdt,FC Porto,PO1,Central Midfield,20.9,50.0,55.72,43.53,31.81
+927353,Johan Manzambi,SC Freiburg,L1,Central Midfield,21.3,50.0,46.73,33.83,24.7
+927768,Lucas Pires,Burnley FC,GB1,Left-Back,25.8,4.0,4.88,3.19,2.46
+928592,Marvin Young,Sparta Rotterdam,NL1,Centre-Back,21.3,5.0,7.03,4.87,3.49
+929494,Chukwubuikem Ikwuemesi,Oud-Heverlee Leuven,BE1,Centre-Forward,25.5,1.2,1.71,1.12,0.81
+929899,Rahim Alhassane,Real Oviedo,ES1,Left-Back,25.0,1.5,1.8,1.17,0.86
+930571,Oscar Gloukh,Ajax Amsterdam,NL1,Attacking Midfield,22.8,13.0,14.27,10.16,7.63
+930781,Pio Esposito,Inter Milan,IT1,Centre-Forward,21.6,45.0,57.12,43.47,31.73
+931160,Djaoui Cissé,Stade Rennais FC,FR1,Central Midfield,23.0,10.0,10.0,7.09,5.14
+931838,Hugo Larsson,Eintracht Frankfurt,L1,Central Midfield,22.6,28.0,22.08,15.68,11.28
+931900,Gustavo Varela,Gil Vicente FC,PO1,Centre-Forward,22.0,3.0,7.35,5.0,3.6
+932187,Sascha Britschgi,Parma Calcio 1913,IT1,Right-Back,20.4,10.0,14.27,9.68,7.25
+933900,Samuel Amo-Ameyaw,RC Strasbourg Alsace,FR1,Right Winger,20.5,8.0,11.09,7.7,5.63
+934031,Kiko,Moreirense FC,PO1,Left-Back,24.8,1.5,2.04,1.34,0.98
+934878,Jeff Ekhator,Genoa CFC,IT1,Centre-Forward,20.2,18.0,21.48,15.28,11.59
+935230,Gonzalo García,Real Madrid,ES1,Centre-Forward,22.8,30.0,34.96,25.88,18.22
+935231,Víctor Muñoz,CA Osasuna,ES1,Left Winger,23.5,30.0,28.76,19.6,14.18
+935245,Raúl Asencio,Real Madrid,ES1,Centre-Back,23.9,20.0,19.74,15.28,10.92
+935480,Martim Fernandes,FC Porto,PO1,Right-Back,21.0,12.0,15.31,10.72,7.98
+936006,Precious Ugwu,FC Volendam,NL1,Right-Back,20.9,0.5,1.1,0.7,0.51
+936581,Cherrion Valerius,NAC Breda,NL1,Right-Back,21.3,0.65,1.22,0.77,0.56
+937729,Diogo Sousa,Vitória Guimarães SC,PO1,Defensive Midfield,21.0,8.0,12.58,8.32,6.22
+937941,Thierno Barry,Everton FC,GB1,Centre-Forward,24.2,30.0,31.39,23.01,15.73
+937958,Lamine Yamal,FC Barcelona,ES1,Right Winger,19.5,200.0,113.0,89.14,64.96
+938729,Mikel Jauregizar,Athletic Bilbao,ES1,Central Midfield,23.2,30.0,24.51,17.29,12.56
+939374,Yoel Lago,Celta de Vigo,ES1,Centre-Back,22.8,4.0,5.65,3.91,2.75
+939964,Jean-Mattéo Bahoya,Eintracht Frankfurt,L1,Left Winger,21.7,25.0,23.76,16.74,12.02
+940095,Nordin Bukala,FC Volendam,NL1,Central Midfield,21.3,0.6,1.17,0.75,0.53
+942497,Jahmai Simpson-Pusey,1.FC Köln,L1,Centre-Back,21.2,9.0,10.08,6.57,4.93
+944724,Ali Youssif,FC Nantes,FR1,Centre-Back,25.5,2.5,2.9,1.97,1.47
+945021,Anan Khalaili,Union Saint-Gilloise,BE1,Right Midfield,22.4,23.0,25.4,19.15,14.09
+946883,Iván Fresneda,Sporting CP,PO1,Right-Back,22.3,15.0,16.55,11.95,8.66
+947360,Kassoum Ouattara,AS Monaco,FR1,Left-Back,22.3,12.0,14.58,9.86,7.45
+947363,Djibril Lamego,RAAL La Louvière,BE1,Centre-Back,23.9,1.5,2.44,1.58,1.11
+947404,Diogo Bezerra,Rio Ave FC,PO1,Right Winger,24.5,1.8,2.5,1.58,1.18
+948273,Mario Martín,Getafe CF,ES1,Defensive Midfield,22.9,10.0,12.79,8.56,5.87
+948275,Álvaro Rodríguez,Elche CF,ES1,Centre-Forward,22.5,10.0,13.93,9.34,6.74
+948278,Jacobo Ramón,Como 1907,IT1,Centre-Back,22.0,30.0,33.27,25.59,17.89
+948279,Chema Andrés,VfB Stuttgart,L1,Defensive Midfield,21.7,20.0,21.89,15.99,11.96
+948294,Nico Paz,Como 1907,IT1,Attacking Midfield,22.4,80.0,68.31,52.64,37.48
+949113,Pape Demba Diop,FC Toulouse,FR1,Central Midfield,23.4,9.0,10.21,6.9,5.05
+951398,Neville Ogidi Nwankwo,SC Telstar,NL1,Centre-Back,24.3,0.8,1.45,0.94,0.66
+951579,Saël Kumbedi,VfL Wolfsburg,L1,Right-Back,21.8,12.0,12.63,8.03,6.17
+952282,Afonso Moreira,Olympique Lyon,FR1,Left Winger,21.8,20.0,26.63,19.95,14.81
+953901,Santiago Mouriño,Villarreal CF,ES1,Right-Back,24.9,20.0,16.07,11.06,8.6
+955253,Bastien Meupiyou,FC Alverca,PO1,Centre-Back,20.8,7.0,11.89,7.79,5.74
+955281,Nhoa Sangui,Paris FC,FR1,Left-Back,20.9,10.0,12.25,8.45,6.28
+955357,Junior Kroupi,AFC Bournemouth,GB1,Centre-Forward,20.6,70.0,72.79,54.66,38.59
+957241,Elijah Dijkstra,AZ Alkmaar,NL1,Right-Back,20.5,6.0,7.86,5.09,3.71
+957544,Kodai Sano,NEC Nijmegen,NL1,Central Midfield,23.3,12.0,13.0,9.1,6.56
+957653,Rodrigo Mora,FC Porto,PO1,Attacking Midfield,19.7,38.0,37.01,28.22,20.57
+957874,Rômulo,RB Leipzig,L1,Centre-Forward,24.9,30.0,25.33,18.0,13.5
+959106,Weslley Patati,AZ Alkmaar,NL1,Right Winger,23.3,4.5,5.14,3.31,2.39
+961297,Rodrigo Mendoza,Elche CF,ES1,Central Midfield,21.8,20.0,21.15,13.86,10.77
+962110,Pau Cubarsí,FC Barcelona,ES1,Centre-Back,20.0,80.0,66.08,50.65,36.3
+964580,Wesley,Associazione Sportiva Roma,IT1,Right-Back,23.4,40.0,38.91,29.0,20.74
+964590,Kaique Pereira,CD Nacional,PO1,Goalkeeper,23.8,2.0,3.13,2.04,1.45
+964591,Naves,FC Alverca,PO1,Centre-Back,24.7,4.0,6.04,3.99,2.97
+969192,Ebenezer Akinsanmiro,Pisa Sporting Club,IT1,Central Midfield,22.1,7.0,9.5,6.35,4.62
+969447,Dermane Karim,FC Lorient,FR1,Attacking Midfield,23.1,2.5,3.33,2.26,1.61
+970279,Jacques Ekomié,Angers SCO,FR1,Left-Back,23.4,9.0,10.04,6.83,5.02
+971570,Endrick,Olympique Lyon,FR1,Centre-Forward,20.5,40.0,48.44,36.14,25.88
+973085,Carlos Baleba,Brighton & Hove Albion,GB1,Defensive Midfield,23.0,55.0,53.2,38.5,26.62
+973249,Jalen Blesa,Rio Ave FC,PO1,Centre-Forward,25.9,2.0,2.97,2.08,1.55
+973703,Brenner,CD Santa Clara,PO1,Right Winger,25.0,1.3,1.8,1.14,0.84
+973949,Adama Camara,Paris FC,FR1,Defensive Midfield,30.2,3.0,2.7,1.97,1.56
+974982,Ousmane Diomande,Sporting CP,PO1,Centre-Back,23.1,42.0,41.19,30.82,21.71
+977464,Arthur,Bayer 04 Leverkusen,L1,Right-Back,23.8,8.0,8.45,5.83,4.27
+978615,Mateus Pivô,Avs Futebol,PO1,Right-Back,29.1,0.3,0.6,0.38,0.3
+979551,Pathé Mboup,Stade Brestois 29,FR1,Left Winger,23.2,2.5,3.23,2.29,1.63
+979625,Paulo Vitor,Avs Futebol,PO1,Centre-Back,25.5,0.5,1.01,0.66,0.48
+980575,Oumar Ngom,US Lecce,IT1,Defensive Midfield,22.9,3.0,5.68,3.88,2.84
+981196,Joaquin Seys,Club Brugge KV,BE1,Left-Back,21.8,20.0,25.52,19.36,14.38
+982081,Oluwaseun Adewumi,Cercle Brugge,BE1,Attacking Midfield,21.9,0.8,1.47,1.0,0.7
+982575,Gustavo Sá,FC Famalicão,PO1,Attacking Midfield,22.2,25.0,25.19,17.77,12.26
+983677,Mats Rots,FC Twente Enschede,NL1,Left-Back,20.9,12.0,14.32,10.04,7.49
+984093,Thiago Balieiro,Vitória Guimarães SC,PO1,Centre-Back,23.9,1.0,1.89,1.28,0.9
+985383,Valentín Gómez,Real Betis Balompié,ES1,Centre-Back,23.6,12.0,14.76,10.44,7.69
+985683,Francisco Petrasso,Rio Ave FC,PO1,Centre-Back,25.0,1.2,1.89,1.23,0.9
+986288,Sidiki Chérif,Angers SCO,FR1,Centre-Forward,20.1,18.0,22.03,15.58,11.56
+989574,Santiago Hidalgo,FC Toulouse,FR1,Centre-Forward,21.9,6.0,11.76,8.42,5.89
+989929,Brayan Medina,CD Tondela,PO1,Centre-Back,24.9,3.0,4.57,2.9,2.16
+990148,Konstantinos Karetsas,KRC Genk,BE1,Attacking Midfield,19.2,35.0,36.88,26.03,19.43
+991054,Terry Yegbe,FC Metz,FR1,Centre-Back,26.0,3.0,3.39,2.23,1.75
+991268,Samu Aghehowa,FC Porto,PO1,Centre-Forward,22.7,45.0,51.61,41.06,28.5
+991487,Abdoul Ouattara,RC Strasbourg Alsace,FR1,Right-Back,21.2,15.0,15.99,11.12,8.17
+992686,Martial Godo,RC Strasbourg Alsace,FR1,Left Winger,23.8,22.0,24.44,17.21,12.44
+996897,Diego Gómez,Brighton & Hove Albion,GB1,Central Midfield,23.8,25.0,27.52,19.66,13.36
+997861,Kauã Santos,Eintracht Frankfurt,L1,Goalkeeper,23.8,7.0,7.65,5.18,3.78
+997903,Givairo Read,Feyenoord Rotterdam,NL1,Right-Back,20.6,25.0,22.87,16.16,12.23
+999072,Agustín Moreira,Gil Vicente FC,PO1,Right Winger,25.6,1.0,1.5,0.97,0.72
+1000674,Gianluca Prestianni,SL Benfica,PO1,Right Winger,21.0,20.0,26.29,19.54,14.26
+1002305,Sondre Ørjasæter,FC Twente Enschede,NL1,Left Winger,23.1,7.0,9.56,6.68,4.76
+1004301,Jérémy Jacquet,Stade Rennais FC,FR1,Centre-Back,21.5,55.0,50.74,37.75,26.98
+1004619,Dehmaine Tabibou,FC Nantes,FR1,Central Midfield,21.8,5.0,6.56,4.51,3.3
+1004681,Tony Strata,Vitória Guimarães SC,PO1,Right-Back,22.4,2.0,3.06,1.98,1.42
+1004725,William Gomes,FC Porto,PO1,Right Winger,20.8,25.0,30.28,22.41,16.17
+1005165,Giovane,Hellas Verona,IT1,Centre-Forward,23.1,12.0,17.0,11.32,8.57
+1005240,Christian Mawissa,AS Monaco,FR1,Centre-Back,21.7,15.0,16.36,12.24,8.94
+1005575,Vitor Reis,Girona FC,ES1,Centre-Back,21.0,30.0,30.8,21.35,15.5
+1005649,Murillo,Nottingham Forest,GB1,Centre-Back,24.5,50.0,48.28,34.13,25.56
+1006411,Jaydee Canvot,Crystal Palace,GB1,Centre-Back,20.5,28.0,29.98,21.35,15.74
+1009596,Junior Diaz,Stade Brestois 29,FR1,Centre-Back,23.5,6.0,8.51,5.85,4.26
+1011131,Josh King,Fulham FC,GB1,Attacking Midfield,20.0,25.0,28.07,19.62,14.06
+1011200,Junior Mwanga,FC Nantes,FR1,Defensive Midfield,23.7,6.0,7.52,5.09,3.68
+1012534,Yankuba Minteh,Brighton & Hove Albion,GB1,Right Winger,22.5,45.0,43.87,30.18,20.62
+1012564,Rayan,AFC Bournemouth,GB1,Right Winger,20.5,60.0,61.56,44.41,31.85
+1015624,Óscar Perea,Avs Futebol,PO1,Left Winger,21.3,1.5,2.52,1.66,1.17
+1016015,Ngal'ayel Mukau,LOSC Lille,FR1,Defensive Midfield,22.2,15.0,17.41,13.11,9.42
+1018259,Gift Orban,Hellas Verona,IT1,Centre-Forward,24.5,7.0,10.22,6.78,5.23
+1018938,Jon Martín,Real Sociedad,ES1,Centre-Back,20.7,25.0,25.83,18.01,13.15
+1019174,Matte Smets,KRC Genk,BE1,Centre-Back,23.0,10.0,15.55,10.72,7.58
+1020191,Ismaëlo Ganiou,RC Lens,FR1,Centre-Back,21.8,20.0,23.75,17.95,13.03
+1029619,Amando Lapage,KVC Westerlo,BE1,Centre-Back,22.2,0.8,1.64,1.09,0.75
+1030663,Yuto Tsunashima,Royal Antwerp FC,BE1,Centre-Back,26.4,1.5,1.95,1.21,0.92
+1032280,Oso,Sevilla FC,ES1,Left-Back,23.5,10.0,11.71,7.41,5.6
+1034853,Nobel Mendy,Rayo Vallecano,ES1,Centre-Back,22.4,7.5,9.94,6.75,4.83
+1035765,Ilyas Ansah,1.FC Union Berlin,L1,Centre-Forward,22.2,12.0,14.6,9.47,7.03
+1038950,Karl Etta Eyong,Levante UD,ES1,Centre-Forward,23.3,15.0,18.02,12.12,9.23
+1043646,Christian Ordóñez,Parma Calcio 1913,IT1,Central Midfield,22.5,6.5,8.61,6.0,4.38
+1045972,Mario Dorgeles,SC Braga,PO1,Right Midfield,22.4,10.0,13.26,9.28,6.53
+1047860,Gustavo Silva,Vitória Guimarães SC,PO1,Right Winger,27.6,4.0,4.22,2.72,2.17
+1053206,Oumar Camara,Vitória Guimarães SC,PO1,Left Winger,19.7,8.0,13.47,9.02,6.79
+1055055,Mauricio Benítez,Royal Antwerp FC,BE1,Defensive Midfield,23.0,2.5,3.79,2.48,1.8
+1057316,Franco Mastantuono,Real Madrid,ES1,Right Winger,19.4,45.0,38.37,28.62,21.01
+1057857,Marwan Al-Sahafi,Royal Antwerp FC,BE1,Left Winger,22.9,1.0,1.66,1.1,0.77
+1061122,Adrián Liso,Getafe CF,ES1,Left Winger,21.8,3.0,5.53,3.73,2.7
+1061282,Assane Diao,Como 1907,IT1,Left Winger,21.4,30.0,28.87,21.21,15.41
+1061336,Pau Navarro,Villarreal CF,ES1,Centre-Back,21.7,15.0,16.11,11.95,8.74
+1061975,Mathias de Amorim,FC Famalicão,PO1,Central Midfield,22.1,10.0,13.79,9.15,6.41
+1063292,Deniz Gül,FC Porto,PO1,Centre-Forward,22.5,5.0,9.09,6.76,4.97
+1063338,Carlos Espí,Levante UD,ES1,Centre-Forward,21.5,20.0,25.38,18.89,13.86
+1063340,Kareem Tunde,Levante UD,ES1,Right Winger,21.4,2.0,2.7,1.77,1.29
+1064184,Ayoni Santos,Sparta Rotterdam,NL1,Attacking Midfield,21.5,2.0,2.53,1.66,1.17
+1064471,Fer López,Celta de Vigo,ES1,Attacking Midfield,22.6,16.0,14.29,9.59,7.06
+1064871,Joaquín Panichelli,RC Strasbourg Alsace,FR1,Centre-Forward,24.3,35.0,37.2,27.93,19.26
+1065761,Guilherme Neiva,Avs Futebol,PO1,Left Winger,25.8,0.3,0.91,0.57,0.43
+1067904,Bazoumana Touré,TSG 1899 Hoffenheim,L1,Left Winger,20.9,40.0,39.3,27.82,20.28
+1072238,Pedro Carvalho,GD Estoril Praia,PO1,Right-Back,23.9,0.8,1.52,0.98,0.7
+1073748,Kacper Potulski,1.FSV Mainz 05,L1,Centre-Back,19.2,18.0,19.41,12.73,9.64
+1074496,Juanse Rodríguez,CD Tondela,PO1,Defensive Midfield,20.8,1.0,2.22,1.46,1.04
+1074628,Arthur Avom,FC Lorient,FR1,Central Midfield,22.1,20.0,21.42,15.17,10.63
+1075147,Lennart Karl,Bayern Munich,L1,Attacking Midfield,18.9,60.0,55.1,41.94,30.4
+1076815,Javi Rodríguez,Celta de Vigo,ES1,Centre-Back,23.6,18.0,19.17,14.21,10.19
+1077175,Honest Ahanor,Atalanta BC,IT1,Centre-Back,18.9,30.0,33.24,24.23,17.78
+1078163,Ayden Heaven,Manchester United,GB1,Centre-Back,20.3,30.0,33.44,24.61,18.22
+1078350,Ayoub Oufkir,Sparta Rotterdam,NL1,Right Winger,21.0,3.0,5.0,3.31,2.39
+1082582,Gustavo Mancha,Rio Ave FC,PO1,Centre-Back,22.5,1.5,2.65,1.75,1.23
+1082774,Amorim,FC Alverca,PO1,Central Midfield,21.7,8.0,10.71,6.87,5.11
+1083239,Henrique Silva,CD Santa Clara,PO1,Centre-Back,21.3,0.5,1.34,0.9,0.64
+1084638,Karim Coulibaly,SV Werder Bremen,L1,Centre-Back,19.7,28.0,26.6,17.54,12.84
+1086636,Gabriel Moscardo,SC Braga,PO1,Defensive Midfield,21.3,7.0,11.69,8.38,6.17
+1088199,Arsène Kouassi,FC Lorient,FR1,Left-Back,23.0,15.0,18.51,12.53,9.16
+1093626,Robinho,CF Estrela Amadora,PO1,Central Midfield,24.4,0.6,1.19,0.75,0.55
+1094885,Otávio,CF Estrela Amadora,PO1,Centre-Back,21.1,1.5,2.81,1.84,1.3
+1097139,Ayyoub Bouaddi,LOSC Lille,FR1,Central Midfield,19.3,50.0,46.4,35.02,25.19
+1103958,Prosper Peter,Angers SCO,FR1,Centre-Forward,19.4,15.0,18.32,13.2,9.9
+1105532,Jorthy Mokio,Ajax Amsterdam,NL1,Defensive Midfield,18.9,8.0,12.04,8.39,6.42
+1105541,Nathan De Cat,RSC Anderlecht,BE1,Central Midfield,18.5,27.0,28.74,19.42,14.28
+1111063,Sean Steur,Ajax Amsterdam,NL1,Central Midfield,19.0,7.0,9.64,6.44,4.83
+1111589,El Hadji Malick Diouf,West Ham United,GB1,Left-Back,22.1,28.0,31.79,21.68,15.96
+1111777,Sadibou Sané,FC Metz,FR1,Centre-Back,22.6,7.0,9.46,6.47,4.73
+1112449,Tiago Gabriel,US Lecce,IT1,Centre-Back,22.1,15.0,18.33,13.0,9.5
+1113451,Kojo Peprah Oppong,OGC Nice,FR1,Centre-Back,22.6,10.0,13.57,9.16,6.92
+1119456,Louis Leroux,FC Nantes,FR1,Attacking Midfield,21.0,10.0,11.23,7.35,5.46
+1121298,Juma Bah,OGC Nice,FR1,Centre-Back,20.8,10.0,14.13,9.64,7.24
+1124136,Ángel Pérez,Deportivo Alavés,ES1,Right Winger,24.6,3.0,4.23,2.82,2.09
+1124880,Andreas Verstraeten,Royal Antwerp FC,BE1,Centre-Back,21.0,1.0,2.09,1.35,0.99
+1130514,Samir El Mourabet,RC Strasbourg Alsace,FR1,Central Midfield,21.3,22.0,24.73,17.45,12.7
+1134251,Abdelhamid Ait Boudlal,Stade Rennais FC,FR1,Centre-Back,20.8,12.0,16.95,12.27,9.04
+1142631,Jerolldino Bergraaf,Excelsior Rotterdam,NL1,Centre-Forward,20.5,0.3,0.97,0.63,0.45
+1144700,Matías Moreno,Levante UD,ES1,Centre-Back,23.3,6.0,8.08,5.42,3.86
+1159864,Mariano Troilo,Parma Calcio 1913,IT1,Centre-Back,23.6,10.0,12.84,8.81,6.57
+1168219,Said El Mala,1.FC Köln,L1,Left Winger,20.4,45.0,43.35,31.34,22.88
+1175048,Robin van Cruijsen,FC Volendam,NL1,Attacking Midfield,20.9,1.2,2.0,1.3,0.92
+1176295,Pape Moussa Fall,RAAL La Louvière,BE1,Centre-Forward,22.5,3.5,6.95,4.96,3.45
+1178489,Alpha Touré,FC Metz,FR1,Defensive Midfield,21.0,5.0,8.28,5.66,4.13
+1182738,Abdoulaye Faye,FC Lorient,FR1,Centre-Back,22.3,4.5,6.88,4.95,3.44
+1185888,Ibrahim Mbaye,Paris Saint-Germain,FR1,Right Winger,19.0,30.0,30.84,22.67,16.47
+1187942,Khalis Merah,Olympique Lyon,FR1,Central Midfield,19.9,15.0,18.04,12.79,9.54
+1189172,Ruud Nijstad,FC Twente Enschede,NL1,Centre-Back,19.0,10.0,13.67,9.28,6.84
+1190411,Jesús Rodríguez,Como 1907,IT1,Left Winger,21.2,30.0,35.18,26.81,19.39
+1191154,Ibrahima Ba,FC Famalicão,PO1,Centre-Back,21.6,12.0,17.05,11.41,8.48
+1191444,Dayann Methalie,FC Toulouse,FR1,Left-Back,20.9,18.0,21.26,14.75,11.08
+1200427,Alexis Vossah,FC Toulouse,FR1,Central Midfield,18.9,15.0,17.08,11.9,8.62
+1219689,Landerson,Moreirense FC,PO1,Left Winger,20.1,1.0,2.21,1.47,1.05
+1228231,Juan Rodríguez,Cagliari Calcio,IT1,Centre-Back,21.6,10.0,14.17,9.73,7.4
+1230661,Mateus Mané,Wolverhampton Wanderers,GB1,Attacking Midfield,19.3,20.0,23.52,16.01,11.95
+1233680,Emmanuel Kakou,Cercle Brugge,BE1,Centre-Back,21.5,2.0,3.3,2.12,1.54
+1241207,Tylel Tati,FC Nantes,FR1,Centre-Back,19.0,25.0,27.31,19.05,13.98
+1241211,Rudy Matondo,Paris FC,FR1,Central Midfield,18.8,20.0,21.52,15.6,11.29
+1241219,Kaly,Casa Pia AC,PO1,Centre-Back,23.1,0.4,1.12,0.74,0.52
+1255744,Lushendry Martes,Sparta Rotterdam,NL1,Right-Back,18.7,3.0,4.71,3.07,2.24
+1285174,Hyllarion Goore,KAA Gent,BE1,Centre-Forward,21.4,4.0,8.59,5.83,4.19
+1292917,Djé,CD Santa Clara,PO1,Central Midfield,23.6,0.8,1.57,1.01,0.72
+1301775,Jan Virgili,RCD Mallorca,ES1,Left Winger,20.5,15.0,18.77,12.8,9.86
+1310437,Joseph Opoku,Zulte Waregem,BE1,Left Winger,21.4,4.5,8.69,5.75,4.34
+1332184,Jerry Afriyie,RAAL La Louvière,BE1,Centre-Forward,20.1,1.2,2.47,1.66,1.17
+1364454,Christian Kofane,Bayer 04 Leverkusen,L1,Centre-Forward,20.5,40.0,44.51,33.55,24.28
+1390649,Yan Diomande,RB Leipzig,L1,Left Winger,20.2,90.0,71.41,53.25,38.03
+1396595,Renato Nhaga,Casa Pia AC,PO1,Central Midfield,19.8,6.0,9.5,6.21,4.49
