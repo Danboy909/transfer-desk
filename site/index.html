@@ -178,8 +178,20 @@
 
 <section id="january" class="forecast">
   <div class="wrap">
-    <h2>Forecasts for January 2027, made before the window opened</h2>
+    <h2>January 2027: the model against the market</h2>
     <p class="intro" id="jan-text"></p>
+    <div class="seg" id="jan-toggle" role="group" aria-label="Window"><button type="button" data-v="live">January 2027, live</button><button type="button" data-v="rehearsal">January 2026, replayed</button></div>
+    <p id="jan-status"></p>
+    <div class="board" id="jan-board"></div>
+    <div id="jan-deals">
+      <div class="keys"><span><i class="k-dot"></i>Model’s forecast</span><span><i class="k-dot june"></i>June price</span><span><i class="k-dash"></i>What the club really paid</span></div>
+      <div id="c-jan" class="chart"></div>
+      <button type="button" id="jan-more"></button>
+      <p class="note">Read ½ as half the real fee and 2× as double. A hollow dot is off the scale. Loans, free transfers and undisclosed fees don’t count.</p>
+      <details id="jan-src"><summary>Where the fees come from</summary><ul></ul></details>
+    </div>
+    <ul id="jan-wait"></ul>
+    <h3 class="gap">Players linked with a move</h3>
     <div class="scroll"><table id="t-jan"><thead><tr><th>Player</th><th>Linked with</th><th class="n">Forecast fee</th><th class="n">80% range</th><th class="n">June price</th></tr></thead><tbody></tbody></table></div>
     <p class="note" id="jan-note"></p>
   </div>

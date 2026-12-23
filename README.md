@@ -55,6 +55,8 @@ Same buying club, same kind of player, same contract and market value: is the fe
 
 Before the January 2027 window opened, this project fixed a fee forecast for all 2,370 players, along with the scoring rules. They will be scored in February, whatever the result: [predictions/](predictions/README.md).
 
+A running score is on the [website](https://danboy909.github.io/transfer-desk/#january), using press fees until then: [predictions/live/](predictions/live/README.md). Replayed on January 2026's 41 deals, the model was closer than the June price in 28, with a typical error of 37% against 60%. (The figure published with the forecasts was 36%; a few records have been cleaned since.)
+
 ## Run it
 
 ```bash
@@ -65,6 +67,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/market.py         # fund backtest, club trading, money flows
 .venv/bin/python src/myths.py          # nine transfer myths
 .venv/bin/python src/directors.py      # sporting directors, skill or luck
+.venv/bin/python src/live_january.py rehearse && .venv/bin/python src/live_january.py build   # January scoreboard
 .venv/bin/python src/export_site.py    # refresh the website's data
 .venv/bin/python -m pytest             # data and result checks
 ```
@@ -92,6 +95,7 @@ LightGBM on a Mac may need `brew install libomp`.
 | `data/ref/` | Hand-made reference files with sources: directors and their dates, players who died under contract |
 | `src/market.py` | Fund backtest against random picks, resale check, club trading, big-league premium |
 | `src/predict_january.py`, `src/score_january.py` | Makes the January 2027 forecasts, then scores them |
+| `src/live_january.py` | Spots January deals on Wikipedia, logs their fees with a source, and keeps the running score |
 | `site/` | Static website, no server needed |
 | `tests/` | Known deals, no future information, honest ranges, stable results |
 

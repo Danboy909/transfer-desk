@@ -17,6 +17,7 @@ for w in json.loads((ROOT / "predictions" / "watchlist.json").read_text()):
     watch.append({"name": w["name"], "club": w["club"], "linked": w["linked"], "source": w["source"], "outlet": w["outlet"],
                   "fee": float(r[f"fee_{w['buyer_type']}_m"]), "june": float(r["june_2026_value_m"])})
 january = {"fixed_on": "23 December 2026", "players": meta["players"], "replay": meta["replay_of_past_januaries"], "repo": REPO,
+           "live": read("january_live"), "rehearsal": read("january_rehearsal"),
            "watchlist": sorted(watch, key=lambda w: -w["fee"])}
 
 graded = read("directors")
