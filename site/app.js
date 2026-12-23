@@ -133,7 +133,7 @@ chart("#c-q3", (w) => intervals(w, [["Raw average gap", hg["raw gap"]], ["Compar
 /* ---------- player screen ---------- */
 const P = players.players.map((p) => ({ ...p, gap: 100 * (p.model / p.value - 1), key: (p.name + " " + p.club).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() }));
 const sl = models.screen_like_for_like, tops = Object.values(sl.top_fifth_excess_pct);
-$("#screen-text").textContent = `Tested on six past seasons, the fifth of players the model liked most gained ${Math.min(...tops).toFixed(0)}% to ${Math.max(...tops).toFixed(0)}% more value over the next year than players of the same age and price. Treat it as a list to scout, not a list to buy: only ${sl.share_rising_top.toFixed(0)}% of those picks actually went up, against ${sl.share_rising_all.toFixed(0)}% of everyone.`;
+$("#screen-text").textContent = `Tested on six past seasons, the fifth of players the model liked most gained ${Math.min(...tops).toFixed(0)}% to ${Math.max(...tops).toFixed(0)}% more value over the next year than players of the same age and price. Treat it as a list to scout, not a list to buy: only ${sl.share_rising_top.toFixed(0)}% of those picks actually went up, ${Math.abs(sl.share_rising_top - sl.share_rising_all) < 1 ? "the same as everyone else" : `against ${sl.share_rising_all.toFixed(0)}% of everyone`}.`;
 const opts = Object.entries(LEAGUE).map(([k, n]) => `<option value="${k}">${n}</option>`).join("");
 $("#f-league").innerHTML = `<option value="">All</option>` + opts;
 let shown = 25, current = null;

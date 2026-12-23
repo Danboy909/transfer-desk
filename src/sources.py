@@ -12,6 +12,7 @@ from pathlib import Path
 import html
 import io
 import re
+import time
 import urllib.request
 import zipfile
 
@@ -31,15 +32,32 @@ EA = {"fc24": "stefanoleone992/ea-sports-fc-24-complete-player-dataset", "fc25":
 SQUADS = {2019: "1335777", 2022: "2786707", 2025: "4407896/202526-premier-league-squad-lists", 2026: "4706139/see-all-the-202627-premier-league-squad-lists"}
 
 
+def download(url, target, tries=4):
+    """Download to a temporary name first, so a broken download never looks complete."""
+    partial = target.with_name(target.name + ".part")
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r, open(partial, "wb") as out:
+                size = 0
+                while chunk := r.read(1 << 20):
+                    size += out.write(chunk)
+                if r.length:   # bytes the server promised but never sent
+                    raise OSError(f"{target.name} stopped after {size:,} bytes")
+            partial.rename(target)
+            return
+        except OSError as e:
+            if attempt == tries - 1:
+                raise
+            print(f"retrying {target.name}: {e}")
+            time.sleep(2 ** (attempt + 1))
+
+
 def fetch(url, name):
     f = CACHE / name
     if not f.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=120) as r, open(f.with_suffix(".part"), "wb") as out:
-            while chunk := r.read(1 << 20):
-                out.write(chunk)
-        f.with_suffix(".part").rename(f)
+        download(url, f)
     return f
 
 

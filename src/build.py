@@ -5,7 +5,6 @@
 from pathlib import Path
 import os
 import time
-import urllib.request
 
 import duckdb
 
@@ -25,12 +24,7 @@ def download() -> None:
         if target.exists():
             continue
         print(f"downloading {t} ...")
-        partial = target.with_suffix(".part")
-        req = urllib.request.Request(f"{SOURCE}/{t}.csv.gz", headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=60) as r, open(partial, "wb") as f:
-            while chunk := r.read(1 << 20):
-                f.write(chunk)
-        partial.rename(target)
+        sources.download(f"{SOURCE}/{t}.csv.gz", target)
 
 
 def build() -> None:
