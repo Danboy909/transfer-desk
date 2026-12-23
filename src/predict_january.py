@@ -34,6 +34,9 @@ def summary(err_ln):
 
 
 def main():
+    if (OUT / "january_2027.csv").exists():
+        raise SystemExit("The January 2027 forecasts are already published and must not change. "
+                         "To reproduce them, check out commit a428ac7 and delete the file first.")
     c = con()
     d = c.execute("SELECT * FROM stale_transfer_features ORDER BY transfer_id").df()
     d["ln_fee"], d["ln_june"], d["winter"] = np.log(d.fee_eur), np.log(d.june_value_eur), d.is_winter.astype(float)

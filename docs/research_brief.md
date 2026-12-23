@@ -37,9 +37,17 @@ This is an absence of evidence, not proof of absence. With 94 homegrown signings
 
 Partly. A LightGBM model prices each player from age, output, minutes, club and league. On the unseen 2025/26 season its typical error was 33%, against 67% for guessing the league average.
 
-In six past seasons, the fifth of players it rated furthest above their price gained 7% to 12% more value the next year than players of the same age and price. But only 32% of them rose in value, against 30% of all players. It narrows a scouting list. It doesn't pick winners.
+In six past seasons, the fifth of players it rated furthest above their price gained 7% to 11% more value the next year than players of the same age and price. But only 31% of them rose in value, against 30% of all players. It narrows a scouting list. It doesn't pick winners.
 
 It also doesn't replace market judgement. For predicting actual fees, Transfermarkt's own estimate (35% typical error) beats performance data alone (47%), and combining them helps only slightly (33%).
+
+**Run as a fund.** Each summer from 2020 to 2025, we bought the 20 players under 24 (€2m to €30m) that the model rated furthest above their price. A year later they were worth 66% more on average, against 35% for all similar players. The picks were ahead in five of six years, but a few big winners did much of the work. Real sales partly back this up: among 767 players later sold, the third the model liked most went for 25% above their earlier price, and the third it liked least for no more than theirs.
+
+## Who gets their money back?
+
+Take every paid signing from 2021/22 to 2024/25, and add up sale fees plus the current value of players still there. Belgian clubs have €1.91 per €1 spent, Portuguese €1.74 and Dutch €1.73. Premier League clubs have €0.97. Manchester United have €0.53.
+
+The small leagues' business is selling upward. For a player of the same age, form and market value, their clubs get 46% more from a big-five buyer (CI: 18% to 79%).
 
 ## What this can't tell you
 

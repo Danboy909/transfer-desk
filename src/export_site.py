@@ -19,7 +19,7 @@ for w in json.loads((ROOT / "predictions" / "watchlist.json").read_text()):
 january = {"fixed_on": "23 December 2026", "players": meta["players"], "replay": meta["replay_of_past_januaries"], "repo": REPO,
            "watchlist": sorted(watch, key=lambda w: -w["fee"])}
 
-data = {"january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
+data = {"market": read("market"), "january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
 text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 (ROOT / "site" / "data.js").write_text("window.DATA=" + text + ";\n")
 print(f"site/data.js {len(text) / 1e3:.0f} KB")

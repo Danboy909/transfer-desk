@@ -6,6 +6,13 @@ WITH apps AS (
            a.competition_id IN ('CL', 'EL', 'UCOL') AS europe
     FROM raw.appearances a JOIN raw.games g USING (game_id) LEFT JOIN leagues l ON l.league_id = g.competition_id
     WHERE a.competition_id NOT IN ('FIWC', 'AFCN')
+      -- 2019/20 ran into August 2020. Without this, a June 2020 price would be compared with July football.
+      AND a.date <= make_date(g.season + 1, 6, 30)
+), club_form AS (
+    SELECT club_id, season, avg(CASE WHEN gf > ga THEN 3 WHEN gf = ga THEN 1 ELSE 0 END) AS points_per_game, avg(gf - ga) AS goal_diff_per_game
+    FROM (SELECT home_club_id AS club_id, season, competition_id, date, home_club_goals AS gf, away_club_goals AS ga FROM raw.games
+          UNION ALL SELECT away_club_id, season, competition_id, date, away_club_goals, home_club_goals FROM raw.games) s
+    JOIN leagues l ON l.league_id = s.competition_id WHERE date <= make_date(season + 1, 6, 30) GROUP BY ALL
 ), club AS (    -- the league club they played most for
     SELECT player_id, season, club_id, league_id, sum(minutes_played) AS m FROM apps WHERE league_id IS NOT NULL GROUP BY player_id, season, club_id, league_id
     QUALIFY row_number() OVER (PARTITION BY player_id, season ORDER BY m DESC, club_id) = 1
@@ -24,7 +31,7 @@ WITH apps AS (
            p.contract_expires_snapshot, date_diff('day', p.date_of_birth, make_date(f.season + 1, 6, 30)) / 365.25 AS age,
            cs.points_per_game AS club_ppg, cs.goal_diff_per_game AS club_gd, make_date(f.season + 1, 6, 30) AS season_end
     FROM form f JOIN club c USING (player_id, season) JOIN leagues l USING (league_id) JOIN players p USING (player_id)
-    JOIN club_seasons cs ON cs.club_id = c.club_id AND cs.season = f.season
+    JOIN club_form cs ON cs.club_id = c.club_id AND cs.season = f.season
     WHERE l.tier <> 'Other' AND f.league_minutes >= 900 AND p.date_of_birth IS NOT NULL AND p.position IS NOT NULL
 )
 SELECT b.*, k.name AS club, v.value_eur, v.valued_on

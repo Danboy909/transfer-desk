@@ -140,6 +140,10 @@ def player_model(out):
     d["pred"] += d["shift"]
     d["gap"] = d.pred - d.ln_v
 
+    # Every price here came from a model trained only on earlier seasons. src/market.py invests on it.
+    d.loc[d.season >= 2019, ["player_id", "season", "name", "club", "league_id", "position", "age", "value_eur", "pred", "gap"]].to_csv(
+        ROOT / "data" / "player_history.csv", index=False)
+
     # Does the gap mean anything? Look at what happened to value over the NEXT season.
     v = c.execute("""SELECT f.player_id, f.season, v.value_eur AS next_value FROM player_value_features f
                      ASOF JOIN valuations v ON v.player_id = f.player_id AND v.valued_on <= (f.season_end + INTERVAL 1 YEAR)::DATE

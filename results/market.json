@@ -1,0 +1,2664 @@
+{
+ "price_check": {
+  "deals": 1447,
+  "share_of_gap_in_real_fee": 0.05,
+  "lo": -0.02,
+  "hi": 0.12,
+  "typical_markup_by_gap_fifth_pct": [
+   -5.3,
+   -10.3,
+   -7.3,
+   -10.3,
+   -6.5
+  ]
+ },
+ "resale_check": {
+  "sales": 767,
+  "coef": 0.2,
+  "lo": 0.04,
+  "hi": 0.35,
+  "median_fee_gain_by_gap_third_pct": {
+   "low": 0.0,
+   "middle": 18.6,
+   "high": 25.0
+  }
+ },
+ "fund": {
+  "years": [
+   {
+    "bought": 2020,
+    "pool": 326,
+    "model_pct": 94.2,
+    "pool_pct": 40.2,
+    "random_p5": 11.8,
+    "random_p95": 72.4,
+    "beats_random_pct": 99.4,
+    "model_median_pct": 75.0,
+    "pool_median_pct": 15.6,
+    "winners": 16,
+    "picks": [
+     {
+      "name": "Borja Mayoral",
+      "from": 3.2,
+      "to": 14.0
+     },
+     {
+      "name": "Christoph Baumgartner",
+      "from": 5.4,
+      "to": 22.0
+     },
+     {
+      "name": "Daichi Kamada",
+      "from": 8.0,
+      "to": 25.0
+     },
+     {
+      "name": "Bremer",
+      "from": 3.5,
+      "to": 10.0
+     },
+     {
+      "name": "Keven Schlotterbeck",
+      "from": 2.8,
+      "to": 7.5
+     },
+     {
+      "name": "Steven Alzate",
+      "from": 2.3,
+      "to": 6.0
+     },
+     {
+      "name": "Marco Friedl",
+      "from": 3.2,
+      "to": 7.5
+     },
+     {
+      "name": "Florian Neuhaus",
+      "from": 17.5,
+      "to": 35.0
+     },
+     {
+      "name": "Harvey Barnes",
+      "from": 17.5,
+      "to": 35.0
+     },
+     {
+      "name": "Enes Ünal",
+      "from": 4.0,
+      "to": 7.0
+     },
+     {
+      "name": "Aaron Connolly",
+      "from": 4.0,
+      "to": 7.0
+     },
+     {
+      "name": "Diogo Jota",
+      "from": 28.0,
+      "to": 45.0
+     },
+     {
+      "name": "Ibrahima Sissoko",
+      "from": 4.8,
+      "to": 5.5
+     },
+     {
+      "name": "Luiz Felipe",
+      "from": 16.0,
+      "to": 18.0
+     },
+     {
+      "name": "Dani de Wit",
+      "from": 2.7,
+      "to": 3.0
+     },
+     {
+      "name": "Víctor Gómez",
+      "from": 2.3,
+      "to": 2.5
+     },
+     {
+      "name": "Francesco Cassata",
+      "from": 2.4,
+      "to": 2.2
+     },
+     {
+      "name": "Alexis De Sart",
+      "from": 2.0,
+      "to": 1.8
+     },
+     {
+      "name": "Arnaud Lusamba",
+      "from": 2.4,
+      "to": 2.0
+     },
+     {
+      "name": "Siebe Schrijvers",
+      "from": 4.0,
+      "to": 2.2
+     }
+    ]
+   },
+   {
+    "bought": 2021,
+    "pool": 393,
+    "model_pct": 22.2,
+    "pool_pct": 24.7,
+    "random_p5": -1.0,
+    "random_p95": 58.6,
+    "beats_random_pct": 48.6,
+    "model_median_pct": 0.0,
+    "pool_median_pct": 0.0,
+    "winners": 9,
+    "picks": [
+     {
+      "name": "Emmanuel Dennis",
+      "from": 5.0,
+      "to": 14.0
+     },
+     {
+      "name": "Cheick Doucouré",
+      "from": 6.0,
+      "to": 15.0
+     },
+     {
+      "name": "Luke Thomas",
+      "from": 5.0,
+      "to": 12.0
+     },
+     {
+      "name": "Jan Thielmann",
+      "from": 4.0,
+      "to": 7.5
+     },
+     {
+      "name": "Mitchel Bakker",
+      "from": 10.0,
+      "to": 14.0
+     },
+     {
+      "name": "Josip Brekalo",
+      "from": 12.0,
+      "to": 15.0
+     },
+     {
+      "name": "Brahim Díaz",
+      "from": 15.0,
+      "to": 18.0
+     },
+     {
+      "name": "Pedro Pereira",
+      "from": 2.0,
+      "to": 2.3
+     },
+     {
+      "name": "Sven Botman",
+      "from": 28.0,
+      "to": 30.0
+     },
+     {
+      "name": "Elvis Rexhbecaj",
+      "from": 4.0,
+      "to": 4.0
+     },
+     {
+      "name": "Dara O'Shea",
+      "from": 3.0,
+      "to": 3.0
+     },
+     {
+      "name": "Daniel James",
+      "from": 18.0,
+      "to": 18.0
+     },
+     {
+      "name": "Alexis Saelemaekers",
+      "from": 18.0,
+      "to": 17.0
+     },
+     {
+      "name": "Jérémy Doku",
+      "from": 22.0,
+      "to": 20.0
+     },
+     {
+      "name": "Steven Bergwijn",
+      "from": 22.0,
+      "to": 18.0
+     },
+     {
+      "name": "Yan Eteki",
+      "from": 2.0,
+      "to": 1.5
+     },
+     {
+      "name": "Lennart Czyborra",
+      "from": 3.5,
+      "to": 2.3
+     },
+     {
+      "name": "Marco John",
+      "from": 4.0,
+      "to": 2.5
+     },
+     {
+      "name": "Domagoj Bradarić",
+      "from": 6.0,
+      "to": 3.5
+     },
+     {
+      "name": "Aymen Barkok",
+      "from": 3.5,
+      "to": 1.8
+     }
+    ]
+   },
+   {
+    "bought": 2022,
+    "pool": 379,
+    "model_pct": 67.6,
+    "pool_pct": 41.3,
+    "random_p5": 8.1,
+    "random_p95": 86.5,
+    "beats_random_pct": 86.6,
+    "model_median_pct": 5.6,
+    "pool_median_pct": 6.7,
+    "winners": 10,
+    "picks": [
+     {
+      "name": "Jakub Kiwior",
+      "from": 3.0,
+      "to": 25.0
+     },
+     {
+      "name": "Kiernan Dewsbury-Hall",
+      "from": 8.0,
+      "to": 25.0
+     },
+     {
+      "name": "Mads Roerslev",
+      "from": 2.5,
+      "to": 6.0
+     },
+     {
+      "name": "Alexis Flips",
+      "from": 2.5,
+      "to": 6.0
+     },
+     {
+      "name": "Osman Bukari",
+      "from": 3.0,
+      "to": 6.5
+     },
+     {
+      "name": "David Da Costa",
+      "from": 4.5,
+      "to": 8.0
+     },
+     {
+      "name": "Dion Lopy",
+      "from": 2.5,
+      "to": 4.0
+     },
+     {
+      "name": "Doğan Alemdar",
+      "from": 3.5,
+      "to": 4.0
+     },
+     {
+      "name": "Brahim Díaz",
+      "from": 18.0,
+      "to": 20.0
+     },
+     {
+      "name": "Ben Johnson",
+      "from": 9.0,
+      "to": 10.0
+     },
+     {
+      "name": "Batista Mendy",
+      "from": 3.0,
+      "to": 3.0
+     },
+     {
+      "name": "Víctor Chust",
+      "from": 2.5,
+      "to": 2.5
+     },
+     {
+      "name": "Pepelu",
+      "from": 3.0,
+      "to": 3.0
+     },
+     {
+      "name": "Tanguy Coulibaly",
+      "from": 2.5,
+      "to": 2.5
+     },
+     {
+      "name": "Trevoh Chalobah",
+      "from": 20.0,
+      "to": 18.0
+     },
+     {
+      "name": "Alexis Saelemaekers",
+      "from": 17.0,
+      "to": 15.0
+     },
+     {
+      "name": "Luca Kilian",
+      "from": 4.5,
+      "to": 3.5
+     },
+     {
+      "name": "Mitchell van Bergen",
+      "from": 2.0,
+      "to": 1.2
+     },
+     {
+      "name": "Iké Ugbo",
+      "from": 5.0,
+      "to": 3.0
+     },
+     {
+      "name": "Dani Gómez",
+      "from": 2.5,
+      "to": 1.5
+     }
+    ]
+   },
+   {
+    "bought": 2023,
+    "pool": 375,
+    "model_pct": 100.6,
+    "pool_pct": 33.6,
+    "random_p5": 6.9,
+    "random_p95": 66.3,
+    "beats_random_pct": 99.8,
+    "model_median_pct": 45.0,
+    "pool_median_pct": 11.1,
+    "winners": 12,
+    "picks": [
+     {
+      "name": "Yan Couto",
+      "from": 4.0,
+      "to": 25.0
+     },
+     {
+      "name": "Cyril Ngonge",
+      "from": 2.0,
+      "to": 12.0
+     },
+     {
+      "name": "Hugo Duro",
+      "from": 4.0,
+      "to": 16.0
+     },
+     {
+      "name": "Lesley Ugochukwu",
+      "from": 9.0,
+      "to": 25.0
+     },
+     {
+      "name": "Jon Pacheco",
+      "from": 6.0,
+      "to": 15.0
+     },
+     {
+      "name": "Eric García",
+      "from": 10.0,
+      "to": 20.0
+     },
+     {
+      "name": "Kamory Doumbia",
+      "from": 2.5,
+      "to": 5.0
+     },
+     {
+      "name": "Rico Lewis",
+      "from": 20.0,
+      "to": 38.0
+     },
+     {
+      "name": "Antonino Gallo",
+      "from": 2.5,
+      "to": 4.5
+     },
+     {
+      "name": "Aleksa Terzic",
+      "from": 2.0,
+      "to": 3.0
+     },
+     {
+      "name": "Julien Ponceau",
+      "from": 2.5,
+      "to": 3.5
+     },
+     {
+      "name": "Juan Miranda",
+      "from": 7.0,
+      "to": 9.0
+     },
+     {
+      "name": "Fabiano",
+      "from": 3.0,
+      "to": 3.0
+     },
+     {
+      "name": "David Da Costa",
+      "from": 8.0,
+      "to": 8.0
+     },
+     {
+      "name": "Oliver Skipp",
+      "from": 15.0,
+      "to": 15.0
+     },
+     {
+      "name": "Ewoud Pletinckx",
+      "from": 2.0,
+      "to": 2.0
+     },
+     {
+      "name": "Víctor Chust",
+      "from": 2.5,
+      "to": 2.0
+     },
+     {
+      "name": "Cenk Özkacar",
+      "from": 5.0,
+      "to": 4.0
+     },
+     {
+      "name": "Mitchel Bakker",
+      "from": 9.0,
+      "to": 6.5
+     },
+     {
+      "name": "Rodri Sánchez",
+      "from": 8.0,
+      "to": 3.0
+     }
+    ]
+   },
+   {
+    "bought": 2024,
+    "pool": 433,
+    "model_pct": 36.7,
+    "pool_pct": 26.6,
+    "random_p5": -3.7,
+    "random_p95": 64.0,
+    "beats_random_pct": 71.2,
+    "model_median_pct": 5.6,
+    "pool_median_pct": 0.0,
+    "winners": 10,
+    "picks": [
+     {
+      "name": "Christos Mandas",
+      "from": 3.0,
+      "to": 10.0
+     },
+     {
+      "name": "Maxime Estève",
+      "from": 7.0,
+      "to": 20.0
+     },
+     {
+      "name": "Noah Sadiki",
+      "from": 5.0,
+      "to": 12.0
+     },
+     {
+      "name": "Jayden Bogle",
+      "from": 3.8,
+      "to": 9.0
+     },
+     {
+      "name": "Wilson Odobert",
+      "from": 10.0,
+      "to": 20.0
+     },
+     {
+      "name": "Alieu Fadera",
+      "from": 2.5,
+      "to": 4.5
+     },
+     {
+      "name": "Anthony Rouault",
+      "from": 7.0,
+      "to": 10.0
+     },
+     {
+      "name": "Thomas Kristensen",
+      "from": 4.5,
+      "to": 6.0
+     },
+     {
+      "name": "Yorbe Vertessen",
+      "from": 5.0,
+      "to": 6.0
+     },
+     {
+      "name": "Facundo Buonanotte",
+      "from": 18.0,
+      "to": 20.0
+     },
+     {
+      "name": "Warren Kamanzi",
+      "from": 2.0,
+      "to": 2.0
+     },
+     {
+      "name": "Sergio Camello",
+      "from": 3.0,
+      "to": 3.0
+     },
+     {
+      "name": "Louis Patris",
+      "from": 2.0,
+      "to": 2.0
+     },
+     {
+      "name": "Simon Adingra",
+      "from": 30.0,
+      "to": 28.0
+     },
+     {
+      "name": "Moussa Diarra",
+      "from": 2.0,
+      "to": 1.8
+     },
+     {
+      "name": "Casper Terho",
+      "from": 2.2,
+      "to": 1.8
+     },
+     {
+      "name": "Théo Le Bris",
+      "from": 2.0,
+      "to": 1.5
+     },
+     {
+      "name": "Matisse Samoise",
+      "from": 3.5,
+      "to": 2.5
+     },
+     {
+      "name": "Jorne Spileers",
+      "from": 5.0,
+      "to": 2.0
+     },
+     {
+      "name": "Andre Brooks",
+      "from": 2.5,
+      "to": null
+     }
+    ]
+   },
+   {
+    "bought": 2025,
+    "pool": 420,
+    "model_pct": 76.6,
+    "pool_pct": 42.8,
+    "random_p5": 9.8,
+    "random_p95": 84.9,
+    "beats_random_pct": 91.6,
+    "model_median_pct": 32.5,
+    "pool_median_pct": 11.1,
+    "winners": 12,
+    "picks": [
+     {
+      "name": "Ramon Hendriks",
+      "from": 5.0,
+      "to": 25.0
+     },
+     {
+      "name": "Pau Navarro",
+      "from": 3.0,
+      "to": 15.0
+     },
+     {
+      "name": "Bertuğ Yıldırım",
+      "from": 2.0,
+      "to": 7.0
+     },
+     {
+      "name": "Gerard Martín",
+      "from": 12.0,
+      "to": 35.0
+     },
+     {
+      "name": "Kamory Doumbia",
+      "from": 4.0,
+      "to": 9.0
+     },
+     {
+      "name": "Gabri Martínez",
+      "from": 4.0,
+      "to": 7.0
+     },
+     {
+      "name": "Farès Chaïbi",
+      "from": 9.0,
+      "to": 15.0
+     },
+     {
+      "name": "Sepp van den Berg",
+      "from": 22.0,
+      "to": 32.0
+     },
+     {
+      "name": "Badredine Bouanani",
+      "from": 7.0,
+      "to": 10.0
+     },
+     {
+      "name": "Andri Gudjohnsen",
+      "from": 2.0,
+      "to": 2.8
+     },
+     {
+      "name": "Daan Rots",
+      "from": 4.0,
+      "to": 5.0
+     },
+     {
+      "name": "Fedde Leysen",
+      "from": 3.0,
+      "to": 3.5
+     },
+     {
+      "name": "Adama Boiro",
+      "from": 2.5,
+      "to": 2.5
+     },
+     {
+      "name": "Matisse Samoise",
+      "from": 2.5,
+      "to": 2.5
+     },
+     {
+      "name": "Armin Gigovic",
+      "from": 3.0,
+      "to": 2.5
+     },
+     {
+      "name": "Unai Gómez",
+      "from": 6.0,
+      "to": 5.0
+     },
+     {
+      "name": "Rabby Nzingoula",
+      "from": 2.5,
+      "to": 2.0
+     },
+     {
+      "name": "Josué Casimir",
+      "from": 4.0,
+      "to": 3.0
+     },
+     {
+      "name": "Amine El Ouazzani",
+      "from": 3.5,
+      "to": 2.5
+     },
+     {
+      "name": "Kian Fitz-Jim",
+      "from": 5.0,
+      "to": 3.0
+     }
+    ]
+   }
+  ],
+  "avg_model_pct": 66.3,
+  "avg_pool_pct": 34.9,
+  "beats_random_overall_pct": 100.0,
+  "sensitivity": {
+   "10 picks": {
+    "model_pct": 56.6,
+    "pool_pct": 34.9
+   },
+   "40 picks": {
+    "model_pct": 59.3,
+    "pool_pct": 34.9
+   },
+   "Under 22 only": {
+    "model_pct": 65.7,
+    "pool_pct": 45.2
+   },
+   "Any age": {
+    "model_pct": 10.1,
+    "pool_pct": 0.8
+   },
+   "Price €5m to €50m": {
+    "model_pct": 45.8,
+    "pool_pct": 26.7
+   }
+  }
+ },
+ "trading_by_league": {
+  "BE1": {
+   "signings": 264,
+   "multiple": 1.91
+  },
+  "ES1": {
+   "signings": 274,
+   "multiple": 1.15
+  },
+  "FR1": {
+   "signings": 366,
+   "multiple": 1.22
+  },
+  "GB1": {
+   "signings": 480,
+   "multiple": 0.97
+  },
+  "IT1": {
+   "signings": 518,
+   "multiple": 1.13
+  },
+  "L1": {
+   "signings": 339,
+   "multiple": 1.34
+  },
+  "NL1": {
+   "signings": 201,
+   "multiple": 1.73
+  },
+  "PO1": {
+   "signings": 207,
+   "multiple": 1.74
+  }
+ },
+ "trading_status": {
+  "still there": 1419,
+  "sold": 948,
+  "left for free": 182,
+  "undisclosed": 100
+ },
+ "trading": [
+  {
+   "club": "NEC Nijmegen",
+   "league": "NL1",
+   "signings": 8,
+   "cost_m": 5.7,
+   "back_m": 36.3,
+   "cash_m": 5.8,
+   "sold": 3,
+   "free": 0,
+   "multiple": 6.34
+  },
+  {
+   "club": "FC Famalicão",
+   "league": "PO1",
+   "signings": 17,
+   "cost_m": 12.9,
+   "back_m": 57.8,
+   "cash_m": 42.6,
+   "sold": 7,
+   "free": 3,
+   "multiple": 4.47
+  },
+  {
+   "club": "Union Saint-Gilloise",
+   "league": "BE1",
+   "signings": 21,
+   "cost_m": 44.0,
+   "back_m": 193.4,
+   "cash_m": 115.4,
+   "sold": 11,
+   "free": 0,
+   "multiple": 4.39
+  },
+  {
+   "club": "Sint-Truidense VV",
+   "league": "BE1",
+   "signings": 9,
+   "cost_m": 8.3,
+   "back_m": 31.0,
+   "cash_m": 22.6,
+   "sold": 5,
+   "free": 0,
+   "multiple": 3.73
+  },
+  {
+   "club": "Royal Charleroi Sporting Club",
+   "league": "BE1",
+   "signings": 16,
+   "cost_m": 12.3,
+   "back_m": 42.8,
+   "cash_m": 21.9,
+   "sold": 8,
+   "free": 1,
+   "multiple": 3.47
+  },
+  {
+   "club": "AZ Alkmaar",
+   "league": "NL1",
+   "signings": 18,
+   "cost_m": 43.5,
+   "back_m": 140.1,
+   "cash_m": 70.4,
+   "sold": 7,
+   "free": 1,
+   "multiple": 3.22
+  },
+  {
+   "club": "FC Utrecht",
+   "league": "NL1",
+   "signings": 16,
+   "cost_m": 13.7,
+   "back_m": 40.9,
+   "cash_m": 30.0,
+   "sold": 9,
+   "free": 0,
+   "multiple": 2.98
+  },
+  {
+   "club": "Go Ahead Eagles",
+   "league": "NL1",
+   "signings": 12,
+   "cost_m": 6.6,
+   "back_m": 19.4,
+   "cash_m": 11.4,
+   "sold": 3,
+   "free": 1,
+   "multiple": 2.95
+  },
+  {
+   "club": "FC Twente Enschede",
+   "league": "NL1",
+   "signings": 16,
+   "cost_m": 21.7,
+   "back_m": 62.7,
+   "cash_m": 40.2,
+   "sold": 8,
+   "free": 0,
+   "multiple": 2.89
+  },
+  {
+   "club": "US Lecce",
+   "league": "IT1",
+   "signings": 26,
+   "cost_m": 45.3,
+   "back_m": 127.3,
+   "cash_m": 75.2,
+   "sold": 7,
+   "free": 1,
+   "multiple": 2.81
+  },
+  {
+   "club": "Cercle Brugge",
+   "league": "BE1",
+   "signings": 13,
+   "cost_m": 15.1,
+   "back_m": 42.2,
+   "cash_m": 26.6,
+   "sold": 6,
+   "free": 0,
+   "multiple": 2.8
+  },
+  {
+   "club": "VfB Stuttgart",
+   "league": "L1",
+   "signings": 29,
+   "cost_m": 145.1,
+   "back_m": 399.8,
+   "cash_m": 126.9,
+   "sold": 10,
+   "free": 0,
+   "multiple": 2.76
+  },
+  {
+   "club": "FC Toulouse",
+   "league": "FR1",
+   "signings": 17,
+   "cost_m": 40.1,
+   "back_m": 105.3,
+   "cash_m": 33.0,
+   "sold": 5,
+   "free": 1,
+   "multiple": 2.62
+  },
+  {
+   "club": "Gil Vicente FC",
+   "league": "PO1",
+   "signings": 16,
+   "cost_m": 12.9,
+   "back_m": 33.3,
+   "cash_m": 26.6,
+   "sold": 9,
+   "free": 1,
+   "multiple": 2.58
+  },
+  {
+   "club": "Vitória Guimarães SC",
+   "league": "PO1",
+   "signings": 21,
+   "cost_m": 22.9,
+   "back_m": 57.9,
+   "cash_m": 41.2,
+   "sold": 12,
+   "free": 1,
+   "multiple": 2.53
+  },
+  {
+   "club": "Feyenoord Rotterdam",
+   "league": "NL1",
+   "signings": 31,
+   "cost_m": 105.7,
+   "back_m": 266.1,
+   "cash_m": 150.3,
+   "sold": 12,
+   "free": 0,
+   "multiple": 2.52
+  },
+  {
+   "club": "Frosinone Calcio",
+   "league": "IT1",
+   "signings": 9,
+   "cost_m": 11.8,
+   "back_m": 29.1,
+   "cash_m": 22.4,
+   "sold": 5,
+   "free": 0,
+   "multiple": 2.47
+  },
+  {
+   "club": "SC Heerenveen",
+   "league": "NL1",
+   "signings": 15,
+   "cost_m": 17.6,
+   "back_m": 42.7,
+   "cash_m": 22.6,
+   "sold": 7,
+   "free": 0,
+   "multiple": 2.43
+  },
+  {
+   "club": "Stade Brestois 29",
+   "league": "FR1",
+   "signings": 12,
+   "cost_m": 24.3,
+   "back_m": 55.2,
+   "cash_m": 28.7,
+   "sold": 6,
+   "free": 1,
+   "multiple": 2.27
+  },
+  {
+   "club": "1.FSV Mainz 05",
+   "league": "L1",
+   "signings": 17,
+   "cost_m": 48.0,
+   "back_m": 107.2,
+   "cash_m": 24.1,
+   "sold": 4,
+   "free": 0,
+   "multiple": 2.24
+  },
+  {
+   "club": "KV Mechelen",
+   "league": "BE1",
+   "signings": 9,
+   "cost_m": 9.6,
+   "back_m": 21.2,
+   "cash_m": 13.2,
+   "sold": 6,
+   "free": 0,
+   "multiple": 2.22
+  },
+  {
+   "club": "Eintracht Frankfurt",
+   "league": "L1",
+   "signings": 32,
+   "cost_m": 212.8,
+   "back_m": 468.3,
+   "cash_m": 194.2,
+   "sold": 10,
+   "free": 0,
+   "multiple": 2.2
+  },
+  {
+   "club": "Oud-Heverlee Leuven",
+   "league": "BE1",
+   "signings": 17,
+   "cost_m": 18.2,
+   "back_m": 39.6,
+   "cash_m": 20.6,
+   "sold": 5,
+   "free": 1,
+   "multiple": 2.18
+  },
+  {
+   "club": "Parma Calcio 1913",
+   "league": "IT1",
+   "signings": 9,
+   "cost_m": 46.2,
+   "back_m": 98.8,
+   "cash_m": 34.5,
+   "sold": 3,
+   "free": 0,
+   "multiple": 2.14
+  },
+  {
+   "club": "KRC Genk",
+   "league": "BE1",
+   "signings": 21,
+   "cost_m": 67.2,
+   "back_m": 141.5,
+   "cash_m": 91.6,
+   "sold": 10,
+   "free": 0,
+   "multiple": 2.11
+  },
+  {
+   "club": "KVC Westerlo",
+   "league": "BE1",
+   "signings": 18,
+   "cost_m": 30.7,
+   "back_m": 63.1,
+   "cash_m": 41.8,
+   "sold": 8,
+   "free": 2,
+   "multiple": 2.06
+  },
+  {
+   "club": "Como 1907",
+   "league": "IT1",
+   "signings": 18,
+   "cost_m": 98.7,
+   "back_m": 198.9,
+   "cash_m": 8.0,
+   "sold": 1,
+   "free": 1,
+   "multiple": 2.02
+  },
+  {
+   "club": "LOSC Lille",
+   "league": "FR1",
+   "signings": 19,
+   "cost_m": 116.0,
+   "back_m": 234.0,
+   "cash_m": 109.5,
+   "sold": 6,
+   "free": 1,
+   "multiple": 2.02
+  },
+  {
+   "club": "Rio Ave FC",
+   "league": "PO1",
+   "signings": 10,
+   "cost_m": 10.0,
+   "back_m": 19.9,
+   "cash_m": 8.0,
+   "sold": 2,
+   "free": 2,
+   "multiple": 1.99
+  },
+  {
+   "club": "SC Braga",
+   "league": "PO1",
+   "signings": 17,
+   "cost_m": 50.2,
+   "back_m": 97.3,
+   "cash_m": 22.8,
+   "sold": 5,
+   "free": 1,
+   "multiple": 1.94
+  },
+  {
+   "club": "PSV Eindhoven",
+   "league": "NL1",
+   "signings": 15,
+   "cost_m": 105.8,
+   "back_m": 203.3,
+   "cash_m": 72.0,
+   "sold": 3,
+   "free": 2,
+   "multiple": 1.92
+  },
+  {
+   "club": "Sporting CP",
+   "league": "PO1",
+   "signings": 24,
+   "cost_m": 234.3,
+   "back_m": 435.1,
+   "cash_m": 213.2,
+   "sold": 9,
+   "free": 4,
+   "multiple": 1.86
+  },
+  {
+   "club": "Deportivo Alavés",
+   "league": "ES1",
+   "signings": 12,
+   "cost_m": 21.6,
+   "back_m": 38.7,
+   "cash_m": 7.0,
+   "sold": 2,
+   "free": 2,
+   "multiple": 1.8
+  },
+  {
+   "club": "RC Lens",
+   "league": "FR1",
+   "signings": 30,
+   "cost_m": 151.2,
+   "back_m": 270.2,
+   "cash_m": 223.2,
+   "sold": 17,
+   "free": 2,
+   "multiple": 1.79
+  },
+  {
+   "club": "Valencia CF",
+   "league": "ES1",
+   "signings": 11,
+   "cost_m": 39.1,
+   "back_m": 69.6,
+   "cash_m": 31.9,
+   "sold": 3,
+   "free": 0,
+   "multiple": 1.78
+  },
+  {
+   "club": "Real Betis Balompié",
+   "league": "ES1",
+   "signings": 17,
+   "cost_m": 103.9,
+   "back_m": 177.2,
+   "cash_m": 72.5,
+   "sold": 7,
+   "free": 0,
+   "multiple": 1.71
+  },
+  {
+   "club": "SV Werder Bremen",
+   "league": "L1",
+   "signings": 8,
+   "cost_m": 19.6,
+   "back_m": 33.3,
+   "cash_m": 0.0,
+   "sold": 0,
+   "free": 1,
+   "multiple": 1.7
+  },
+  {
+   "club": "AFC Bournemouth",
+   "league": "GB1",
+   "signings": 21,
+   "cost_m": 356.3,
+   "back_m": 599.2,
+   "cash_m": 287.2,
+   "sold": 5,
+   "free": 0,
+   "multiple": 1.68
+  },
+  {
+   "club": "Standard Liège",
+   "league": "BE1",
+   "signings": 11,
+   "cost_m": 11.4,
+   "back_m": 19.2,
+   "cash_m": 10.0,
+   "sold": 5,
+   "free": 2,
+   "multiple": 1.68
+  },
+  {
+   "club": "Hellas Verona",
+   "league": "IT1",
+   "signings": 39,
+   "cost_m": 116.4,
+   "back_m": 193.4,
+   "cash_m": 149.1,
+   "sold": 16,
+   "free": 3,
+   "multiple": 1.66
+  },
+  {
+   "club": "Heracles Almelo",
+   "league": "NL1",
+   "signings": 8,
+   "cost_m": 3.4,
+   "back_m": 5.7,
+   "cash_m": 0.0,
+   "sold": 0,
+   "free": 1,
+   "multiple": 1.66
+  },
+  {
+   "club": "FC Augsburg",
+   "league": "L1",
+   "signings": 19,
+   "cost_m": 61.4,
+   "back_m": 99.8,
+   "cash_m": 78.3,
+   "sold": 10,
+   "free": 1,
+   "multiple": 1.63
+  },
+  {
+   "club": "CF Estrela Amadora",
+   "league": "PO1",
+   "signings": 8,
+   "cost_m": 5.5,
+   "back_m": 8.9,
+   "cash_m": 7.3,
+   "sold": 4,
+   "free": 1,
+   "multiple": 1.62
+  },
+  {
+   "club": "Genoa CFC",
+   "league": "IT1",
+   "signings": 27,
+   "cost_m": 114.7,
+   "back_m": 182.4,
+   "cash_m": 112.0,
+   "sold": 10,
+   "free": 2,
+   "multiple": 1.59
+  },
+  {
+   "club": "Udinese Calcio",
+   "league": "IT1",
+   "signings": 30,
+   "cost_m": 140.3,
+   "back_m": 223.5,
+   "cash_m": 142.8,
+   "sold": 10,
+   "free": 1,
+   "multiple": 1.59
+  },
+  {
+   "club": "SC Freiburg",
+   "league": "L1",
+   "signings": 13,
+   "cost_m": 54.8,
+   "back_m": 86.1,
+   "cash_m": 25.5,
+   "sold": 3,
+   "free": 0,
+   "multiple": 1.57
+  },
+  {
+   "club": "FC Groningen",
+   "league": "NL1",
+   "signings": 10,
+   "cost_m": 8.6,
+   "back_m": 13.5,
+   "cash_m": 4.4,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.57
+  },
+  {
+   "club": "Bologna Football Club 1909",
+   "league": "IT1",
+   "signings": 30,
+   "cost_m": 230.8,
+   "back_m": 362.7,
+   "cash_m": 205.6,
+   "sold": 9,
+   "free": 2,
+   "multiple": 1.57
+  },
+  {
+   "club": "ESTAC Troyes",
+   "league": "FR1",
+   "signings": 11,
+   "cost_m": 35.3,
+   "back_m": 55.4,
+   "cash_m": 49.5,
+   "sold": 6,
+   "free": 1,
+   "multiple": 1.57
+  },
+  {
+   "club": "FC Porto",
+   "league": "PO1",
+   "signings": 22,
+   "cost_m": 208.5,
+   "back_m": 322.1,
+   "cash_m": 173.3,
+   "sold": 7,
+   "free": 4,
+   "multiple": 1.55
+  },
+  {
+   "club": "Royal Antwerp FC",
+   "league": "BE1",
+   "signings": 25,
+   "cost_m": 68.3,
+   "back_m": 106.0,
+   "cash_m": 90.4,
+   "sold": 13,
+   "free": 3,
+   "multiple": 1.55
+  },
+  {
+   "club": "SL Benfica",
+   "league": "PO1",
+   "signings": 24,
+   "cost_m": 323.1,
+   "back_m": 497.5,
+   "cash_m": 337.5,
+   "sold": 15,
+   "free": 0,
+   "multiple": 1.54
+  },
+  {
+   "club": "Girona FC",
+   "league": "ES1",
+   "signings": 14,
+   "cost_m": 93.2,
+   "back_m": 143.0,
+   "cash_m": 76.5,
+   "sold": 5,
+   "free": 0,
+   "multiple": 1.53
+  },
+  {
+   "club": "RSC Anderlecht",
+   "league": "BE1",
+   "signings": 18,
+   "cost_m": 53.5,
+   "back_m": 80.1,
+   "cash_m": 52.8,
+   "sold": 7,
+   "free": 1,
+   "multiple": 1.5
+  },
+  {
+   "club": "Real Valladolid CF",
+   "league": "ES1",
+   "signings": 14,
+   "cost_m": 28.5,
+   "back_m": 42.5,
+   "cash_m": 33.1,
+   "sold": 5,
+   "free": 3,
+   "multiple": 1.49
+  },
+  {
+   "club": "Crystal Palace",
+   "league": "GB1",
+   "signings": 20,
+   "cost_m": 291.9,
+   "back_m": 433.2,
+   "cash_m": 109.2,
+   "sold": 4,
+   "free": 3,
+   "multiple": 1.48
+  },
+  {
+   "club": "Club Brugge KV",
+   "league": "BE1",
+   "signings": 28,
+   "cost_m": 161.7,
+   "back_m": 239.3,
+   "cash_m": 153.7,
+   "sold": 14,
+   "free": 2,
+   "multiple": 1.48
+  },
+  {
+   "club": "KAA Gent",
+   "league": "BE1",
+   "signings": 29,
+   "cost_m": 63.8,
+   "back_m": 91.2,
+   "cash_m": 65.5,
+   "sold": 13,
+   "free": 5,
+   "multiple": 1.43
+  },
+  {
+   "club": "Rayo Vallecano",
+   "league": "ES1",
+   "signings": 11,
+   "cost_m": 40.9,
+   "back_m": 57.9,
+   "cash_m": 5.0,
+   "sold": 1,
+   "free": 0,
+   "multiple": 1.42
+  },
+  {
+   "club": "Brentford FC",
+   "league": "GB1",
+   "signings": 16,
+   "cost_m": 243.7,
+   "back_m": 344.6,
+   "cash_m": 68.7,
+   "sold": 2,
+   "free": 0,
+   "multiple": 1.41
+  },
+  {
+   "club": "RC Strasbourg Alsace",
+   "league": "FR1",
+   "signings": 21,
+   "cost_m": 134.1,
+   "back_m": 187.3,
+   "cash_m": 59.0,
+   "sold": 4,
+   "free": 4,
+   "multiple": 1.4
+  },
+  {
+   "club": "Atalanta BC",
+   "league": "IT1",
+   "signings": 21,
+   "cost_m": 365.8,
+   "back_m": 511.2,
+   "cash_m": 333.2,
+   "sold": 9,
+   "free": 0,
+   "multiple": 1.4
+  },
+  {
+   "club": "Everton FC",
+   "league": "GB1",
+   "signings": 13,
+   "cost_m": 208.3,
+   "back_m": 288.8,
+   "cash_m": 81.2,
+   "sold": 4,
+   "free": 0,
+   "multiple": 1.39
+  },
+  {
+   "club": "Nottingham Forest",
+   "league": "GB1",
+   "signings": 37,
+   "cost_m": 423.8,
+   "back_m": 584.8,
+   "cash_m": 207.2,
+   "sold": 12,
+   "free": 2,
+   "multiple": 1.38
+  },
+  {
+   "club": "Paris Saint-Germain",
+   "league": "FR1",
+   "signings": 24,
+   "cost_m": 941.4,
+   "back_m": 1291.5,
+   "cash_m": 154.5,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.37
+  },
+  {
+   "club": "1.FC Union Berlin",
+   "league": "L1",
+   "signings": 28,
+   "cost_m": 97.3,
+   "back_m": 131.8,
+   "cash_m": 65.0,
+   "sold": 13,
+   "free": 2,
+   "multiple": 1.35
+  },
+  {
+   "club": "Brighton & Hove Albion",
+   "league": "GB1",
+   "signings": 29,
+   "cost_m": 496.6,
+   "back_m": 665.0,
+   "cash_m": 238.1,
+   "sold": 11,
+   "free": 0,
+   "multiple": 1.34
+  },
+  {
+   "club": "Borussia Dortmund",
+   "league": "L1",
+   "signings": 16,
+   "cost_m": 291.8,
+   "back_m": 377.5,
+   "cash_m": 54.0,
+   "sold": 3,
+   "free": 0,
+   "multiple": 1.29
+  },
+  {
+   "club": "UD Almería",
+   "league": "ES1",
+   "signings": 18,
+   "cost_m": 91.3,
+   "back_m": 116.2,
+   "cash_m": 85.2,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.27
+  },
+  {
+   "club": "AS Monaco",
+   "league": "FR1",
+   "signings": 20,
+   "cost_m": 260.6,
+   "back_m": 328.6,
+   "cash_m": 91.6,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.26
+  },
+  {
+   "club": "Società Sportiva Lazio S.p.A.",
+   "league": "IT1",
+   "signings": 21,
+   "cost_m": 154.5,
+   "back_m": 195.1,
+   "cash_m": 90.0,
+   "sold": 7,
+   "free": 3,
+   "multiple": 1.26
+  },
+  {
+   "club": "Cádiz CF",
+   "league": "ES1",
+   "signings": 13,
+   "cost_m": 21.6,
+   "back_m": 27.2,
+   "cash_m": 12.5,
+   "sold": 4,
+   "free": 0,
+   "multiple": 1.26
+  },
+  {
+   "club": "Spezia Calcio",
+   "league": "IT1",
+   "signings": 16,
+   "cost_m": 35.6,
+   "back_m": 44.9,
+   "cash_m": 43.0,
+   "sold": 9,
+   "free": 4,
+   "multiple": 1.26
+  },
+  {
+   "club": "Liverpool FC",
+   "league": "GB1",
+   "signings": 11,
+   "cost_m": 439.4,
+   "back_m": 546.4,
+   "cash_m": 146.4,
+   "sold": 3,
+   "free": 0,
+   "multiple": 1.24
+  },
+  {
+   "club": "RB Leipzig",
+   "league": "L1",
+   "signings": 25,
+   "cost_m": 487.9,
+   "back_m": 607.1,
+   "cash_m": 278.9,
+   "sold": 7,
+   "free": 1,
+   "multiple": 1.24
+  },
+  {
+   "club": "Celta de Vigo",
+   "league": "ES1",
+   "signings": 15,
+   "cost_m": 75.1,
+   "back_m": 92.5,
+   "cash_m": 51.3,
+   "sold": 5,
+   "free": 2,
+   "multiple": 1.23
+  },
+  {
+   "club": "FC Empoli",
+   "league": "IT1",
+   "signings": 16,
+   "cost_m": 34.0,
+   "back_m": 40.0,
+   "cash_m": 34.6,
+   "sold": 6,
+   "free": 3,
+   "multiple": 1.18
+  },
+  {
+   "club": "Getafe CF",
+   "league": "ES1",
+   "signings": 15,
+   "cost_m": 47.1,
+   "back_m": 55.4,
+   "cash_m": 27.1,
+   "sold": 6,
+   "free": 1,
+   "multiple": 1.18
+  },
+  {
+   "club": "Newcastle United",
+   "league": "GB1",
+   "signings": 17,
+   "cost_m": 537.8,
+   "back_m": 622.5,
+   "cash_m": 197.0,
+   "sold": 3,
+   "free": 0,
+   "multiple": 1.16
+  },
+  {
+   "club": "Torino FC",
+   "league": "IT1",
+   "signings": 23,
+   "cost_m": 126.6,
+   "back_m": 145.7,
+   "cash_m": 52.1,
+   "sold": 5,
+   "free": 1,
+   "multiple": 1.15
+  },
+  {
+   "club": "Luton Town",
+   "league": "GB1",
+   "signings": 8,
+   "cost_m": 25.9,
+   "back_m": 29.7,
+   "cash_m": 5.3,
+   "sold": 1,
+   "free": 0,
+   "multiple": 1.15
+  },
+  {
+   "club": "AC Milan",
+   "league": "IT1",
+   "signings": 28,
+   "cost_m": 414.4,
+   "back_m": 456.4,
+   "cash_m": 214.4,
+   "sold": 9,
+   "free": 4,
+   "multiple": 1.1
+  },
+  {
+   "club": "Bayer 04 Leverkusen",
+   "league": "L1",
+   "signings": 19,
+   "cost_m": 206.3,
+   "back_m": 227.1,
+   "cash_m": 91.6,
+   "sold": 8,
+   "free": 0,
+   "multiple": 1.1
+  },
+  {
+   "club": "Granada CF",
+   "league": "ES1",
+   "signings": 14,
+   "cost_m": 38.2,
+   "back_m": 41.5,
+   "cash_m": 37.1,
+   "sold": 8,
+   "free": 1,
+   "multiple": 1.09
+  },
+  {
+   "club": "RCD Mallorca",
+   "league": "ES1",
+   "signings": 14,
+   "cost_m": 48.7,
+   "back_m": 52.6,
+   "cash_m": 19.0,
+   "sold": 5,
+   "free": 1,
+   "multiple": 1.08
+  },
+  {
+   "club": "Ipswich Town",
+   "league": "GB1",
+   "signings": 10,
+   "cost_m": 148.7,
+   "back_m": 159.4,
+   "cash_m": 78.9,
+   "sold": 2,
+   "free": 0,
+   "multiple": 1.07
+  },
+  {
+   "club": "Burnley FC",
+   "league": "GB1",
+   "signings": 14,
+   "cost_m": 160.4,
+   "back_m": 168.2,
+   "cash_m": 145.6,
+   "sold": 7,
+   "free": 1,
+   "multiple": 1.05
+  },
+  {
+   "club": "Stade Reims",
+   "league": "FR1",
+   "signings": 22,
+   "cost_m": 103.6,
+   "back_m": 109.0,
+   "cash_m": 62.3,
+   "sold": 7,
+   "free": 1,
+   "multiple": 1.05
+  },
+  {
+   "club": "Atlético de Madrid",
+   "league": "ES1",
+   "signings": 17,
+   "cost_m": 345.2,
+   "back_m": 356.1,
+   "cash_m": 183.2,
+   "sold": 9,
+   "free": 1,
+   "multiple": 1.03
+  },
+  {
+   "club": "Bayern Munich",
+   "league": "L1",
+   "signings": 17,
+   "cost_m": 533.0,
+   "back_m": 551.4,
+   "cash_m": 175.9,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.03
+  },
+  {
+   "club": "SSC Napoli",
+   "league": "IT1",
+   "signings": 22,
+   "cost_m": 364.6,
+   "back_m": 374.1,
+   "cash_m": 176.6,
+   "sold": 6,
+   "free": 0,
+   "multiple": 1.03
+  },
+  {
+   "club": "Venezia FC",
+   "league": "IT1",
+   "signings": 11,
+   "cost_m": 28.9,
+   "back_m": 29.1,
+   "cash_m": 11.2,
+   "sold": 2,
+   "free": 1,
+   "multiple": 1.01
+  },
+  {
+   "club": "FC Lorient",
+   "league": "FR1",
+   "signings": 16,
+   "cost_m": 67.6,
+   "back_m": 67.9,
+   "cash_m": 18.7,
+   "sold": 4,
+   "free": 0,
+   "multiple": 1.0
+  },
+  {
+   "club": "TSG 1899 Hoffenheim",
+   "league": "L1",
+   "signings": 18,
+   "cost_m": 142.6,
+   "back_m": 140.5,
+   "cash_m": 22.0,
+   "sold": 3,
+   "free": 1,
+   "multiple": 0.99
+  },
+  {
+   "club": "Olympique Marseille",
+   "league": "FR1",
+   "signings": 36,
+   "cost_m": 375.1,
+   "back_m": 364.8,
+   "cash_m": 230.5,
+   "sold": 23,
+   "free": 1,
+   "multiple": 0.97
+  },
+  {
+   "club": "Manchester City",
+   "league": "GB1",
+   "signings": 18,
+   "cost_m": 796.5,
+   "back_m": 771.2,
+   "cash_m": 96.7,
+   "sold": 3,
+   "free": 0,
+   "multiple": 0.97
+  },
+  {
+   "club": "Wolverhampton Wanderers",
+   "league": "GB1",
+   "signings": 30,
+   "cost_m": 417.0,
+   "back_m": 402.6,
+   "cash_m": 228.3,
+   "sold": 9,
+   "free": 3,
+   "multiple": 0.97
+  },
+  {
+   "club": "FC Barcelona",
+   "league": "ES1",
+   "signings": 10,
+   "cost_m": 327.9,
+   "back_m": 315.7,
+   "cash_m": 67.5,
+   "sold": 4,
+   "free": 0,
+   "multiple": 0.96
+  },
+  {
+   "club": "Southampton FC",
+   "league": "GB1",
+   "signings": 28,
+   "cost_m": 340.7,
+   "back_m": 318.7,
+   "cash_m": 229.7,
+   "sold": 15,
+   "free": 0,
+   "multiple": 0.94
+  },
+  {
+   "club": "Sevilla FC",
+   "league": "ES1",
+   "signings": 15,
+   "cost_m": 123.9,
+   "back_m": 115.5,
+   "cash_m": 53.0,
+   "sold": 4,
+   "free": 1,
+   "multiple": 0.93
+  },
+  {
+   "club": "Aston Villa",
+   "league": "GB1",
+   "signings": 25,
+   "cost_m": 557.0,
+   "back_m": 518.0,
+   "cash_m": 201.8,
+   "sold": 6,
+   "free": 3,
+   "multiple": 0.93
+  },
+  {
+   "club": "ACF Fiorentina",
+   "league": "IT1",
+   "signings": 21,
+   "cost_m": 202.4,
+   "back_m": 187.8,
+   "cash_m": 69.6,
+   "sold": 5,
+   "free": 3,
+   "multiple": 0.93
+  },
+  {
+   "club": "US Sassuolo",
+   "league": "IT1",
+   "signings": 22,
+   "cost_m": 145.1,
+   "back_m": 134.5,
+   "cash_m": 48.2,
+   "sold": 7,
+   "free": 2,
+   "multiple": 0.93
+  },
+  {
+   "club": "Fulham FC",
+   "league": "GB1",
+   "signings": 16,
+   "cost_m": 236.1,
+   "back_m": 218.0,
+   "cash_m": 61.0,
+   "sold": 2,
+   "free": 2,
+   "multiple": 0.92
+  },
+  {
+   "club": "VfL Wolfsburg",
+   "league": "L1",
+   "signings": 27,
+   "cost_m": 228.6,
+   "back_m": 207.6,
+   "cash_m": 70.0,
+   "sold": 6,
+   "free": 2,
+   "multiple": 0.91
+  },
+  {
+   "club": "Olympique Lyon",
+   "league": "FR1",
+   "signings": 27,
+   "cost_m": 256.9,
+   "back_m": 233.2,
+   "cash_m": 133.4,
+   "sold": 14,
+   "free": 2,
+   "multiple": 0.91
+  },
+  {
+   "club": "Villarreal CF",
+   "league": "ES1",
+   "signings": 14,
+   "cost_m": 141.5,
+   "back_m": 129.4,
+   "cash_m": 80.4,
+   "sold": 5,
+   "free": 2,
+   "multiple": 0.91
+  },
+  {
+   "club": "Cagliari Calcio",
+   "league": "IT1",
+   "signings": 18,
+   "cost_m": 49.4,
+   "back_m": 43.8,
+   "cash_m": 26.7,
+   "sold": 9,
+   "free": 1,
+   "multiple": 0.89
+  },
+  {
+   "club": "Associazione Sportiva Roma",
+   "league": "IT1",
+   "signings": 21,
+   "cost_m": 297.0,
+   "back_m": 262.0,
+   "cash_m": 90.2,
+   "sold": 7,
+   "free": 1,
+   "multiple": 0.88
+  },
+  {
+   "club": "Real Sociedad",
+   "league": "ES1",
+   "signings": 12,
+   "cost_m": 118.2,
+   "back_m": 104.3,
+   "cash_m": 16.5,
+   "sold": 3,
+   "free": 1,
+   "multiple": 0.88
+  },
+  {
+   "club": "Arminia Bielefeld",
+   "league": "L1",
+   "signings": 8,
+   "cost_m": 8.6,
+   "back_m": 7.4,
+   "cash_m": 7.4,
+   "sold": 3,
+   "free": 5,
+   "multiple": 0.87
+  },
+  {
+   "club": "Arsenal FC",
+   "league": "GB1",
+   "signings": 21,
+   "cost_m": 693.0,
+   "back_m": 601.7,
+   "cash_m": 45.7,
+   "sold": 7,
+   "free": 1,
+   "multiple": 0.87
+  },
+  {
+   "club": "OGC Nice",
+   "league": "FR1",
+   "signings": 24,
+   "cost_m": 216.7,
+   "back_m": 184.7,
+   "cash_m": 80.8,
+   "sold": 6,
+   "free": 1,
+   "multiple": 0.85
+  },
+  {
+   "club": "FC Nantes",
+   "league": "FR1",
+   "signings": 13,
+   "cost_m": 57.2,
+   "back_m": 48.3,
+   "cash_m": 15.3,
+   "sold": 4,
+   "free": 1,
+   "multiple": 0.84
+  },
+  {
+   "club": "Hertha BSC",
+   "league": "L1",
+   "signings": 11,
+   "cost_m": 34.2,
+   "back_m": 27.4,
+   "cash_m": 27.4,
+   "sold": 10,
+   "free": 1,
+   "multiple": 0.8
+  },
+  {
+   "club": "US Salernitana 1919",
+   "league": "IT1",
+   "signings": 23,
+   "cost_m": 80.4,
+   "back_m": 63.4,
+   "cash_m": 45.4,
+   "sold": 10,
+   "free": 2,
+   "multiple": 0.79
+  },
+  {
+   "club": "Tottenham Hotspur",
+   "league": "GB1",
+   "signings": 24,
+   "cost_m": 710.0,
+   "back_m": 553.0,
+   "cash_m": 62.0,
+   "sold": 3,
+   "free": 0,
+   "multiple": 0.78
+  },
+  {
+   "club": "Inter Milan",
+   "league": "IT1",
+   "signings": 17,
+   "cost_m": 242.7,
+   "back_m": 186.4,
+   "cash_m": 22.0,
+   "sold": 2,
+   "free": 4,
+   "multiple": 0.77
+  },
+  {
+   "club": "Stade Rennais FC",
+   "league": "FR1",
+   "signings": 36,
+   "cost_m": 399.9,
+   "back_m": 307.4,
+   "cash_m": 227.5,
+   "sold": 22,
+   "free": 1,
+   "multiple": 0.77
+  },
+  {
+   "club": "Leeds United",
+   "league": "GB1",
+   "signings": 12,
+   "cost_m": 216.1,
+   "back_m": 165.0,
+   "cash_m": 107.5,
+   "sold": 5,
+   "free": 2,
+   "multiple": 0.76
+  },
+  {
+   "club": "Borussia Mönchengladbach",
+   "league": "L1",
+   "signings": 14,
+   "cost_m": 77.8,
+   "back_m": 58.5,
+   "cash_m": 21.4,
+   "sold": 4,
+   "free": 1,
+   "multiple": 0.75
+  },
+  {
+   "club": "Chelsea FC",
+   "league": "GB1",
+   "signings": 38,
+   "cost_m": 1469.3,
+   "back_m": 1090.5,
+   "cash_m": 362.9,
+   "sold": 13,
+   "free": 1,
+   "multiple": 0.74
+  },
+  {
+   "club": "Ajax Amsterdam",
+   "league": "NL1",
+   "signings": 26,
+   "cost_m": 248.8,
+   "back_m": 177.3,
+   "cash_m": 123.8,
+   "sold": 13,
+   "free": 2,
+   "multiple": 0.71
+  },
+  {
+   "club": "Boavista FC",
+   "league": "PO1",
+   "signings": 9,
+   "cost_m": 15.7,
+   "back_m": 10.6,
+   "cash_m": 10.6,
+   "sold": 5,
+   "free": 4,
+   "multiple": 0.68
+  },
+  {
+   "club": "AC Monza",
+   "league": "IT1",
+   "signings": 20,
+   "cost_m": 91.5,
+   "back_m": 60.9,
+   "cash_m": 33.5,
+   "sold": 5,
+   "free": 2,
+   "multiple": 0.67
+  },
+  {
+   "club": "Juventus FC",
+   "league": "IT1",
+   "signings": 21,
+   "cost_m": 518.2,
+   "back_m": 339.7,
+   "cash_m": 72.2,
+   "sold": 6,
+   "free": 1,
+   "multiple": 0.66
+  },
+  {
+   "club": "Leicester City",
+   "league": "GB1",
+   "signings": 12,
+   "cost_m": 175.7,
+   "back_m": 115.8,
+   "cash_m": 0.0,
+   "sold": 0,
+   "free": 0,
+   "multiple": 0.66
+  },
+  {
+   "club": "West Ham United",
+   "league": "GB1",
+   "signings": 22,
+   "cost_m": 545.9,
+   "back_m": 351.7,
+   "cash_m": 216.2,
+   "sold": 11,
+   "free": 1,
+   "multiple": 0.64
+  },
+  {
+   "club": "Manchester United",
+   "league": "GB1",
+   "signings": 18,
+   "cost_m": 829.0,
+   "back_m": 438.0,
+   "cash_m": 22.0,
+   "sold": 1,
+   "free": 0,
+   "multiple": 0.53
+  }
+ ],
+ "step_up": {
+  "big5_vs_local_buyer": {
+   "pct": 105.3,
+   "lo": 53.3,
+   "hi": 175.0,
+   "p": 0.0,
+   "n": 460
+  },
+  "big5_vs_local_buyer_same_value": {
+   "pct": 45.7,
+   "lo": 18.5,
+   "hi": 79.1,
+   "p": 0.0003,
+   "n": 460
+  },
+  "portugal_vs_netherlands_same_value": {
+   "pct": 39.2,
+   "lo": 10.4,
+   "hi": 75.6,
+   "p": 0.0052,
+   "n": 266
+  },
+  "belgium_vs_netherlands_same_value": {
+   "pct": 21.4,
+   "lo": -1.4,
+   "hi": 49.5,
+   "p": 0.067,
+   "n": 266
+  }
+ },
+ "flows": [
+  {
+   "from": "GB1",
+   "to": "GB1",
+   "deals": 158,
+   "eur_m": 4821.7
+  },
+  {
+   "from": "Other",
+   "to": "GB1",
+   "deals": 187,
+   "eur_m": 2384.8
+  },
+  {
+   "from": "IT1",
+   "to": "IT1",
+   "deals": 200,
+   "eur_m": 1971.6
+  },
+  {
+   "from": "L1",
+   "to": "GB1",
+   "deals": 57,
+   "eur_m": 1821.0
+  },
+  {
+   "from": "FR1",
+   "to": "GB1",
+   "deals": 66,
+   "eur_m": 1426.3
+  },
+  {
+   "from": "IT1",
+   "to": "GB1",
+   "deals": 51,
+   "eur_m": 1288.2
+  },
+  {
+   "from": "Other",
+   "to": "IT1",
+   "deals": 265,
+   "eur_m": 1186.3
+  },
+  {
+   "from": "ES1",
+   "to": "GB1",
+   "deals": 40,
+   "eur_m": 1037.5
+  },
+  {
+   "from": "Other",
+   "to": "FR1",
+   "deals": 197,
+   "eur_m": 997.4
+  },
+  {
+   "from": "Other",
+   "to": "L1",
+   "deals": 203,
+   "eur_m": 950.4
+  },
+  {
+   "from": "FR1",
+   "to": "FR1",
+   "deals": 97,
+   "eur_m": 914.9
+  },
+  {
+   "from": "L1",
+   "to": "L1",
+   "deals": 112,
+   "eur_m": 766.8
+  },
+  {
+   "from": "Other",
+   "to": "ES1",
+   "deals": 138,
+   "eur_m": 757.9
+  },
+  {
+   "from": "PO1",
+   "to": "GB1",
+   "deals": 24,
+   "eur_m": 730.6
+  },
+  {
+   "from": "Other",
+   "to": "PO1",
+   "deals": 192,
+   "eur_m": 654.3
+  },
+  {
+   "from": "NL1",
+   "to": "GB1",
+   "deals": 25,
+   "eur_m": 654.2
+  },
+  {
+   "from": "ES1",
+   "to": "ES1",
+   "deals": 107,
+   "eur_m": 648.4
+  },
+  {
+   "from": "GB1",
+   "to": "L1",
+   "deals": 24,
+   "eur_m": 559.1
+  },
+  {
+   "from": "GB1",
+   "to": "IT1",
+   "deals": 32,
+   "eur_m": 537.3
+  },
+  {
+   "from": "FR1",
+   "to": "L1",
+   "deals": 44,
+   "eur_m": 527.8
+  },
+  {
+   "from": "FR1",
+   "to": "IT1",
+   "deals": 52,
+   "eur_m": 479.0
+  },
+  {
+   "from": "Other",
+   "to": "BE1",
+   "deals": 236,
+   "eur_m": 471.8
+  },
+  {
+   "from": "GB1",
+   "to": "ES1",
+   "deals": 22,
+   "eur_m": 434.4
+  },
+  {
+   "from": "GB1",
+   "to": "FR1",
+   "deals": 33,
+   "eur_m": 402.8
+  },
+  {
+   "from": "PO1",
+   "to": "FR1",
+   "deals": 19,
+   "eur_m": 383.2
+  },
+  {
+   "from": "IT1",
+   "to": "FR1",
+   "deals": 27,
+   "eur_m": 371.3
+  },
+  {
+   "from": "Other",
+   "to": "NL1",
+   "deals": 152,
+   "eur_m": 365.9
+  },
+  {
+   "from": "L1",
+   "to": "ES1",
+   "deals": 19,
+   "eur_m": 350.8
+  },
+  {
+   "from": "L1",
+   "to": "FR1",
+   "deals": 23,
+   "eur_m": 303.1
+  },
+  {
+   "from": "BE1",
+   "to": "GB1",
+   "deals": 19,
+   "eur_m": 301.3
+  },
+  {
+   "from": "ES1",
+   "to": "IT1",
+   "deals": 20,
+   "eur_m": 299.0
+  },
+  {
+   "from": "L1",
+   "to": "IT1",
+   "deals": 28,
+   "eur_m": 285.1
+  },
+  {
+   "from": "FR1",
+   "to": "ES1",
+   "deals": 21,
+   "eur_m": 262.5
+  },
+  {
+   "from": "ES1",
+   "to": "FR1",
+   "deals": 19,
+   "eur_m": 230.6
+  },
+  {
+   "from": "BE1",
+   "to": "FR1",
+   "deals": 29,
+   "eur_m": 223.9
+  },
+  {
+   "from": "NL1",
+   "to": "IT1",
+   "deals": 25,
+   "eur_m": 217.1
+  },
+  {
+   "from": "IT1",
+   "to": "L1",
+   "deals": 12,
+   "eur_m": 214.7
+  },
+  {
+   "from": "BE1",
+   "to": "IT1",
+   "deals": 26,
+   "eur_m": 214.2
+  },
+  {
+   "from": "NL1",
+   "to": "L1",
+   "deals": 20,
+   "eur_m": 213.2
+  },
+  {
+   "from": "PO1",
+   "to": "PO1",
+   "deals": 52,
+   "eur_m": 199.5
+  },
+  {
+   "from": "BE1",
+   "to": "L1",
+   "deals": 22,
+   "eur_m": 199.3
+  },
+  {
+   "from": "IT1",
+   "to": "ES1",
+   "deals": 18,
+   "eur_m": 192.2
+  },
+  {
+   "from": "NL1",
+   "to": "FR1",
+   "deals": 23,
+   "eur_m": 152.8
+  },
+  {
+   "from": "NL1",
+   "to": "NL1",
+   "deals": 61,
+   "eur_m": 144.8
+  },
+  {
+   "from": "PO1",
+   "to": "ES1",
+   "deals": 17,
+   "eur_m": 139.7
+  },
+  {
+   "from": "PO1",
+   "to": "IT1",
+   "deals": 15,
+   "eur_m": 129.2
+  },
+  {
+   "from": "BE1",
+   "to": "BE1",
+   "deals": 66,
+   "eur_m": 128.4
+  },
+  {
+   "from": "ES1",
+   "to": "PO1",
+   "deals": 12,
+   "eur_m": 123.2
+  },
+  {
+   "from": "ES1",
+   "to": "L1",
+   "deals": 6,
+   "eur_m": 112.6
+  },
+  {
+   "from": "L1",
+   "to": "NL1",
+   "deals": 14,
+   "eur_m": 95.1
+  },
+  {
+   "from": "IT1",
+   "to": "PO1",
+   "deals": 6,
+   "eur_m": 83.3
+  },
+  {
+   "from": "PO1",
+   "to": "L1",
+   "deals": 9,
+   "eur_m": 72.3
+  },
+  {
+   "from": "NL1",
+   "to": "PO1",
+   "deals": 6,
+   "eur_m": 72.2
+  },
+  {
+   "from": "BE1",
+   "to": "NL1",
+   "deals": 15,
+   "eur_m": 64.5
+  },
+  {
+   "from": "GB1",
+   "to": "PO1",
+   "deals": 6,
+   "eur_m": 63.6
+  },
+  {
+   "from": "NL1",
+   "to": "ES1",
+   "deals": 6,
+   "eur_m": 59.9
+  },
+  {
+   "from": "BE1",
+   "to": "PO1",
+   "deals": 3,
+   "eur_m": 57.9
+  },
+  {
+   "from": "IT1",
+   "to": "NL1",
+   "deals": 8,
+   "eur_m": 53.1
+  },
+  {
+   "from": "FR1",
+   "to": "BE1",
+   "deals": 17,
+   "eur_m": 43.0
+  },
+  {
+   "from": "GB1",
+   "to": "NL1",
+   "deals": 8,
+   "eur_m": 41.4
+  },
+  {
+   "from": "ES1",
+   "to": "NL1",
+   "deals": 9,
+   "eur_m": 39.2
+  },
+  {
+   "from": "BE1",
+   "to": "ES1",
+   "deals": 6,
+   "eur_m": 33.9
+  },
+  {
+   "from": "L1",
+   "to": "PO1",
+   "deals": 6,
+   "eur_m": 33.2
+  },
+  {
+   "from": "L1",
+   "to": "BE1",
+   "deals": 15,
+   "eur_m": 31.0
+  },
+  {
+   "from": "NL1",
+   "to": "BE1",
+   "deals": 9,
+   "eur_m": 27.9
+  },
+  {
+   "from": "IT1",
+   "to": "BE1",
+   "deals": 9,
+   "eur_m": 27.7
+  },
+  {
+   "from": "PO1",
+   "to": "NL1",
+   "deals": 4,
+   "eur_m": 25.3
+  },
+  {
+   "from": "PO1",
+   "to": "BE1",
+   "deals": 4,
+   "eur_m": 22.7
+  },
+  {
+   "from": "GB1",
+   "to": "BE1",
+   "deals": 7,
+   "eur_m": 17.9
+  },
+  {
+   "from": "FR1",
+   "to": "PO1",
+   "deals": 11,
+   "eur_m": 13.5
+  },
+  {
+   "from": "FR1",
+   "to": "NL1",
+   "deals": 6,
+   "eur_m": 10.9
+  },
+  {
+   "from": "ES1",
+   "to": "BE1",
+   "deals": 3,
+   "eur_m": 5.0
+  }
+ ]
+}

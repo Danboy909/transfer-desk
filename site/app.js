@@ -1,5 +1,5 @@
 "use strict";
-const { econ, models, clubs, players, january } = window.DATA;
+const { econ, models, clubs, players, january, market } = window.DATA;
 const LEAGUE = { GB1: "Premier League", ES1: "La Liga", IT1: "Serie A", L1: "Bundesliga", FR1: "Ligue 1", NL1: "Eredivisie", PO1: "Liga Portugal", BE1: "Belgian Pro League" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -129,6 +129,8 @@ function render() {
   return r;
 }
 let redrawDossier = () => {};
+const PART = [["Club strength", 0.35], ["Playing time", 0.25], ["Goals and assists", 0.2], ["European football", 0.15], ["League", 0.5]].map(([n, s]) => [players.factors.indexOf(n), s]);
+const similar = (p) => P.filter((q) => q.sub === p.sub && q.id !== p.id).map((q) => [PART.reduce((a, [i, s]) => a + ((q.parts[i] - p.parts[i]) / s) ** 2, ((q.age - p.age) / 2) ** 2), q]).sort((a, b) => a[0] - b[0]).slice(0, 5).map((r) => r[1]);
 function open(id) {
   const p = P.find((q) => q.id === id); if (!p) return; current = id;
   const years = p.contract ? +p.contract.slice(0, 4) : null, rs = models.resale_by_age[String(Math.max(18, Math.min(34, Math.floor(p.age))))];
@@ -139,7 +141,9 @@ function open(id) {
     ${years && years <= 2027 ? `<p class="sub"><b>Short contract.</b> One year left typically lowers the price about ${Math.abs(models.contract_effect_on_value_vs_3_years["1"].pct).toFixed(0)}% against three years, and the model can’t see that.</p>` : ""}
     <h4>How the model gets there</h4><div id="c-steps" class="chart"></div>
     <h4>What players his age were worth later</h4><table><thead><tr><th>After</th><th class="n">Typical</th><th class="n">Middle half</th></tr></thead><tbody>${rs.map((r) => `<tr><td>${r.h} ${r.h === 1 ? "year" : "years"}</td><td class="n">${m(p.value * r.p50)}</td><td class="n">${m(p.value * r.p25)} to ${m(p.value * r.p75)}</td></tr>`).join("")}</tbody></table>
-    <p class="note">Based on today’s price and what happened to past ${Math.floor(p.age)}-year-olds.</p>`;
+    <p class="note">Based on today’s price and what happened to past ${Math.floor(p.age)}-year-olds.</p>
+    <h4>Most similar players</h4><table><tbody>${similar(p).map((q) => `<tr><td><button type="button" class="link" data-sim="${q.id}">${esc(q.name)}</button><small>${esc(q.club)}, ${Math.floor(q.age)}</small></td><td class="n">${m(q.value)}</td></tr>`).join("")}</tbody></table>
+    <p class="note">Same position, closest on age, minutes, output, club strength and European football. Price isn’t used to match them.</p>`;
   redrawDossier = () => {
     const el = $("#c-steps"); if (!el) return; const w = Math.max(260, el.clientWidth), lw = 132, row = 28;
     let v = players.base_m; const steps = [["Average player", 0, v, null]];
@@ -160,11 +164,91 @@ function open(id) {
   document.querySelectorAll("#t-players tbody tr").forEach((t) => t.setAttribute("aria-current", +t.dataset.id === id));
 }
 charts.push(() => redrawDossier());
+$("#dossier").addEventListener("click", (e) => { const b = e.target.closest("[data-sim]"); if (b) { open(+b.dataset.sim); $("#dossier h3").scrollIntoView({ block: "center" }); } });
 $("#filters").addEventListener("input", () => { shown = 25; render(); });
 $("#filters").addEventListener("submit", (e) => e.preventDefault());
 $("#more").addEventListener("click", () => { shown += 25; render(); });
 $("#t-players").addEventListener("click", (e) => { const t = e.target.closest("tr[data-id]"); if (!t) return; open(+t.dataset.id); if (innerWidth <= 900) $("#dossier").scrollIntoView({ block: "start" }); });
 const first = render()[0]; if (first) open(first.id);
+
+/* ---------- money flows ---------- */
+const flows = market.flows, OTHER = "Other", lname = (k) => LEAGUE[k] || "Everywhere else", total = flows.reduce((a, f) => a + f.eur_m, 0);
+const into = (k) => flows.filter((f) => f.to === k).reduce((a, f) => a + f.eur_m, 0), outOf = (k) => flows.filter((f) => f.from === k).reduce((a, f) => a + f.eur_m, 0);
+const bn = (x) => (x >= 1000 ? "€" + (x / 1000).toFixed(1) + "bn" : "€" + x.toFixed(0) + "m");
+$("#money-head").textContent = `Of every €1 spent, ${Math.round(100 * into("GB1") / total)} cents came from the Premier League.`;
+$("#money-text").textContent = `English clubs spent ${bn(into("GB1"))} of the ${bn(total)} total. ${bn(flows.find((f) => f.from === "GB1" && f.to === "GB1").eur_m)} of that stayed in England, and the rest funded everyone else. Pick a league to see where its money went.`;
+const su = market.step_up;
+$("#step-text").textContent = `Smaller leagues live off this. For players with the same age, form and market value, Dutch, Portuguese and Belgian clubs get ${su.big5_vs_local_buyer_same_value.pct.toFixed(0)}% more when the buyer is from a big-five league. Portuguese clubs also sell well: they get ${su.portugal_vs_netherlands_same_value.pct.toFixed(0)}% more than Dutch clubs for equivalent players (95% interval ${sgn(su.portugal_vs_netherlands_same_value.lo)} to ${sgn(su.portugal_vs_netherlands_same_value.hi)}).`;
+$("#m-league").innerHTML = opts;
+const drawFlow = chart("#c-flow", (w) => {
+  const pick = $("#m-league").value, sell = [...Object.keys(LEAGUE), OTHER].sort((a, b) => outOf(b) - outOf(a)), buy = Object.keys(LEAGUE).sort((a, b) => into(b) - into(a));
+  const h = w < 560 ? 560 : 620, gap = 12, bar = 12, lab = w < 560 ? 96 : 150, k = (h - gap * (sell.length - 1)) / total, x1 = lab + bar, x2 = w - lab - bar, small = w < 560;
+  const top = {}, tot2 = {}; let y = 0; sell.forEach((l) => { top[l] = y; y += outOf(l) * k + gap; });
+  const kb = k, freeSpace = h - total * kb, gb = freeSpace / (buy.length - 1), bt = {}; y = 0; buy.forEach((l) => { bt[l] = y; y += into(l) * kb + gb; });
+  const so = { ...top }, bo = { ...bt }; let back = "", front = "", labels = "";
+  const name = (l) => small ? { GB1: "England", ES1: "Spain", IT1: "Italy", L1: "Germany", FR1: "France", NL1: "Netherl.", PO1: "Portugal", BE1: "Belgium", Other: "Elsewhere" }[l] : lname(l);
+  sell.forEach((f) => buy.forEach((t) => {
+    const r = flows.find((q) => q.from === f && q.to === t); if (!r) return; const H = r.eur_m * k, a = so[f], b = bo[t]; so[f] += H; bo[t] += H;
+    const mx = (x1 + x2) / 2, on = t === pick, tip = `<b>${lname(f)} to ${lname(t)}</b><br>${bn(r.eur_m)} for ${r.deals} players`;
+    const d = `<path d="M${x1} ${a}C${mx} ${a} ${mx} ${b} ${x2} ${b}V${b + H}C${mx} ${b + H} ${mx} ${a + H} ${x1} ${a + H}Z" fill="${on ? C.up : "#8f9a94"}" fill-opacity="${on ? 0.55 : 0.16}" data-tip="${esc(tip)}"/>`;
+    if (on) front += d; else back += d;
+  }));
+  sell.forEach((l) => { const H = outOf(l) * k; labels += `<rect x="${lab}" y="${top[l]}" width="${bar}" height="${Math.max(1.5, H)}" fill="${C.soft}"/>` + T(lab - 8, top[l] + H / 2, name(l), { anchor: "end", size: small ? 12.5 : 14 }); });
+  buy.forEach((l) => { const H = into(l) * k; labels += `<rect x="${x2}" y="${bt[l]}" width="${bar}" height="${Math.max(1.5, H)}" fill="${l === pick ? C.up : C.soft}"/>` + T(w - lab + 8, bt[l] + H / 2, name(l), { size: small ? 12.5 : 14, weight: l === pick ? 700 : 400 }) + (H > 34 || l === pick ? T(w - lab + 8, bt[l] + H / 2 + 17, bn(into(l)), { size: 12.5, fill: C.soft }) : ""); });
+  return svg(w, h + 14, `<g transform="translate(0 4)">${back}${front}${labels}</g>`);
+});
+$("#m-league").addEventListener("change", drawFlow);
+
+/* ---------- fund ---------- */
+const F = market.fund, rc = market.resale_check, beat = F.years.filter((y) => y.model_pct > y.pool_pct).length;
+$("#fund-text").textContent = `Every summer, buy the 20 players under 24 that the model rates furthest above their price (€2m to €30m), put equal money in each, and check back a year later. The picks gained ${F.avg_model_pct.toFixed(0)}% a year on average, against ${F.avg_pool_pct.toFixed(0)}% for all similar players, and did better in ${beat} of ${F.years.length} years. Each year’s picks use only what was known that June.`;
+$("#fund-keys").innerHTML = `<span><i class="k-dot"></i>Model’s 20 picks</span><span><i class="k-tick"></i>All similar players</span><span><i class="k-band"></i>90% of random 20-player picks</span>`;
+chart("#c-fund", (w) => {
+  const Y = F.years, row = 46, l = 56, x = (v) => l + ((v + 20) / 130) * (w - l - 64), h = Y.length * row + 30;
+  let s = (w < 480 ? [0, 50, 100] : [0, 25, 50, 75, 100]).map((t) => L(x(t), 0, x(t), h - 26, { stroke: t ? C.grid : C.soft }) + T(x(t), h - 10, t ? sgn(t) : "0%", { size: 12.5, fill: C.soft, anchor: "middle" })).join("");
+  Y.forEach((r, i) => {
+    const y = i * row + row / 2;
+    s += T(0, y, r.bought, { weight: 600 }) + `<rect x="${x(r.random_p5)}" y="${y - 9}" width="${x(r.random_p95) - x(r.random_p5)}" height="18" rx="4" fill="#dfe6e1"/>` + L(x(r.pool_pct), y - 13, x(r.pool_pct), y + 13, { stroke: C.ink, w: 2.5 });
+    s += `<circle cx="${x(r.model_pct)}" cy="${y}" r="7" fill="${C.up}" stroke="#fff" stroke-width="2"/>` + T(w, y, sgn(r.model_pct), { anchor: "end", weight: 600 });
+    s += hit(0, y - row / 2, w, row, `<b>Summer ${r.bought}</b><br>Model’s picks: ${sgn(r.model_pct)}<br>All ${r.pool} similar players: ${sgn(r.pool_pct)}<br>Random picks: ${sgn(r.random_p5)} to ${sgn(r.random_p95)}<br>${r.winners} of 20 went up`);
+  });
+  return svg(w, h, s);
+});
+const g3 = rc.median_fee_gain_by_gap_third_pct;
+$("#fund-real").textContent = `Partly checked. Those gains use Transfermarkt’s prices, so I also looked at ${rc.sales} similar players who were later sold for a real fee. The third the model liked most went for ${g3.high.toFixed(0)}% more than their earlier price. The third it liked least went for ${Math.abs(g3.low) < 0.5 ? "no more than" : g3.low.toFixed(0) + "% more than"} theirs.`;
+$("#fund-limits").textContent = `You can’t buy 20 players at list price and sell them all a year later. Wages, agents, signing bonuses and players refusing to move are all left out. Averages also hide the spread: a few big winners do most of the work, and in 2021 the picks did slightly worse than average.`;
+$("#fund-picks").innerHTML = [...F.years].reverse().map((y) => `<div><h3>${y.bought}</h3><ul>${y.picks.map((p) => `<li><span>${esc(p.name)}</span><span class="n">${m(p.from)} to ${p.to === null ? "no price" : m(p.to)}</span></li>`).join("")}</ul></div>`).join("");
+
+/* ---------- squad builder: exact knapsack, solved in the browser ---------- */
+const SLOTS = [["Goalkeeper", ["Goalkeeper"], [[50, 91]]], ["Right-back", ["Right-Back"], [[86, 70]]], ["Centre-back", ["Centre-Back"], [[63, 75], [37, 75]]], ["Left-back", ["Left-Back"], [[14, 70]]],
+  ["Midfield", ["Defensive Midfield", "Central Midfield", "Attacking Midfield"], [[50, 54], [77, 44], [23, 44]]], ["Right wing", ["Right Winger", "Right Midfield"], [[83, 20]]], ["Left wing", ["Left Winger", "Left Midfield"], [[17, 20]]], ["Striker", ["Centre-Forward", "Second Striker"], [[50, 11]]]];
+function bestOf(c, k, B) {   // best k players from one position, for every possible budget
+  const W = B + 1, dp = new Float64Array((k + 1) * W).fill(-Infinity), keep = c.map(() => new Uint8Array((k + 1) * W)); dp.fill(0, 0, W);
+  c.forEach((p, i) => { const cost = Math.ceil(p.value * 2 - 1e-9); for (let j = k; j; j--) for (let b = B; b >= cost; b--) { const v = dp[(j - 1) * W + b - cost] + p.model; if (v > dp[j * W + b]) { dp[j * W + b] = v; keep[i][j * W + b] = 1; } } });
+  return { val: dp.subarray(k * W), pick(b) { const out = []; for (let i = c.length - 1, j = k; i >= 0 && j; i--) if (keep[i][j * W + b]) { out.push(c[i]); b -= Math.ceil(c[i].value * 2 - 1e-9); j--; } return out; } };
+}
+function solveXI(pool, budget) {
+  const B = Math.round(budget * 2), groups = SLOTS.map(([, subs, spots]) => bestOf(pool.filter((p) => subs.includes(p.sub)), spots.length, B));
+  let tot = new Float64Array(B + 1); const choice = [];
+  for (const g of groups) { const next = new Float64Array(B + 1).fill(-Infinity), ch = new Uint16Array(B + 1); for (let b = 0; b <= B; b++) for (let s = 0; s <= b; s++) { const v = tot[b - s] + g.val[s]; if (v > next[b]) { next[b] = v; ch[b] = s; } } tot = next; choice.push(ch); }
+  if (!Number.isFinite(tot[B])) return null;
+  const xi = []; let b = B; for (let i = groups.length - 1; i >= 0; i--) { xi[i] = groups[i].pick(choice[i][b]); b -= choice[i][b]; } return xi;
+}
+const banned = new Set(); $("#b-league").innerHTML = `<option value="">All eight leagues</option>` + opts;
+function buildXI() {
+  const budget = +$("#b-budget").value, maxAge = +$("#b-age").value, lg = $("#b-league").value, long = $("#b-contract").checked;
+  $("#b-out").textContent = `€${budget}m`; $("#b-ageout").textContent = maxAge; $("#b-reset").hidden = !banned.size;
+  const xi = solveXI(P.filter((p) => !banned.has(p.id) && Math.floor(p.age) <= maxAge && (!lg || p.league === lg) && (!long || (p.contract && p.contract > "2027-06-30"))), budget);
+  if (!xi) { $("#b-field").innerHTML = `<p class="none">No full team fits. Raise the budget or the age limit.</p>`; $("#b-totals").innerHTML = ""; return; }
+  const all = xi.flat(), sum = (f) => all.reduce((a, p) => a + f(p), 0);
+  $("#b-field").innerHTML = `<svg viewBox="0 0 100 130" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".45" stroke-width=".5"><rect x=".5" y=".5" width="99" height="129"/><path d="M.5 65H99.5M22 .5V20H78V.5M22 129.5V110H78V129.5M37 .5V7H63V.5M37 129.5V123H63V129.5"/><ellipse cx="50" cy="65" rx="13" ry="13"/></g></svg>` +
+    xi.map((g, i) => g.map((p, j) => { const [x, y] = SLOTS[i][2][j]; return `<div class="man" style="left:${x}%;top:${y}%"><div class="chip"><button type="button" data-open="${p.id}"><b>${esc(p.name.split(" ").length > 1 ? p.name.split(" ").slice(1).join(" ") : p.name)}</b><span>${m(p.value)}</span></button><button type="button" class="x" data-ban="${p.id}" aria-label="Rule out ${esc(p.name)}">×</button></div></div>`; }).join("")).join("");
+  $("#b-totals").innerHTML = `<div><b>${m(sum((p) => p.value))}</b>Price</div><div><b>${m(sum((p) => p.model))}</b>Model value</div><div><b>${(sum((p) => p.age) / 11).toFixed(1)}</b>Average age</div>`;
+}
+$("#b-form").addEventListener("input", buildXI); $("#b-form").addEventListener("submit", (e) => e.preventDefault());
+$("#b-reset").addEventListener("click", () => { banned.clear(); buildXI(); });
+$("#b-field").addEventListener("click", (e) => { const o = e.target.closest("[data-open]"), x = e.target.closest("[data-ban]"); if (x) { banned.add(+x.dataset.ban); buildXI(); } else if (o) { open(+o.dataset.open); $("#dossier").scrollIntoView({ block: "center" }); } });
+buildXI();
 
 /* ---------- January forecasts ---------- */
 const jr = january.replay, [jlo, jhi] = jr.range_80_multipliers;
@@ -174,12 +258,29 @@ $("#jan-note").innerHTML = `Players the press has linked with a January move. Th
 
 /* ---------- clubs ---------- */
 $("#c-league").innerHTML = opts;
-const cs = models.club_signal;
-$("#club-text").textContent = `Each signing is priced by a model that knows the player and his market value but not who is buying. This shows how far each club’s fees sit above or below that price. Most of it is noise: the model’s typical miss on a single deal is ${models.fee_test_2025_26["LightGBM, plus prior value"].median_abs_pct_error.toFixed(0)}%, while clubs in the same league really differ by only about ${cs.between_club_sd_pct.toFixed(0)}%. Trust the big gaps, not the exact order.`;
-const drawClubs = chart("#c-clubs", (w) => intervals(w, clubs.filter((c) => c.league === $("#c-league").value).map((c) => ({
-  label: c.club, pct: c.premium_pct, lo: c.lo, hi: c.hi, color: c.lo > 0 ? C.down : c.hi < 0 ? C.up : C.soft,
-  tip: `<b>${esc(c.club)}</b><br>${sgn(c.premium_pct)} against model price (${sgn(c.lo)} to ${sgn(c.hi)})<br>${c.deals} signings, €${c.spend_m.toFixed(0)}m spent${c.value_per_euro ? `<br>€${c.value_per_euro.toFixed(2)} of value per €1 after a year (${c.judged} deals)` : ""}` })),
-  { min: -65, max: 95, ticks: w < 520 ? [-50, 0, 50] : [-50, -25, 0, 25, 50, 75], labelW: 210, row: 34, zero: "Model price" }));
+const cs = models.club_signal, TR = market.trading, TL = market.trading_by_league;
+let clubView = "back";
+const drawClubs = chart("#c-clubs", (w) => {
+  const lg = $("#c-league").value;
+  if (clubView === "paid") {
+    $("#club-text").textContent = `Each signing is priced by a model that knows the player and his market value but not who is buying. This shows how far each club’s fees sit above or below that price. Most of it is noise: the model’s typical miss on a single deal is ${models.fee_test_2025_26["LightGBM, plus prior value"].median_abs_pct_error.toFixed(0)}%, while clubs in the same league really differ by only about ${cs.between_club_sd_pct.toFixed(0)}%. Trust the big gaps, not the exact order.`;
+    $("#club-note").textContent = "Clubs with at least 8 paid signings since 2021/22. Small samples are pulled toward their league’s average, and lines are 95% ranges.";
+    return intervals(w, clubs.filter((c) => c.league === lg).map((c) => ({ label: c.club, pct: c.premium_pct, lo: c.lo, hi: c.hi, color: c.lo > 0 ? C.down : c.hi < 0 ? C.up : C.soft,
+      tip: `<b>${esc(c.club)}</b><br>${sgn(c.premium_pct)} against model price (${sgn(c.lo)} to ${sgn(c.hi)})<br>${c.deals} signings, €${c.spend_m.toFixed(0)}m spent` })),
+      { min: -65, max: 95, ticks: w < 520 ? [-50, 0, 50] : [-50, -25, 0, 25, 50, 75], labelW: 210, row: 34, zero: "Model price" });
+  }
+  $("#club-text").textContent = `Take every player a club paid for from 2021/22 to 2024/25. Add up what it sold them for, plus what those still there are worth, and count players who left for free as zero. ${LEAGUE[lg]} clubs together have €${TL[lg].multiple.toFixed(2)} to show for every €1 spent. For comparison: ${Object.keys(LEAGUE).filter((k) => k !== lg && ["GB1", "ES1", "PO1", "BE1"].includes(k)).map((k) => `${LEAGUE[k]} €${TL[k].multiple.toFixed(2)}`).join(", ")}.`;
+  $("#club-note").textContent = "Clubs with at least 8 paid signings in those four seasons, valued in June 2026. Wages, agents, academy players and trophies aren’t counted. A few big deals can swing a small club.";
+  const rows = TR.filter((c) => c.league === lg), row = 34, lw = Math.min(210, w * 0.42), max = Math.max(2, ...rows.map((r) => r.multiple)), x = (v) => lw + (v / max) * (w - lw - 60), h = rows.length * row + 30;
+  let s = "", tags = "", hits = "";
+  rows.forEach((r, i) => { const y = i * row + row / 2, X = x(r.multiple), long = r.club.length * 7.4 > lw - 10, words = r.club.split(" "), cut = Math.ceil(words.length / 2);
+    s += long && words.length > 1 ? T(0, y - 8, words.slice(0, cut).join(" "), { size: 13 }) + T(0, y + 8, words.slice(cut).join(" "), { size: 13 }) : T(0, y, r.club);
+    s += `<path d="M${lw} ${y - 8}H${X - 4}Q${X} ${y - 8} ${X} ${y - 4}V${y + 4}Q${X} ${y + 8} ${X - 4} ${y + 8}H${lw}Z" fill="${r.multiple >= 1 ? C.up : C.down}"/>`; tags += T(X + 8, y, "€" + r.multiple.toFixed(2), { weight: 600 });
+    hits += hit(0, y - row / 2, w, row, `<b>${esc(r.club)}</b><br>${r.signings} signings for €${r.cost_m.toFixed(0)}m<br>Worth €${r.back_m.toFixed(0)}m now, €${r.cash_m.toFixed(0)}m of it from ${r.sold} sales<br>${r.free} left for free`); });
+  s += L(x(1), 0, x(1), h - 24, { stroke: C.ink, w: 1.5, dash: "6 4" }) + T(x(1), h - 10, "Money back: €1.00", { size: 12.5, fill: C.soft, anchor: "middle" });
+  return svg(w, h, s + `<g stroke="#fff" stroke-width="5" stroke-linejoin="round" style="paint-order:stroke">${tags}</g>` + hits);
+});
+$("#club-toggle").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; clubView = b.dataset.v; document.querySelectorAll("#club-toggle button").forEach((q) => q.setAttribute("aria-pressed", q === b)); drawClubs(); });
 $("#c-league").addEventListener("change", drawClubs);
 
 /* ---------- method ---------- */
