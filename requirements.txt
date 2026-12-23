@@ -1,0 +1,8 @@
+duckdb
+pandas
+numpy
+statsmodels
+patsy
+scikit-learn
+lightgbm
+pytest

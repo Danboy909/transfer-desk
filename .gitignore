@@ -1,0 +1,10 @@
+.venv/
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+__pycache__/
+.pytest_cache/
+_old_meridian_scaffold/
+.DS_Store
+# personal notes, not part of the public project
+docs/cv_bullets.md

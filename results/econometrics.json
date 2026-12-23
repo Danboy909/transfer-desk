@@ -1,0 +1,827 @@
+{
+ "q1_main_all_leagues_vs_pl": {
+  "ES1": {
+   "pct": -57.9,
+   "lo": -67.4,
+   "hi": -45.5,
+   "p": 0.0,
+   "n": 1936
+  },
+  "IT1": {
+   "pct": -45.8,
+   "lo": -55.2,
+   "hi": -34.4,
+   "p": 0.0,
+   "n": 1936
+  },
+  "L1": {
+   "pct": -57.1,
+   "lo": -65.0,
+   "hi": -47.3,
+   "p": 0.0,
+   "n": 1936
+  },
+  "FR1": {
+   "pct": -43.1,
+   "lo": -54.3,
+   "hi": -29.0,
+   "p": 0.0,
+   "n": 1936
+  },
+  "NL1": {
+   "pct": -76.5,
+   "lo": -85.4,
+   "hi": -62.0,
+   "p": 0.0,
+   "n": 1936
+  },
+  "PO1": {
+   "pct": -65.1,
+   "lo": -77.7,
+   "hi": -45.3,
+   "p": 0.0,
+   "n": 1936
+  },
+  "BE1": {
+   "pct": -76.3,
+   "lo": -83.3,
+   "hi": -66.3,
+   "p": 0.0,
+   "n": 1936
+  }
+ },
+ "q1_spain_vs_england": {
+  "raw gap": {
+   "pct": -72.8,
+   "lo": -82.8,
+   "hi": -57.1,
+   "p": 0.0,
+   "n": 1936
+  },
+  "main: same fundamentals": {
+   "pct": -57.9,
+   "lo": -67.4,
+   "hi": -45.5,
+   "p": 0.0,
+   "n": 1936
+  },
+  "same prior market value too": {
+   "pct": -42.9,
+   "lo": -51.1,
+   "hi": -33.2,
+   "p": 0.0,
+   "n": 1936
+  },
+  "2022/23 onwards only": {
+   "pct": -59.1,
+   "lo": -68.4,
+   "hi": -46.9,
+   "p": 0.0,
+   "n": 1662
+  },
+  "without the 5% biggest deals": {
+   "pct": -58.1,
+   "lo": -67.5,
+   "hi": -45.8,
+   "p": 0.0,
+   "n": 1839
+  },
+  "without Real, Barca, Atletico": {
+   "pct": -65.9,
+   "lo": -72.4,
+   "hi": -57.8,
+   "p": 0.0,
+   "n": 1896
+  },
+  "bought from other leagues only": {
+   "pct": -47.4,
+   "lo": -58.2,
+   "hi": -33.7,
+   "p": 0.0,
+   "n": 1515
+  }
+ },
+ "q1_value_kept": {
+  "12": {
+   "matched_share": 0.995,
+   "GB1": {
+    "n": 322,
+    "median_value_per_euro": 0.91,
+    "pooled_value_per_euro": 0.94,
+    "median_growth": 1.1
+   },
+   "ES1": {
+    "n": 148,
+    "median_value_per_euro": 1.16,
+    "pooled_value_per_euro": 1.26,
+    "median_growth": 0.85
+   },
+   "IT1": {
+    "n": 305,
+    "median_value_per_euro": 1.0,
+    "pooled_value_per_euro": 1.13,
+    "median_growth": 1.0
+   },
+   "L1": {
+    "n": 191,
+    "median_value_per_euro": 1.25,
+    "pooled_value_per_euro": 1.28,
+    "median_growth": 0.9
+   },
+   "FR1": {
+    "n": 211,
+    "median_value_per_euro": 1.06,
+    "pooled_value_per_euro": 1.13,
+    "median_growth": 1.07
+   },
+   "NL1": {
+    "n": 89,
+    "median_value_per_euro": 1.67,
+    "pooled_value_per_euro": 1.43,
+    "median_growth": 1.2
+   },
+   "PO1": {
+    "n": 84,
+    "median_value_per_euro": 1.35,
+    "pooled_value_per_euro": 1.42,
+    "median_growth": 1.38
+   },
+   "BE1": {
+    "n": 96,
+    "median_value_per_euro": 1.39,
+    "pooled_value_per_euro": 1.42,
+    "median_growth": 1.0
+   },
+   "ES1_vs_GB1_value_per_euro": {
+    "pct": 36.7,
+    "lo": 19.3,
+    "hi": 56.7,
+    "p": 0.0,
+    "n": 1446
+   },
+   "ES1_vs_GB1_player_growth": {
+    "pct": -21.0,
+    "lo": -32.2,
+    "hi": -8.0,
+    "p": 0.0024,
+    "n": 1446
+   }
+  },
+  "24": {
+   "matched_share": 0.977,
+   "GB1": {
+    "n": 234,
+    "median_value_per_euro": 0.89,
+    "pooled_value_per_euro": 0.96,
+    "median_growth": 1.1
+   },
+   "ES1": {
+    "n": 111,
+    "median_value_per_euro": 1.25,
+    "pooled_value_per_euro": 1.28,
+    "median_growth": 0.7
+   },
+   "IT1": {
+    "n": 207,
+    "median_value_per_euro": 0.89,
+    "pooled_value_per_euro": 1.13,
+    "median_growth": 0.8
+   },
+   "L1": {
+    "n": 135,
+    "median_value_per_euro": 1.0,
+    "pooled_value_per_euro": 1.17,
+    "median_growth": 0.8
+   },
+   "FR1": {
+    "n": 154,
+    "median_value_per_euro": 0.93,
+    "pooled_value_per_euro": 1.04,
+    "median_growth": 0.86
+   },
+   "NL1": {
+    "n": 64,
+    "median_value_per_euro": 1.63,
+    "pooled_value_per_euro": 1.51,
+    "median_growth": 1.33
+   },
+   "PO1": {
+    "n": 63,
+    "median_value_per_euro": 1.2,
+    "pooled_value_per_euro": 1.53,
+    "median_growth": 1.25
+   },
+   "BE1": {
+    "n": 74,
+    "median_value_per_euro": 1.12,
+    "pooled_value_per_euro": 1.36,
+    "median_growth": 0.85
+   },
+   "ES1_vs_GB1_value_per_euro": {
+    "pct": 34.9,
+    "lo": 7.5,
+    "hi": 69.3,
+    "p": 0.0099,
+    "n": 1042
+   },
+   "ES1_vs_GB1_player_growth": {
+    "pct": -27.6,
+    "lo": -42.8,
+    "hi": -8.3,
+    "p": 0.0074,
+    "n": 1042
+   }
+  }
+ },
+ "q2_r2": {
+  "with_age": 0.634,
+  "without_age": 0.513
+ },
+ "q2_fee_by_age_index_24": {
+  "Attack": [
+   {
+    "age": 18,
+    "index": 343.8,
+    "lo": 243.6,
+    "hi": 485.1,
+    "n": 4
+   },
+   {
+    "age": 19,
+    "index": 263.1,
+    "lo": 203.8,
+    "hi": 339.6,
+    "n": 14
+   },
+   {
+    "age": 20,
+    "index": 203.6,
+    "lo": 171.1,
+    "hi": 242.3,
+    "n": 36
+   },
+   {
+    "age": 21,
+    "index": 161.0,
+    "lo": 144.7,
+    "hi": 179.2,
+    "n": 44
+   },
+   {
+    "age": 22,
+    "index": 131.4,
+    "lo": 123.8,
+    "hi": 139.5,
+    "n": 62
+   },
+   {
+    "age": 23,
+    "index": 111.8,
+    "lo": 108.5,
+    "hi": 115.2,
+    "n": 81
+   },
+   {
+    "age": 24,
+    "index": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "n": 74
+   },
+   {
+    "age": 25,
+    "index": 92.6,
+    "lo": 88.9,
+    "hi": 96.5,
+    "n": 99
+   },
+   {
+    "age": 26,
+    "index": 86.4,
+    "lo": 79.4,
+    "hi": 94.1,
+    "n": 63
+   },
+   {
+    "age": 27,
+    "index": 79.3,
+    "lo": 70.2,
+    "hi": 89.4,
+    "n": 49
+   },
+   {
+    "age": 28,
+    "index": 70.6,
+    "lo": 61.1,
+    "hi": 81.5,
+    "n": 36
+   },
+   {
+    "age": 29,
+    "index": 61.2,
+    "lo": 52.3,
+    "hi": 71.5,
+    "n": 31
+   },
+   {
+    "age": 30,
+    "index": 51.8,
+    "lo": 43.9,
+    "hi": 60.9,
+    "n": 20
+   },
+   {
+    "age": 31,
+    "index": 42.9,
+    "lo": 36.2,
+    "hi": 50.9,
+    "n": 14
+   },
+   {
+    "age": 32,
+    "index": 34.9,
+    "lo": 29.1,
+    "hi": 41.9,
+    "n": 14
+   },
+   {
+    "age": 33,
+    "index": 28.0,
+    "lo": 22.8,
+    "hi": 34.4,
+    "n": 11
+   },
+   {
+    "age": 34,
+    "index": 22.2,
+    "lo": 17.4,
+    "hi": 28.2,
+    "n": 2
+   }
+  ],
+  "Midfield": [
+   {
+    "age": 18,
+    "index": 278.5,
+    "lo": 176.8,
+    "hi": 438.9,
+    "n": 4
+   },
+   {
+    "age": 19,
+    "index": 225.4,
+    "lo": 160.2,
+    "hi": 317.2,
+    "n": 10
+   },
+   {
+    "age": 20,
+    "index": 183.7,
+    "lo": 144.9,
+    "hi": 233.0,
+    "n": 26
+   },
+   {
+    "age": 21,
+    "index": 151.9,
+    "lo": 130.8,
+    "hi": 176.5,
+    "n": 45
+   },
+   {
+    "age": 22,
+    "index": 128.3,
+    "lo": 117.9,
+    "hi": 139.6,
+    "n": 61
+   },
+   {
+    "age": 23,
+    "index": 111.4,
+    "lo": 107.1,
+    "hi": 116.0,
+    "n": 71
+   },
+   {
+    "age": 24,
+    "index": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "n": 67
+   },
+   {
+    "age": 25,
+    "index": 91.6,
+    "lo": 87.3,
+    "hi": 96.0,
+    "n": 59
+   },
+   {
+    "age": 26,
+    "index": 83.6,
+    "lo": 75.9,
+    "hi": 92.2,
+    "n": 53
+   },
+   {
+    "age": 27,
+    "index": 74.6,
+    "lo": 65.2,
+    "hi": 85.3,
+    "n": 39
+   },
+   {
+    "age": 28,
+    "index": 64.4,
+    "lo": 55.1,
+    "hi": 75.2,
+    "n": 28
+   },
+   {
+    "age": 29,
+    "index": 53.9,
+    "lo": 45.7,
+    "hi": 63.5,
+    "n": 18
+   },
+   {
+    "age": 30,
+    "index": 44.0,
+    "lo": 37.2,
+    "hi": 52.0,
+    "n": 24
+   },
+   {
+    "age": 31,
+    "index": 35.0,
+    "lo": 29.4,
+    "hi": 41.7,
+    "n": 17
+   },
+   {
+    "age": 32,
+    "index": 27.3,
+    "lo": 22.5,
+    "hi": 33.3,
+    "n": 7
+   },
+   {
+    "age": 33,
+    "index": 21.0,
+    "lo": 16.6,
+    "hi": 26.6,
+    "n": 6
+   },
+   {
+    "age": 34,
+    "index": 15.9,
+    "lo": 11.9,
+    "hi": 21.3,
+    "n": 1
+   }
+  ],
+  "Defender": [
+   {
+    "age": 18,
+    "index": 247.2,
+    "lo": 164.1,
+    "hi": 372.3,
+    "n": 2
+   },
+   {
+    "age": 19,
+    "index": 211.5,
+    "lo": 156.3,
+    "hi": 286.1,
+    "n": 18
+   },
+   {
+    "age": 20,
+    "index": 181.1,
+    "lo": 147.5,
+    "hi": 222.3,
+    "n": 23
+   },
+   {
+    "age": 21,
+    "index": 155.3,
+    "lo": 136.9,
+    "hi": 176.2,
+    "n": 44
+   },
+   {
+    "age": 22,
+    "index": 133.6,
+    "lo": 124.5,
+    "hi": 143.5,
+    "n": 78
+   },
+   {
+    "age": 23,
+    "index": 115.4,
+    "lo": 111.2,
+    "hi": 119.7,
+    "n": 71
+   },
+   {
+    "age": 24,
+    "index": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "n": 73
+   },
+   {
+    "age": 25,
+    "index": 86.8,
+    "lo": 82.6,
+    "hi": 91.3,
+    "n": 71
+   },
+   {
+    "age": 26,
+    "index": 75.1,
+    "lo": 67.8,
+    "hi": 83.2,
+    "n": 60
+   },
+   {
+    "age": 27,
+    "index": 64.5,
+    "lo": 56.0,
+    "hi": 74.3,
+    "n": 53
+   },
+   {
+    "age": 28,
+    "index": 54.9,
+    "lo": 46.6,
+    "hi": 64.7,
+    "n": 49
+   },
+   {
+    "age": 29,
+    "index": 46.3,
+    "lo": 38.6,
+    "hi": 55.6,
+    "n": 23
+   },
+   {
+    "age": 30,
+    "index": 38.8,
+    "lo": 31.5,
+    "hi": 47.8,
+    "n": 17
+   },
+   {
+    "age": 31,
+    "index": 32.3,
+    "lo": 25.1,
+    "hi": 41.5,
+    "n": 14
+   },
+   {
+    "age": 32,
+    "index": 26.7,
+    "lo": 19.4,
+    "hi": 36.8,
+    "n": 10
+   },
+   {
+    "age": 33,
+    "index": 22.0,
+    "lo": 14.6,
+    "hi": 33.1,
+    "n": 3
+   },
+   {
+    "age": 34,
+    "index": 18.0,
+    "lo": 10.8,
+    "hi": 30.2,
+    "n": 3
+   }
+  ]
+ },
+ "q2_value_change_next_year": [
+  {
+   "age": 18,
+   "n": 89,
+   "median_pct": 40.0,
+   "p25": 0.0,
+   "p75": 125.0,
+   "share_rising": 64.0,
+   "missing_pct": 3.3
+  },
+  {
+   "age": 19,
+   "n": 370,
+   "median_pct": 25.0,
+   "p25": -3.9,
+   "p75": 100.0,
+   "share_rising": 62.7,
+   "missing_pct": 2.1
+  },
+  {
+   "age": 20,
+   "n": 833,
+   "median_pct": 23.1,
+   "p25": -10.0,
+   "p75": 83.3,
+   "share_rising": 59.7,
+   "missing_pct": 2.6
+  },
+  {
+   "age": 21,
+   "n": 1427,
+   "median_pct": 15.4,
+   "p25": -15.0,
+   "p75": 75.7,
+   "share_rising": 55.2,
+   "missing_pct": 1.4
+  },
+  {
+   "age": 22,
+   "n": 1990,
+   "median_pct": 7.1,
+   "p25": -20.0,
+   "p75": 60.0,
+   "share_rising": 51.0,
+   "missing_pct": 2.3
+  },
+  {
+   "age": 23,
+   "n": 2425,
+   "median_pct": 0.0,
+   "p25": -20.0,
+   "p75": 50.0,
+   "share_rising": 48.7,
+   "missing_pct": 1.7
+  },
+  {
+   "age": 24,
+   "n": 2645,
+   "median_pct": 0.0,
+   "p25": -25.0,
+   "p75": 33.3,
+   "share_rising": 42.3,
+   "missing_pct": 2.3
+  },
+  {
+   "age": 25,
+   "n": 2776,
+   "median_pct": 0.0,
+   "p25": -25.0,
+   "p75": 33.3,
+   "share_rising": 40.2,
+   "missing_pct": 2.5
+  },
+  {
+   "age": 26,
+   "n": 2745,
+   "median_pct": 0.0,
+   "p25": -25.0,
+   "p75": 20.0,
+   "share_rising": 36.1,
+   "missing_pct": 2.2
+  },
+  {
+   "age": 27,
+   "n": 2628,
+   "median_pct": -10.0,
+   "p25": -29.4,
+   "p75": 14.5,
+   "share_rising": 30.7,
+   "missing_pct": 2.9
+  },
+  {
+   "age": 28,
+   "n": 2398,
+   "median_pct": -14.6,
+   "p25": -33.3,
+   "p75": 0.0,
+   "share_rising": 24.4,
+   "missing_pct": 2.6
+  },
+  {
+   "age": 29,
+   "n": 2097,
+   "median_pct": -20.0,
+   "p25": -40.0,
+   "p75": 0.0,
+   "share_rising": 16.5,
+   "missing_pct": 2.6
+  },
+  {
+   "age": 30,
+   "n": 1780,
+   "median_pct": -25.0,
+   "p25": -42.1,
+   "p75": -10.0,
+   "share_rising": 9.5,
+   "missing_pct": 3.9
+  },
+  {
+   "age": 31,
+   "n": 1468,
+   "median_pct": -33.3,
+   "p25": -50.0,
+   "p75": -16.7,
+   "share_rising": 6.3,
+   "missing_pct": 4.6
+  },
+  {
+   "age": 32,
+   "n": 1220,
+   "median_pct": -33.3,
+   "p25": -50.0,
+   "p75": -20.0,
+   "share_rising": 3.1,
+   "missing_pct": 4.0
+  },
+  {
+   "age": 33,
+   "n": 879,
+   "median_pct": -37.5,
+   "p25": -50.0,
+   "p75": -20.0,
+   "share_rising": 3.6,
+   "missing_pct": 7.0
+  },
+  {
+   "age": 34,
+   "n": 641,
+   "median_pct": -36.8,
+   "p25": -50.0,
+   "p75": -20.0,
+   "share_rising": 2.0,
+   "missing_pct": 8.4
+  },
+  {
+   "age": 35,
+   "n": 416,
+   "median_pct": -33.3,
+   "p25": -50.0,
+   "p75": -18.8,
+   "share_rising": 2.4,
+   "missing_pct": 13.7
+  }
+ ],
+ "q3_homegrown": {
+  "raw gap": {
+   "pct": 22.1,
+   "lo": 0.7,
+   "hi": 48.1,
+   "p": 0.0423,
+   "n": 436
+  },
+  "main: same fundamentals": {
+   "pct": -5.5,
+   "lo": -21.0,
+   "hi": 13.0,
+   "p": 0.5331,
+   "n": 436
+  },
+  "same prior market value too": {
+   "pct": -5.6,
+   "lo": -17.7,
+   "hi": 8.3,
+   "p": 0.4112,
+   "n": 436
+  },
+  "sold by another PL club only": {
+   "pct": -11.0,
+   "lo": -29.6,
+   "hi": 12.3,
+   "p": 0.3256,
+   "n": 132
+  },
+  "2016/17 onwards (biased sample)": {
+   "pct": -2.1,
+   "lo": -17.4,
+   "hi": 16.0,
+   "p": 0.802,
+   "n": 690
+  }
+ },
+ "q3_english_passport": {
+  "main: same fundamentals": {
+   "pct": 3.3,
+   "lo": -16.0,
+   "hi": 27.1,
+   "p": 0.7553,
+   "n": 436
+  },
+  "same prior market value too": {
+   "pct": -2.1,
+   "lo": -14.5,
+   "hi": 12.1,
+   "p": 0.7561,
+   "n": 436
+  }
+ },
+ "q3_smallest_detectable_premium_pct": 29.2,
+ "q3_counts": {
+  "homegrown": 94,
+  "other": 342
+ }
+}
