@@ -352,7 +352,37 @@ buildXI();
 
 /* ---------- January forecasts ---------- */
 const jr = january.replay, [jlo, jhi] = jr.range_80_multipliers;
-$("#jan-text").textContent = `These prices were fixed on ${january.fixed_on} and will be scored in February against the real fees. They use nothing newer than June 2026, so expect big misses: replaying the last four Januaries with the same handicap, the typical error was ${jr.model.typical_error_pct.toFixed(0)}%. Transfermarkt’s June prices missed by ${jr.transfermarkt_june_value.typical_error_pct.toFixed(0)}%, and that is the mark to beat.`;
+const LV = january.live, RH = january.rehearsal, longDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
+$("#jan-text").textContent = `On ${january.fixed_on} we fixed a price for ${january.players.toLocaleString("en")} players. As they’re sold, each real fee goes up against that forecast and against Transfermarkt’s price from last June. Closest wins. The forecasts know nothing about this season, so expect big misses: the typical error over the last four Januaries was ${jr.model.typical_error_pct.toFixed(0)}%, against ${jr.transfermarkt_june_value.typical_error_pct.toFixed(0)}% for the June prices.`;
+let janView = LV.deals || LV.waiting.length ? "live" : "rehearsal", janAll = false;
+const JAN_FIRST = 12, janRows = () => { const rows = janView === "live" ? [...LV.rows].reverse() : [...RH.rows].sort((x, y) => y.fee - x.fee); return janAll ? rows : rows.slice(0, JAN_FIRST); };
+const drawJan = chart("#c-jan", (w) => {
+  const rows = janRows(), small = w < 620, l = small ? 0 : 290, right = small ? 0 : 74, row = small ? 78 : 50, h = rows.length * row + 30, max = Math.log(6), k = (v) => Math.max(-max, Math.min(max, Math.log(v))), x = (v) => l + 12 + ((k(v) + max) / (2 * max)) * (w - l - right - 24);
+  let s = [[0.25, "¼"], [0.5, "½"], [1, "Real fee"], [2, "2×"], [4, "4×"]].map(([v, t]) => L(x(v), 0, x(v), h - 26, { stroke: v === 1 ? C.ink : C.grid, w: v === 1 ? 2 : 1 }) + T(x(v), h - 10, t, { size: 12.5, fill: v === 1 ? C.ink : C.soft, anchor: "middle", weight: v === 1 ? 600 : 400 })).join("");
+  rows.forEach((r, i) => {
+    const top = i * row, y = top + (small ? 58 : row / 2), a = r.forecast / r.fee, b = r.june / r.fee, move = `${r.club} to ${r.buyer}`.replaceAll("Società Sportiva Lazio S.p.A.", "Lazio").replaceAll("Associazione Sportiva Roma", "AS Roma"), room = small ? w - 60 : l - 10, cut = move.length * 6.3 > room ? move.slice(0, Math.floor(room / 6.3) - 1).trim() + "…" : move;
+    s += small ? T(0, top + 14, r.name, { weight: 600, halo: C.paper }) + T(0, top + 33, cut, { size: 12.5, fill: C.soft, halo: C.paper }) + T(w, top + 14, m(r.fee), { anchor: "end", weight: 700, halo: C.paper })
+      : T(0, y - 9, r.name, { weight: 600 }) + T(0, y + 10, cut, { size: 12.5, fill: C.soft }) + T(w, y, m(r.fee), { anchor: "end", weight: 700, size: 16 });
+    s += L(x(a), y, x(b), y, { stroke: "#c9d5cd", w: 4 });
+    [[b, "#8b968f"], [a, C.up]].forEach(([v, col]) => { const off = Math.abs(Math.log(v)) > max; s += `<circle cx="${x(v)}" cy="${y}" r="7" fill="${off ? C.paper : col}" stroke="${off ? col : C.paper}" stroke-width="${off ? 3 : 2}"/>`; });
+    s += hit(0, top, w, row, `<b>${esc(r.name)}</b>, ${esc(move)}<br>Real fee: ${m(r.fee)}<br>Model: ${m(r.forecast)}<br>June price: ${m(r.june)}<br>${r.closer === "tie" ? "A tie" : r.closer === "model" ? "The model was closer" : "The June price was closer"}`);
+  });
+  return svg(w, h, s);
+});
+function showJan(v) {
+  janView = v; const live = v === "live", D = live ? LV : RH, now = new Date(), opens = new Date(LV.opens + "T00:00:00Z"), closed = now > new Date(LV.closes + "T23:59:59Z");
+  document.querySelectorAll("#jan-toggle button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === v));
+  $("#jan-status").textContent = !live ? `A rehearsal: the same model and the same handicap, trained only on earlier seasons, tried on last January’s ${RH.deals} deals.`
+    : `${now < opens && !D.deals ? `No deals yet. The window opens on ${longDate(LV.opens)}.` : !D.deals ? "No deal has counted yet." : `${closed ? "The window is closed. " : ""}${D.deals} ${D.deals === 1 ? "deal" : "deals"} so far.`} Last updated ${longDate(LV.updated)}. Fees come from the press, so this score is provisional. The final one uses Transfermarkt’s fees on 15 February.`;
+  $("#jan-board").innerHTML = `<div><span>Model closer</span><b>${D.model_wins ?? 0}</b><small>${D.deals ? `typical error ${D.model_error_pct.toFixed(0)}%` : "&nbsp;"}</small></div><div><span>June price closer</span><b>${D.june_wins ?? 0}</b><small>${D.deals ? `typical error ${D.june_error_pct.toFixed(0)}%` : "&nbsp;"}</small></div>`;
+  $("#jan-deals").hidden = !D.deals; if (D.deals) drawJan();
+  $("#jan-more").hidden = D.deals <= JAN_FIRST; $("#jan-more").textContent = janAll ? "Show fewer" : `Show all ${D.deals}`;
+  $("#jan-src").hidden = !live; $("#jan-src ul").innerHTML = live ? [...LV.rows].reverse().map((r) => `<li>${esc(r.name)}, ${m(r.fee)}: <a href="${esc(r.source)}" rel="noopener">${esc(new URL(r.source).hostname.replace("www.", ""))}</a>${r.note ? ` (${esc(r.note)})` : ""}</li>`).join("") : "";
+  $("#jan-wait").innerHTML = live ? LV.waiting.map((r) => `<li><b>${esc(r.name)}</b>, ${esc(r.club)} to ${esc(r.buyer)}: fee not known yet. Forecast ${m(r.forecast)}. <a href="${esc(r.source)}" rel="noopener">Source</a></li>`).join("") : "";
+}
+$("#jan-toggle").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { janAll = false; showJan(b.dataset.v); } });
+$("#jan-more").addEventListener("click", () => { janAll = !janAll; showJan(janView); });
+showJan(janView);
 $("#t-jan tbody").innerHTML = january.watchlist.map((p) => `<tr><td><b>${esc(p.name)}</b><small>${esc(p.club)}</small></td><td>${esc(p.linked)}<small><a href="${esc(p.source)}" rel="noopener">${esc(p.outlet)}</a></small></td><td class="n"><b>${m(p.fee)}</b></td><td class="n">${m(p.fee * jlo)} to ${m(p.fee * jhi)}</td><td class="n">${m(p.june)}</td></tr>`).join("");
 $("#jan-note").innerHTML = `Players the press has linked with a January move. These are rumours, and most reports don’t say whether it would be a sale or a loan. The forecast is the fee if the player is sold, not a prediction that he will be. All ${january.players.toLocaleString("en")} forecasts and the scoring rules are <a href="${january.repo}/tree/main/predictions">on GitHub</a>.`;
 
