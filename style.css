@@ -80,3 +80,8 @@ button.link{all:unset;cursor:pointer;font-weight:600;text-decoration:underline;t
 #myth-list{list-style:none;margin:28px 0 20px;padding:0}#myth-list li{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
 #myth-list h3{margin:0 0 4px}#myth-list p{margin:0;max-width:62ch}.myth-r b{font-size:1.05rem;font-weight:700}.myth-r .yes{color:var(--up)}.myth-r .opp{color:var(--down)}.myth-r .no{color:var(--soft)}
 @media(max-width:700px){#myth-list li{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+.gap{margin-top:44px;font-size:1.3rem}.pick{cursor:pointer}.pick:hover{stroke:var(--ink)}
+.card{background:var(--tint);border-top:6px solid var(--grass);padding:22px}.card label{display:grid;gap:4px;font-size:.88rem;font-weight:500;margin-bottom:20px}.card select{width:100%}
+.card h3{font-size:1.55rem;font-stretch:80%;font-weight:800;line-height:1.1;margin-bottom:2px}.card h4{margin:18px 0 4px;font-size:.98rem}.card p{font-size:.95rem}.card p.sub{font-size:.92rem}
+.card ul{list-style:none;margin:0;padding:0;font-size:.93rem}.card li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line)}.card small{color:var(--soft)}

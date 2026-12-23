@@ -14,7 +14,7 @@
 <header class="bar">
   <a class="brand" href="#top">Transfer Desk</a>
   <nav aria-label="Sections">
-    <a href="#findings">Findings</a><a href="#money">Money</a><a href="#myths">Myths</a><a href="#fund">Fund</a><a href="#squad">Squad builder</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
+    <a href="#findings">Findings</a><a href="#money">Money</a><a href="#myths">Myths</a><a href="#directors">Directors</a><a href="#fund">Fund</a><a href="#squad">Squad builder</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
   </nav>
 </header>
 
@@ -118,6 +118,28 @@
   <p class="intro">Each one gets the same test: for the same buying club and a player with the same age, form, contract and market value, is the fee any higher? The bar is the 95% range, and the middle line means no difference.</p>
   <ul id="myth-list"></ul>
   <p class="note">Tested on <span id="myth-n"></span> deals. The verdicts allow for running nine tests at once, which would otherwise produce flukes. A tenth, that a great World Cup inflates the fee, couldn’t be tested: the data has no earlier tournaments.</p>
+</section>
+
+<section id="directors" class="wrap block">
+  <h2 id="dir-head"></h2>
+  <p class="intro" id="dir-intro"></p>
+  <figure>
+    <figcaption>Average share of similar signings beaten. One dot is one person, or one random stretch at a random club. The black line is the average.</figcaption>
+    <div id="c-luck" class="chart"></div>
+  </figure>
+  <p id="dir-edge"></p>
+  <p id="dir-luck"></p>
+  <p id="dir-last"></p>
+  <h3 class="gap">Look someone up</h3>
+  <p class="intro">Money is what came back per euro paid. Playing time is minutes in the first two years. Both are compared with similar signings, then pulled towards the middle when there aren’t many deals to go on. Click a dot.</p>
+  <div class="desk">
+    <div id="c-dir" class="chart"></div>
+    <aside class="card" aria-live="polite">
+      <label>Sporting director<select id="d-pick"></select></label>
+      <div id="d-card"></div>
+    </aside>
+  </div>
+  <p class="note">Scores cover everything a club bought while that person was in charge, which isn’t proof of who made each decision. Free transfers, academy players, wages and trophies aren’t counted. Undisclosed sale fees count as zero, and players still at the club count at their June 2026 Transfermarkt price. Regular minutes are harder to get at the strongest clubs. Players who died while under contract are left out.</p>
 </section>
 
 <section id="fund" class="tint"><div class="wrap">
