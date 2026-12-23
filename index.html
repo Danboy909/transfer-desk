@@ -14,7 +14,7 @@
 <header class="bar">
   <a class="brand" href="#top">Transfer Desk</a>
   <nav aria-label="Sections">
-    <a href="#findings">Findings</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
+    <a href="#findings">Findings</a><a href="#money">Money</a><a href="#fund">Fund</a><a href="#squad">Squad builder</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
   </nav>
 </header>
 
@@ -77,6 +77,52 @@
   </article>
 </section>
 
+<section id="money" class="tint">
+  <div class="wrap">
+    <h2 id="money-head"></h2>
+    <p class="intro" id="money-text"></p>
+    <form class="filters"><label>Follow the money to<select id="m-league"></select></label></form>
+    <div class="ends"><span>Selling league</span><span>Buying league</span></div>
+    <div id="c-flow" class="chart"></div>
+    <p class="note">Paid transfers with disclosed fees, 2021/22 to 2025/26. “Everywhere else” is any league outside the eight, including second divisions.</p>
+    <p class="intro" id="step-text"></p>
+  </div>
+</section>
+
+<section id="fund" class="wrap block">
+  <h2>What if you ran the model as an investment fund?</h2>
+  <p class="intro" id="fund-text"></p>
+  <figure>
+    <figcaption>Average value change after one year, by summer of purchase</figcaption>
+    <div class="keys" id="fund-keys"></div>
+    <div id="c-fund" class="chart"></div>
+  </figure>
+  <div class="cols">
+    <div><h3>Is it real money?</h3><p id="fund-real"></p></div>
+    <div><h3>Why you still can’t do this</h3><p id="fund-limits"></p></div>
+  </div>
+  <details><summary>See every pick</summary><div id="fund-picks" class="picks"></div></details>
+</section>
+
+<section id="squad" class="pitch">
+  <div class="wrap build">
+    <div>
+      <h2>Build the best XI your money can buy</h2>
+      <p>Set a budget. The page finds the eleven with the highest total model value, choosing from 2,370 players in eight leagues.</p>
+      <form id="b-form" class="b-form">
+        <label>Budget: <output id="b-out"></output><input type="range" id="b-budget" min="20" max="400" step="5" value="100"></label>
+        <label>Oldest age: <output id="b-ageout"></output><input type="range" id="b-age" min="20" max="36" step="1" value="28"></label>
+        <label>Buy from<select id="b-league"></select></label>
+        <label class="check"><input type="checkbox" id="b-contract" checked>Contract runs past June 2027</label>
+      </form>
+      <div class="totals" id="b-totals" aria-live="polite"></div>
+      <p class="note" id="b-note">Select a player to see the full valuation, or use the cross to rule one out and rebuild. Hunting for the biggest gaps also finds the model’s biggest mistakes, so treat this as a shortlist. Prices are rounded up to the next €0.5m when adding up the budget.</p>
+      <button type="button" id="b-reset" hidden>Bring back ruled-out players</button>
+    </div>
+    <div class="field" id="b-field"></div>
+  </div>
+</section>
+
 <section id="january" class="forecast">
   <div class="wrap">
     <h2>Forecasts for January 2027, made before the window opened</h2>
@@ -112,11 +158,12 @@
 </section>
 
 <section id="clubs" class="wrap">
-  <h2>Which clubs pay over the odds?</h2>
+  <h2>Which clubs trade well?</h2>
+  <div class="seg" id="club-toggle" role="group" aria-label="View"><button type="button" data-v="back" aria-pressed="true">What signings became</button><button type="button" data-v="paid" aria-pressed="false">What they overpay</button></div>
   <p class="intro" id="club-text"></p>
   <form class="filters"><label>League<select id="c-league"></select></label></form>
   <div id="c-clubs" class="chart"></div>
-  <p class="note">Clubs with at least 8 paid signings since 2021/22. Small samples are pulled toward their league’s average, and lines are 95% ranges.</p>
+  <p class="note" id="club-note"></p>
 </section>
 
 <section id="method" class="tint">
