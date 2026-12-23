@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transfer Desk</title>
-<meta name="description" content="What footballers are worth, and which clubs overpay: 1,936 transfers across eight European leagues.">
+<meta name="description" content="What footballers are worth, and which clubs overpay: 4,694 transfers across eight European leagues.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
@@ -22,8 +22,8 @@
 <section class="pitch">
   <div class="wrap">
     <h1 id="headline"></h1>
-    <p class="lede">What the typical signing was worth one year later, per €1 of transfer fee. The halfway line is break-even.</p>
-    <div id="c-pitch" class="chart" role="img" aria-label="Value one year later per euro spent, by buying league"></div>
+    <p class="lede">What clubs were paid when they sold the players they’d bought, per €1 spent. Real fees only. The halfway line is break-even.</p>
+    <div id="c-pitch" class="chart" role="img" aria-label="Sale fees received per euro spent, by buying league"></div>
     <p class="note" id="pitch-note"></p>
   </div>
 </section>
@@ -35,11 +35,18 @@
       <p id="q1-text"></p>
       <p id="q1-text2"></p>
     </div>
-    <figure>
-      <figcaption>Fee paid for a comparable player, against a Premier League buyer</figcaption>
-      <div id="c-q1" class="chart"></div>
-      <p class="note">Dots are estimates and lines are 95% confidence intervals. Same age, position, form, selling league and season.</p>
-    </figure>
+    <div>
+      <figure>
+        <figcaption>Fee paid for a comparable player, against a Premier League buyer</figcaption>
+        <div id="c-q1" class="chart"></div>
+        <p class="note">Dots are estimates and lines are 95% confidence intervals. Same age, position, form, contract length, selling league and season.</p>
+      </figure>
+      <figure>
+        <figcaption>Does Spain’s discount survive tougher tests?</figcaption>
+        <div id="c-q1b" class="chart"></div>
+        <p class="note" id="q1b-note"></p>
+      </figure>
+    </div>
   </article>
 
   <article class="finding">
@@ -60,12 +67,29 @@
         <div id="c-q2b" class="chart"></div>
         <p class="note" id="q2b-note"></p>
       </figure>
+      <figure>
+        <figcaption>Sale money received per €1 spent, by age when bought</figcaption>
+        <div id="c-q2c" class="chart"></div>
+      </figure>
     </div>
   </article>
 
   <article class="finding">
     <div class="say">
-      <h2>No sign of a homegrown premium once players are comparable.</h2>
+      <h2 id="q4-head"></h2>
+      <p id="q4-text"></p>
+      <p id="q4-text2"></p>
+    </div>
+    <figure>
+      <figcaption>Extra fee compared with a similar player in the last year of a contract</figcaption>
+      <div id="c-q4" class="chart"></div>
+      <p class="note" id="q4-note"></p>
+    </figure>
+  </article>
+
+  <article class="finding">
+    <div class="say">
+      <h2>No sign that homegrown players cost more.</h2>
       <p id="q3-text"></p>
       <p id="q3-text2"></p>
     </div>
@@ -181,7 +205,7 @@
         <ul id="limits"></ul>
       </div>
     </div>
-    <p class="note">Data: <a href="https://github.com/dcaribou/transfermarkt-datasets">transfermarkt-datasets</a>, frozen July 2026. Market values are Transfermarkt estimates, not sale prices. Players are shown at the club they played most for in 2025/26.</p>
+    <p class="note">Data: <a href="https://github.com/dcaribou/transfermarkt-datasets">transfermarkt-datasets</a>, frozen July 2026, with older transfers from <a href="https://github.com/salimt/football-datasets">football-datasets</a>, contracts and ratings from yearly EA Sports FC files, and official <a href="https://www.premierleague.com/en/news/4407896/202526-premier-league-squad-lists">Premier League squad lists</a>. Market values are Transfermarkt estimates, not sale prices. Players are shown at the club they played most for in 2025/26.</p>
   </div>
 </section>
 </main>

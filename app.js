@@ -39,12 +39,12 @@ function intervals(w, rows, { min, max, ticks, labelW, fmt = sgn, zero = "", row
 }
 
 /* ---------- opening: the pitch ---------- */
-const kept = econ.q1_value_kept["12"], kept2 = econ.q1_value_kept["24"];
-$("#headline").textContent = `A year later, €1 spent by a Premier League club is worth ${Math.round(kept.GB1.median_value_per_euro * 100)} cents.`;
-$("#pitch-note").textContent = `Median across ${Object.keys(LEAGUE).reduce((a, k) => a + kept[k].n, 0).toLocaleString("en")} paid transfers, 2021/22 to 2024/25. “Worth” means Transfermarkt’s estimate, not a resale price.`;
+const kept = econ.q1_value_kept["12"], cash = market.cash_back;
+$("#headline").textContent = `Premier League clubs get back ${Math.round(cash.by_league.GB1.per_euro * 100)} cents of every €1 they spend on players.`;
+$("#pitch-note").textContent = `${cash.signings.toLocaleString("en")} signings from 2013/14 to 2020/21, all of players who have since left. Undisclosed fees count as zero. Wages, prize money and what the player did on the pitch aren’t counted, so this is about trading, not success.`;
 chart("#c-pitch", (w) => {
-  const rows = Object.keys(LEAGUE).map((k) => ({ k, ...kept[k], v: kept[k].median_value_per_euro })).sort((a, b) => a.v - b.v);
-  const row = 42, pad = 20, h = rows.length * row + pad * 2, x = (v) => w / 2 + ((v - 1) / 0.7) * (w / 2 - 78), y = (i) => pad + i * row + row / 2;
+  const rows = Object.keys(LEAGUE).map((k) => ({ k, ...cash.by_league[k], v: cash.by_league[k].per_euro })).sort((a, b) => a.v - b.v);
+  const row = 42, pad = 20, h = rows.length * row + pad * 2, x = (v) => w / 2 + ((v - 1) / 0.75) * (w / 2 - 78), y = (i) => pad + i * row + row / 2;
   const chalk = 'fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"', bx = Math.min(130, w * 0.13);
   let s = `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" ${chalk}/><circle cx="${w / 2}" cy="${h / 2}" r="${Math.min(84, w * 0.13)}" ${chalk}/>`;
   if (w > 620) s += `<path d="M1 ${h * 0.2}H${bx}V${h * 0.8}H1M${w - 1} ${h * 0.2}H${w - bx}V${h * 0.8}H${w - 1}" ${chalk}/>`;
@@ -55,7 +55,7 @@ chart("#c-pitch", (w) => {
     s += `<circle cx="${X}" cy="${y(i)}" r="8" fill="${col}" stroke="#0b6140" stroke-width="2"/>`;
     s += left ? T(X - 16, y(i), "€" + r.v.toFixed(2), { fill: "#fff", weight: 700, anchor: "end", size: 16 }) + T(w / 2 + 14, y(i), LEAGUE[r.k], { fill: "#fff", size: 15, weight: 500, halo: "#0d6644" })
       : T(X + 16, y(i), "€" + r.v.toFixed(2), { fill: "#fff", weight: 700, size: 16, halo: "#0d6644" }) + T(w / 2 - 14, y(i), LEAGUE[r.k], { fill: "#fff", anchor: "end", size: 15, weight: 500, halo: "#0d6644" });
-    s += hit(0, y(i) - row / 2, w, row, `<b>${LEAGUE[r.k]}</b><br>€${r.v.toFixed(2)} after one year (${r.n} deals)<br>€${kept2[r.k].median_value_per_euro.toFixed(2)} after two years (${kept2[r.k].n} deals)`);
+    s += hit(0, y(i) - row / 2, w, row, `<b>${LEAGUE[r.k]}</b><br>€${r.v.toFixed(2)} back per €1 (95% interval €${r.lo.toFixed(2)} to €${r.hi.toFixed(2)})<br>${r.signings} signings: ${r.sold_pct.toFixed(0)}% sold for a fee, ${r.made_profit_pct.toFixed(0)}% at a profit`);
   });
   return svg(w, h, s);
 });
@@ -63,14 +63,18 @@ chart("#c-pitch", (w) => {
 /* ---------- question 1 ---------- */
 const es = econ.q1_spain_vs_england["main: same fundamentals"], keep = kept.ES1_vs_GB1_value_per_euro, grow = kept.ES1_vs_GB1_player_growth, vsPL = econ.q1_main_all_leagues_vs_pl;
 $("#q1-text").textContent = `For a comparable player, a La Liga club pays about ${Math.abs(es.pct).toFixed(0)}% less than a Premier League club. A year on, Spanish signings hold ${keep.pct.toFixed(0)}% more value per euro spent.`;
-$("#q1-text2").textContent = `But that’s a discount on price, not better picking: the players themselves gain ${Math.abs(grow.pct).toFixed(0)}% less value than those bought by English clubs. German clubs pay almost exactly what Spanish ones do. England is the outlier.`;
+$("#q1-text2").textContent = `But that’s a discount on price, not better picking: the players themselves gain ${Math.abs(grow.pct).toFixed(0)}% less value than those bought by English clubs. German clubs get about the same discount. England is the outlier, and has been since at least 2013.`;
+const chk = econ.q1_spain_vs_england, twin = econ.q1_same_player;
+$("#q1b-note").textContent = `La Liga against the Premier League. “The same player” uses only the ${twin.players.toLocaleString("en")} players bought more than once and compares what different leagues paid for each of them, so nothing fixed about a player can explain the gap.`;
+chart("#c-q1b", (w) => intervals(w, [["Main estimate", chk["main: same fundamentals"]], ["Same EA rating too", chk["same EA rating and potential too"]], ["Same market value too", chk["same prior market value too"]], ["Since 2021/22 only", chk["2021/22 onwards only"]], ["The same player", twin["same player"].ES1]]
+  .map(([label, r]) => ({ label, ...r, color: C.up, tip: `<b>${label}</b><br>${sgn(r.pct)} (${sgn(r.lo)} to ${sgn(r.hi)})` })), { min: -90, max: 5, ticks: w < 420 ? [-80, -40, 0] : [-80, -60, -40, -20, 0], labelW: 170, zero: "Premier League" }));
 chart("#c-q1", (w) => intervals(w, Object.entries(vsPL).sort((a, b) => b[1].pct - a[1].pct).map(([k, r]) => ({
   label: LEAGUE[k], ...r, color: C.up, tip: `<b>${LEAGUE[k]}</b><br>${sgn(r.pct)} vs a Premier League buyer<br>95% interval: ${sgn(r.lo)} to ${sgn(r.hi)}` })),
   { min: -90, max: 5, ticks: w < 420 ? [-80, -40, 0] : [-80, -60, -40, -20, 0], labelW: 150, zero: "Premier League" }));
 
 /* ---------- question 2 ---------- */
 const age = econ.q2_fee_by_age_index_24, chg = econ.q2_value_change_next_year, at = (p, a) => age[p].find((d) => d.age === a).index;
-$("#q2-text").textContent = `Hold performance equal and a 20-year-old attacker costs about ${(at("Attack", 20) / 100).toFixed(1)} times what a 24-year-old does. At 30, he costs about half. Buyers are paying for the years ahead, not the season just played.`;
+$("#q2-text").textContent = `Hold performance equal and a 20-year-old attacker costs about ${(at("Attack", 20) / 100).toFixed(1)} times what a 24-year-old does. At 30, the price is ${(100 - at("Attack", 30)).toFixed(0)}% lower. Buyers are paying for the years ahead, not the season just played.`;
 $("#q2-text2").textContent = `Adding age lifts the share of fee differences the model explains from ${Math.round(econ.q2_r2.without_age * 100)}% to ${Math.round(econ.q2_r2.with_age * 100)}%. Very few 18 and 19-year-olds are sold, so ignore the exact height of the curve there.`;
 let pos = "Attack";
 $("#pos-toggle").innerHTML = [["Attack", "Attackers"], ["Midfield", "Midfielders"], ["Defender", "Defenders"]].map(([k, n]) => `<button type="button" data-p="${k}" aria-pressed="${k === pos}">${n}</button>`).join("");
@@ -100,10 +104,28 @@ chart("#c-q2b", (w) => {
   return svg(w, h, s + L(l, y(0), w, y(0), { stroke: C.soft }));
 });
 
+const byAge = Object.entries(cash.by_age);
+chart("#c-q2c", (w) => {
+  const lw = Math.min(120, w * 0.34), row = 40, max = 1.7, x = (v) => lw + (v / max) * (w - lw), h = byAge.length * row + 28;
+  let s = byAge.map(([k, r], i) => { const y = i * row + row / 2, X = x(r.per_euro); return T(0, y, k[0].toUpperCase() + k.slice(1)) + `<path d="M${lw} ${y - 10}H${X - 4}Q${X} ${y - 10} ${X} ${y - 6}V${y + 6}Q${X} ${y + 10} ${X - 4} ${y + 10}H${lw}Z" fill="${r.per_euro >= 1 ? C.up : C.down}"/>`; }).join("");
+  s += L(x(1), 0, x(1), h - 24, { stroke: C.ink, w: 1.5, dash: "6 4" }) + T(x(1), h - 10, "Money back: €1.00", { size: 12.5, fill: C.soft, anchor: "middle" });
+  s += byAge.map(([k, r], i) => { const y = i * row + row / 2; return T(x(r.per_euro) + 8, y, "€" + r.per_euro.toFixed(2), { weight: 600, halo: C.paper }) + hit(0, y - row / 2, w, row, `<b>${k[0].toUpperCase() + k.slice(1)} when bought</b><br>€${r.per_euro.toFixed(2)} back per €1<br>${r.signings} signings, ${r.sold_pct.toFixed(0)}% later sold for a fee`); }).join("");
+  return svg(w, h, s);
+});
+
+/* ---------- contracts ---------- */
+const ce = econ.contract_effect["same fundamentals"], cv = econ.contract_effect["same prior market value too"];
+$("#q4-head").textContent = `One more year of contract adds about ${Math.round(ce["1 to 2"].pct / 5) * 5}% to the fee.`;
+$("#q4-text").textContent = `A player with one to two years left costs ${ce["1 to 2"].pct.toFixed(0)}% more than a similar player in the final year. With more than three years left, the fee is about ${(1 + ce["over 3"].pct / 100).toFixed(1)} times as high. A club that lets a contract run down can’t say no for long.`;
+$("#q4-text2").textContent = `Transfermarkt’s price doesn’t fully capture this. Even for players with the same market value, one to two years left still means a ${cv["1 to 2"].pct.toFixed(0)}% higher fee.`;
+$("#q4-note").textContent = `${ce["1 to 2"].n.toLocaleString("en")} deals where the contract is known from a record dated before the transfer. A renewal between that record and the sale can be missed.`;
+chart("#c-q4", (w) => intervals(w, [["1 to 2 years left", ce["1 to 2"]], ["2 to 3 years left", ce["2 to 3"]], ["Over 3 years left", ce["over 3"]]].map(([label, r]) => ({ label, ...r, color: C.up, tip: `<b>${label}</b><br>${sgn(r.pct)} (${sgn(r.lo)} to ${sgn(r.hi)})<br>${r.deals} deals` })),
+  { min: -5, max: 145, ticks: w < 420 ? [0, 60, 120] : [0, 30, 60, 90, 120], labelW: 150, row: 48, zero: "Final year" }));
+
 /* ---------- question 3 ---------- */
 const hg = econ.q3_homegrown, passport = econ.q3_english_passport["main: same fundamentals"], hgMain = hg["main: same fundamentals"];
-$("#q3-text").textContent = `Homegrown players do cost ${hg["raw gap"].pct.toFixed(0)}% more on average. Compare players of the same age, form and selling league, and the gap disappears (${sgn(hgMain.pct)}, with a range from ${sgn(hgMain.lo)} to ${sgn(hgMain.hi)}).`;
-$("#q3-text2").textContent = `This doesn’t prove there’s no premium. With ${econ.q3_counts.homegrown} homegrown signings, only one of about ${Math.round(econ.q3_smallest_detectable_premium_pct)}% or more would reliably show up. Homegrown here means trained in England or Wales, which is what the squad rule counts, not holding an English passport.`;
+$("#q3-text").textContent = `Premier League clubs pay about the same for homegrown players as for anyone else. For players of the same age, form, contract and selling league, the difference is ${sgn(hgMain.pct)}, with a range from ${sgn(hgMain.lo)} to ${sgn(hgMain.hi)}.`;
+$("#q3-text2").textContent = `A small premium could still hide in there. With ${econ.q3_counts.homegrown} homegrown signings, one of about ${Math.round(econ.q3_smallest_detectable_premium_pct)}% or more would reliably show up. Homegrown means trained in England or Wales, checked against the league’s own squad lists where they exist, not holding an English passport.`;
 chart("#c-q3", (w) => intervals(w, [["Raw average gap", hg["raw gap"]], ["Comparable players", hgMain], ["Same market value too", hg["same prior market value too"]], ["Bought from English clubs", hg["sold by another PL club only"]], ["English passport instead", passport]]
   .map(([label, r]) => ({ label, ...r, color: r.lo > 0 || r.hi < 0 ? C.up : C.soft, tip: `<b>${label}</b><br>${sgn(r.pct)} (${sgn(r.lo)} to ${sgn(r.hi)})<br>${r.n} deals, p = ${r.p.toFixed(2)}` })),
   { min: -40, max: 60, ticks: [-40, -20, 0, 20, 40, 60], labelW: 180, row: 44 }));
@@ -129,7 +151,7 @@ function render() {
   return r;
 }
 let redrawDossier = () => {};
-const PART = [["Club strength", 0.35], ["Playing time", 0.25], ["Goals and assists", 0.2], ["European football", 0.15], ["League", 0.5]].map(([n, s]) => [players.factors.indexOf(n), s]);
+const PART = [["Club strength", 0.35], ["Playing time", 0.25], ["Goals and assists", 0.2], ["European football", 0.15], ["EA rating", 0.25], ["League", 0.5]].map(([n, s]) => [players.factors.indexOf(n), s]);
 const similar = (p) => P.filter((q) => q.sub === p.sub && q.id !== p.id).map((q) => [PART.reduce((a, [i, s]) => a + ((q.parts[i] - p.parts[i]) / s) ** 2, ((q.age - p.age) / 2) ** 2), q]).sort((a, b) => a[0] - b[0]).slice(0, 5).map((r) => r[1]);
 function open(id) {
   const p = P.find((q) => q.id === id); if (!p) return; current = id;
@@ -143,7 +165,7 @@ function open(id) {
     <h4>What players his age were worth later</h4><table><thead><tr><th>After</th><th class="n">Typical</th><th class="n">Middle half</th></tr></thead><tbody>${rs.map((r) => `<tr><td>${r.h} ${r.h === 1 ? "year" : "years"}</td><td class="n">${m(p.value * r.p50)}</td><td class="n">${m(p.value * r.p25)} to ${m(p.value * r.p75)}</td></tr>`).join("")}</tbody></table>
     <p class="note">Based on today’s price and what happened to past ${Math.floor(p.age)}-year-olds.</p>
     <h4>Most similar players</h4><table><tbody>${similar(p).map((q) => `<tr><td><button type="button" class="link" data-sim="${q.id}">${esc(q.name)}</button><small>${esc(q.club)}, ${Math.floor(q.age)}</small></td><td class="n">${m(q.value)}</td></tr>`).join("")}</tbody></table>
-    <p class="note">Same position, closest on age, minutes, output, club strength and European football. Price isn’t used to match them.</p>`;
+    <p class="note">Same position, closest on age, minutes, output, EA rating, club strength and European football. Price isn’t used to match them.</p>`;
   redrawDossier = () => {
     const el = $("#c-steps"); if (!el) return; const w = Math.max(260, el.clientWidth), lw = 132, row = 28;
     let v = players.base_m; const steps = [["Average player", 0, v, null]];
@@ -215,8 +237,9 @@ chart("#c-fund", (w) => {
   return svg(w, h, s);
 });
 const g3 = rc.median_fee_gain_by_gap_third_pct;
-$("#fund-real").textContent = `Partly checked. Those gains use Transfermarkt’s prices, so I also looked at ${rc.sales} similar players who were later sold for a real fee. The third the model liked most went for ${g3.high.toFixed(0)}% more than their earlier price. The third it liked least went for ${Math.abs(g3.low) < 0.5 ? "no more than" : g3.low.toFixed(0) + "% more than"} theirs.`;
-$("#fund-limits").textContent = `You can’t buy 20 players at list price and sell them all a year later. Wages, agents, signing bonuses and players refusing to move are all left out. Averages also hide the spread: a few big winners do most of the work, and in 2021 the picks did slightly worse than average.`;
+const worst = [...F.years].sort((a, b) => (a.model_pct - a.pool_pct) - (b.model_pct - b.pool_pct))[0];
+$("#fund-real").textContent = `Not proven. Those gains use Transfermarkt’s prices, so I also looked at ${rc.sales} similar players who were later sold for a real fee. The third the model liked most went for ${g3.high.toFixed(0)}% more than their earlier price, against ${g3.low.toFixed(0)}% for the third it liked least. That points the right way, but it’s ${rc.lo > 0 ? "a small effect" : "too weak to rule out luck"}.`;
+$("#fund-limits").textContent = `You can’t buy 20 players at list price and sell them all a year later. Wages, agents, signing bonuses and players refusing to move are all left out. A few big winners do much of the work, and the ${worst.bought} picks barely beat the average (${sgn(worst.model_pct)} against ${sgn(worst.pool_pct)}). The rules were set before the first test, but the model has been improved since.`;
 $("#fund-picks").innerHTML = [...F.years].reverse().map((y) => `<div><h3>${y.bought}</h3><ul>${y.picks.map((p) => `<li><span>${esc(p.name)}</span><span class="n">${m(p.from)} to ${p.to === null ? "no price" : m(p.to)}</span></li>`).join("")}</ul></div>`).join("");
 
 /* ---------- squad builder: exact knapsack, solved in the browser ---------- */
@@ -287,11 +310,12 @@ $("#c-league").addEventListener("change", drawClubs);
 const ft = models.fee_test_2025_26, pt = models.player_tests["2025/26"];
 $("#t-acc tbody").innerHTML = [["Market value: league average", pt.league_average], ["Market value: this model", pt.lightgbm], ["Transfer fee: performance only", ft["LightGBM, performance only"]], ["Transfer fee: Transfermarkt’s price", ft["Prior market value, as it is"]], ["Transfer fee: model using both", ft["LightGBM, plus prior value"]]]
   .map(([n, r]) => `<tr><td>${n}</td><td class="n">${r.median_abs_pct_error.toFixed(0)}%</td><td class="n">${r.within_25pct.toFixed(0)}%</td></tr>`).join("");
-$("#acc-text").textContent = "Transfermarkt’s own price is hard to beat. Performance data alone predicts fees worse than it does, and combining the two helps only slightly.";
-$("#limits").innerHTML = ["The source has little transfer history for players who retired before 2023, so fee results start in 2021/22.",
-  "Contract length at the time of past transfers isn’t recorded, though it surely affects fees.",
-  "Performance means minutes, goals and assists. Defenders and goalkeepers are judged with much less to go on.",
-  "Transfermarkt’s estimates may move because of a big transfer itself, which could flatter leagues that attract attention.",
-  "Homegrown status is rebuilt from career history, not taken from an official list.",
-  "These are comparisons, not experiments. Similar players can differ in ways the data doesn’t show."].map((t) => `<li>${t}</li>`).join("");
+const tmErr = ft["Prior market value, as it is"].median_abs_pct_error, bothErr = ft["LightGBM, plus prior value"].median_abs_pct_error;
+$("#acc-text").textContent = `Transfermarkt’s own price misses real fees by ${tmErr.toFixed(0)}% in a typical deal. Adding contract length, ratings and form cuts that to ${bothErr.toFixed(0)}%. Performance data without Transfermarkt’s price does slightly worse than it.`;
+$("#limits").innerHTML = [`Contract length is known for ${Math.round(100 * econ.contract_share_known)}% of deals, all from records dated before the transfer. The rest are kept and marked unknown.`,
+  "Defenders and goalkeepers are judged partly on EA Sports FC ratings. They help a lot, but they’re opinions and may follow a player’s reputation.",
+  `Transfermarkt’s price moves about ${market.tm_follows_fee.share_of_gap_closed_pct.toFixed(0)}% of the way toward the fee after a deal. The headline returns use real sale fees to avoid this. The year-later values and the fund still rely on its prices.`,
+  "Real returns only cover fees that were made public, so they’re slightly too low.",
+  "About one in eleven regular players in 2013/14 still has no transfer history. By 2020/21 it’s about one in a hundred.",
+  "Comparing the same player across moves is as close as this gets to an experiment. Players still move for reasons the data doesn’t show."].map((t) => `<li>${t}</li>`).join("");
 document.fonts?.ready.then(() => charts.forEach((f) => f()));
