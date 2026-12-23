@@ -41,6 +41,10 @@ Homegrown signings cost Premier League clubs about the same as others. Like for 
 
 For the same buying club and a player of the same age, form, contract and market value, we asked whether the fee is any higher, correcting for nine tests. There is **no sign of a premium** for deadline week, January, buying from a league rival, replacing a sold star, left-footers, or English players at English clubs. Brazilians do cost 15% more, but so do Argentines. Clubs that have just sold a star pay 12% more, but they also pay 5% more before the sale, so sellers smelling cash is only part of the story at most.
 
+## Can you tell which sporting director is best?
+
+No. We graded 39 well-known ones by comparing each signing with at least 15 similar ones at other clubs. Together they do slightly better than average: their signings beat 53% of similar ones on money returned, and the same clubs scored 54% with them and 48% without. Some of that is circular, because people become well known when their signings work. But the best individual score, 68%, is no more than random stretches at random clubs produce about one time in four. Clubs that bought well up to 2018 were no more likely to buy well over the next three years.
+
 ## Can a model find undervalued players?
 
 Partly. On unseen 2025/26 fees, the model's typical miss is 30%, against 35% for Transfermarkt's own price. In six past seasons, the fifth of players it rated furthest above their price gained 3% to 12% more value the next year than players of the same age and price. But only 30% of them rose in value, the same as everyone else.

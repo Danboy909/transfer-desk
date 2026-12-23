@@ -1,0 +1,7907 @@
+{
+ "signings": 6951,
+ "spread": {
+  "score": {
+   "clubs": 149,
+   "seen": 0.069,
+   "luck": 0.048,
+   "true": 0.05
+  },
+  "play": {
+   "clubs": 145,
+   "seen": 0.08,
+   "luck": 0.05,
+   "true": 0.063
+  }
+ },
+ "persistence": {
+  "next_three_years": {
+   "r": -0.01,
+   "lo": -0.2,
+   "hi": 0.18,
+   "n": 99
+  },
+  "all_later_years": {
+   "r": 0.12,
+   "lo": -0.05,
+   "hi": 0.31,
+   "n": 109
+  },
+  "top_quarter_later": 0.501,
+  "odd_even": {
+   "r": 0.34,
+   "lo": 0.18,
+   "hi": 0.5,
+   "n": 144
+  }
+ },
+ "play_persistence": {
+  "next_three_years": {
+   "r": 0.25,
+   "lo": 0.05,
+   "hi": 0.44,
+   "n": 99
+  },
+  "all_later_years": {
+   "r": 0.23,
+   "lo": 0.03,
+   "hi": 0.43,
+   "n": 108
+  },
+  "top_quarter_later": 0.523,
+  "odd_even": {
+   "r": 0.35,
+   "lo": 0.17,
+   "hi": 0.51,
+   "n": 143
+  }
+ },
+ "group": {
+  "people": 39,
+  "seen": 0.07,
+  "luck": 0.054,
+  "p_luck": 0.02,
+  "stretches": 0.063,
+  "p_stretches": 0.245,
+  "best": 0.675,
+  "best_of_fakes": 0.644,
+  "p_best": 0.245,
+  "average": 0.528,
+  "average_of_fakes": 0.501,
+  "p_average": 0.003,
+  "example": [
+   0.387,
+   0.389,
+   0.399,
+   0.399,
+   0.415,
+   0.423,
+   0.436,
+   0.438,
+   0.439,
+   0.452,
+   0.462,
+   0.465,
+   0.476,
+   0.478,
+   0.481,
+   0.483,
+   0.487,
+   0.49,
+   0.498,
+   0.499,
+   0.505,
+   0.511,
+   0.515,
+   0.516,
+   0.525,
+   0.528,
+   0.534,
+   0.536,
+   0.538,
+   0.561,
+   0.564,
+   0.571,
+   0.571,
+   0.572,
+   0.577,
+   0.584,
+   0.589,
+   0.603,
+   0.636
+  ]
+ },
+ "group_checks": {
+  "signings up to 2020/21 only, when nearly all have been sold or left": {
+   "people": 33,
+   "seen": 0.072,
+   "luck": 0.061,
+   "p_luck": 0.1242,
+   "stretches": 0.068,
+   "p_stretches": 0.342,
+   "best": 0.675,
+   "best_of_fakes": 0.651,
+   "p_best": 0.304,
+   "average": 0.524,
+   "average_of_fakes": 0.504,
+   "p_average": 0.0488,
+   "example": [
+    0.342,
+    0.402,
+    0.412,
+    0.433,
+    0.434,
+    0.439,
+    0.445,
+    0.458,
+    0.461,
+    0.465,
+    0.467,
+    0.473,
+    0.487,
+    0.493,
+    0.497,
+    0.502,
+    0.504,
+    0.504,
+    0.507,
+    0.514,
+    0.514,
+    0.524,
+    0.526,
+    0.538,
+    0.542,
+    0.546,
+    0.564,
+    0.569,
+    0.569,
+    0.582,
+    0.606,
+    0.609,
+    0.688
+   ]
+  },
+  "deals of €3m or more": {
+   "people": 38,
+   "seen": 0.072,
+   "luck": 0.057,
+   "p_luck": 0.027,
+   "stretches": 0.07,
+   "p_stretches": 0.385,
+   "best": 0.675,
+   "best_of_fakes": 0.654,
+   "p_best": 0.304,
+   "average": 0.523,
+   "average_of_fakes": 0.5,
+   "p_average": 0.02,
+   "example": [
+    0.275,
+    0.409,
+    0.41,
+    0.416,
+    0.416,
+    0.423,
+    0.429,
+    0.431,
+    0.449,
+    0.451,
+    0.463,
+    0.465,
+    0.47,
+    0.472,
+    0.49,
+    0.495,
+    0.502,
+    0.502,
+    0.508,
+    0.516,
+    0.519,
+    0.519,
+    0.52,
+    0.525,
+    0.526,
+    0.535,
+    0.537,
+    0.547,
+    0.547,
+    0.549,
+    0.552,
+    0.56,
+    0.568,
+    0.571,
+    0.581,
+    0.59,
+    0.63,
+    0.633
+   ]
+  }
+ },
+ "same_clubs": {
+  "clubs": 34,
+  "with": 0.544,
+  "without": 0.484,
+  "gap": 0.059,
+  "lo": 0.033,
+  "hi": 0.085,
+  "signings": 1475,
+  "spent_m": 22439,
+  "back_m": 19852,
+  "similar_m": 17572
+ },
+ "people": [
+  {
+   "name": "Markus Krösche",
+   "signings": 39,
+   "score": 0.654,
+   "est": 0.584,
+   "lo": 0.518,
+   "hi": 0.65,
+   "above_avg": 0.99,
+   "luck_lo": 0.41,
+   "luck_hi": 0.591,
+   "p": 0.0005,
+   "beats_stretches": 0.998,
+   "p_stretches": 0.005,
+   "play": 0.462,
+   "play_est": 0.477,
+   "play_lo": 0.401,
+   "play_hi": 0.553,
+   "play_p": 0.457,
+   "play_n": 35,
+   "spent_m": 375,
+   "back_m": 714,
+   "similar_m": 448,
+   "paid": {
+    "pct": -8.6,
+    "lo": -23.3,
+    "hi": 8.9,
+    "n": 18
+   },
+   "best": [
+    {
+     "player": "Hugo Ekitiké",
+     "season": 2024,
+     "cost": 31.5,
+     "back": 95.0,
+     "status": "sold"
+    },
+    {
+     "player": "Christopher Nkunku",
+     "season": 2019,
+     "cost": 19.5,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Dominik Szoboszlai",
+     "season": 2020,
+     "cost": 36.0,
+     "back": 70.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Krisztián Lisztes",
+     "season": 2024,
+     "cost": 6.0,
+     "back": 1.7,
+     "status": "still there"
+    },
+    {
+     "player": "Elye Wahi",
+     "season": 2024,
+     "cost": 26.0,
+     "back": 18.0,
+     "status": "still there"
+    },
+    {
+     "player": "Hannes Wolf",
+     "season": 2019,
+     "cost": 12.0,
+     "back": 9.5,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "RB Leipzig",
+    "Frankfurt"
+   ],
+   "p_holm": 0.019,
+   "p_stretches_holm": 0.195,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Giovanni Sartori",
+   "signings": 73,
+   "score": 0.608,
+   "est": 0.576,
+   "lo": 0.522,
+   "hi": 0.629,
+   "above_avg": 1.0,
+   "luck_lo": 0.436,
+   "luck_hi": 0.565,
+   "p": 0.0005,
+   "beats_stretches": 0.995,
+   "p_stretches": 0.01,
+   "play": 0.519,
+   "play_est": 0.515,
+   "play_lo": 0.457,
+   "play_hi": 0.573,
+   "play_p": 0.549,
+   "play_n": 73,
+   "spent_m": 529,
+   "back_m": 772,
+   "similar_m": 535,
+   "paid": {
+    "pct": -2.1,
+    "lo": -16.5,
+    "hi": 14.7,
+    "n": 42
+   },
+   "best": [
+    {
+     "player": "Teun Koopmeiners",
+     "season": 2021,
+     "cost": 17.9,
+     "back": 58.4,
+     "status": "sold"
+    },
+    {
+     "player": "Cristian Romero",
+     "season": 2021,
+     "cost": 17.0,
+     "back": 53.8,
+     "status": "sold"
+    },
+    {
+     "player": "Franck Kessié",
+     "season": 2015,
+     "cost": 1.5,
+     "back": 32.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Luca Valzania",
+     "season": 2015,
+     "cost": 7.7,
+     "back": 3.0,
+     "status": "sold"
+    },
+    {
+     "player": "Fabio Eguelfi",
+     "season": 2017,
+     "cost": 6.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Thijs Dallinga",
+     "season": 2024,
+     "cost": 16.2,
+     "back": 9.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Atalanta",
+    "Bologna"
+   ],
+   "p_holm": 0.019,
+   "p_stretches_holm": 0.38,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Walter Sabatini",
+   "signings": 55,
+   "score": 0.609,
+   "est": 0.57,
+   "lo": 0.512,
+   "hi": 0.629,
+   "above_avg": 0.99,
+   "luck_lo": 0.428,
+   "luck_hi": 0.572,
+   "p": 0.002,
+   "beats_stretches": 0.994,
+   "p_stretches": 0.0125,
+   "play": 0.439,
+   "play_est": 0.456,
+   "play_lo": 0.391,
+   "play_hi": 0.521,
+   "play_p": 0.116,
+   "play_n": 55,
+   "spent_m": 376,
+   "back_m": 558,
+   "similar_m": 419,
+   "paid": {
+    "pct": -12.4,
+    "lo": -30.1,
+    "hi": 9.8,
+    "n": 34
+   },
+   "best": [
+    {
+     "player": "Alisson",
+     "season": 2016,
+     "cost": 8.0,
+     "back": 72.5,
+     "status": "sold"
+    },
+    {
+     "player": "Mohamed Salah",
+     "season": 2016,
+     "cost": 15.0,
+     "back": 42.0,
+     "status": "sold"
+    },
+    {
+     "player": "Radja Nainggolan",
+     "season": 2014,
+     "cost": 15.0,
+     "back": 38.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Juan Iturbe",
+     "season": 2014,
+     "cost": 24.5,
+     "back": 3.8,
+     "status": "sold"
+    },
+    {
+     "player": "Musa Barrow",
+     "season": 2021,
+     "cost": 14.3,
+     "back": 6.0,
+     "status": "sold"
+    },
+    {
+     "player": "Adem Ljajic",
+     "season": 2013,
+     "cost": 12.0,
+     "back": 9.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Roma",
+    "Bologna"
+   ],
+   "p_holm": 0.074,
+   "p_stretches_holm": 0.463,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Robert Fernández",
+   "signings": 15,
+   "score": 0.675,
+   "est": 0.558,
+   "lo": 0.478,
+   "hi": 0.638,
+   "above_avg": 0.92,
+   "luck_lo": 0.365,
+   "luck_hi": 0.64,
+   "p": 0.0155,
+   "beats_stretches": 0.984,
+   "p_stretches": 0.033,
+   "play": 0.433,
+   "play_est": 0.472,
+   "play_lo": 0.378,
+   "play_hi": 0.566,
+   "play_p": 0.3635,
+   "play_n": 15,
+   "spent_m": 564,
+   "back_m": 323,
+   "similar_m": 269,
+   "paid": {
+    "pct": 31.6,
+    "lo": -6.2,
+    "hi": 84.7,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Paulinho",
+     "season": 2017,
+     "cost": 40.0,
+     "back": 42.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jasper Cillessen",
+     "season": 2016,
+     "cost": 13.0,
+     "back": 35.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nélson Semedo",
+     "season": 2017,
+     "cost": 35.7,
+     "back": 32.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2017,
+     "cost": 148.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "Philippe Coutinho",
+     "season": 2017,
+     "cost": 135.0,
+     "back": 20.0,
+     "status": "sold"
+    },
+    {
+     "player": "Samuel Umtiti",
+     "season": 2016,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Barcelona"
+   ],
+   "p_holm": 0.558,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Dan Ashworth",
+   "signings": 30,
+   "score": 0.614,
+   "est": 0.554,
+   "lo": 0.483,
+   "hi": 0.625,
+   "above_avg": 0.93,
+   "luck_lo": 0.399,
+   "luck_hi": 0.608,
+   "p": 0.0395,
+   "beats_stretches": 0.975,
+   "p_stretches": 0.051,
+   "play": 0.474,
+   "play_est": 0.484,
+   "play_lo": 0.405,
+   "play_hi": 0.563,
+   "play_p": 0.617,
+   "play_n": 30,
+   "spent_m": 530,
+   "back_m": 796,
+   "similar_m": 518,
+   "paid": {
+    "pct": -12.1,
+    "lo": -42.7,
+    "hi": 34.9,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Alexander Isak",
+     "season": 2022,
+     "cost": 77.5,
+     "back": 145.0,
+     "status": "sold"
+    },
+    {
+     "player": "Moisés Caicedo",
+     "season": 2020,
+     "cost": 28.2,
+     "back": 116.0,
+     "status": "sold"
+    },
+    {
+     "player": "Marc Cucurella",
+     "season": 2021,
+     "cost": 18.0,
+     "back": 65.3,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Enock Mwepu",
+     "season": 2021,
+     "cost": 23.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kacper Kozlowski",
+     "season": 2021,
+     "cost": 11.0,
+     "back": 0.2,
+     "status": "sold"
+    },
+    {
+     "player": "Matt Targett",
+     "season": 2022,
+     "cost": 17.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Brighton",
+    "Newcastle"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Luís Campos",
+   "signings": 80,
+   "score": 0.569,
+   "est": 0.549,
+   "lo": 0.497,
+   "hi": 0.602,
+   "above_avg": 0.97,
+   "luck_lo": 0.437,
+   "luck_hi": 0.56,
+   "p": 0.024,
+   "beats_stretches": 0.964,
+   "p_stretches": 0.073,
+   "play": 0.472,
+   "play_est": 0.478,
+   "play_lo": 0.421,
+   "play_hi": 0.535,
+   "play_p": 0.39,
+   "play_n": 78,
+   "spent_m": 1418,
+   "back_m": 2103,
+   "similar_m": 1549,
+   "paid": {
+    "pct": 46.8,
+    "lo": 20.2,
+    "hi": 79.2,
+    "n": 53
+   },
+   "best": [
+    {
+     "player": "Vitinha",
+     "season": 2022,
+     "cost": 41.5,
+     "back": 140.0,
+     "status": "still there"
+    },
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2023,
+     "cost": 50.0,
+     "back": 100.0,
+     "status": "still there"
+    },
+    {
+     "player": "Nicolas Pépé",
+     "season": 2017,
+     "cost": 18.0,
+     "back": 80.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Randal Kolo Muani",
+     "season": 2023,
+     "cost": 95.0,
+     "back": 20.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gonçalo Ramos",
+     "season": 2023,
+     "cost": 65.0,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Jonathan David",
+     "season": 2020,
+     "cost": 27.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Monaco",
+    "Lille",
+    "PSG"
+   ],
+   "p_holm": 0.84,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Sven Mislintat",
+   "signings": 13,
+   "score": 0.652,
+   "est": 0.545,
+   "lo": 0.462,
+   "hi": 0.627,
+   "above_avg": 0.86,
+   "luck_lo": 0.347,
+   "luck_hi": 0.646,
+   "p": 0.043,
+   "beats_stretches": 0.959,
+   "p_stretches": 0.0825,
+   "play": 0.648,
+   "play_est": 0.556,
+   "play_lo": 0.459,
+   "play_hi": 0.653,
+   "play_p": 0.074,
+   "play_n": 13,
+   "spent_m": 44,
+   "back_m": 144,
+   "similar_m": 54,
+   "paid": null,
+   "best": [
+    {
+     "player": "Enzo Millot",
+     "season": 2021,
+     "cost": 1.8,
+     "back": 30.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wataru Endo",
+     "season": 2020,
+     "cost": 1.7,
+     "back": 20.0,
+     "status": "sold"
+    },
+    {
+     "player": "Waldemar Anton",
+     "season": 2020,
+     "cost": 4.0,
+     "back": 22.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Wahid Faghir",
+     "season": 2021,
+     "cost": 3.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Juan José Perea",
+     "season": 2022,
+     "cost": 2.4,
+     "back": 0.7,
+     "status": "still there"
+    },
+    {
+     "player": "Florian Müller",
+     "season": 2021,
+     "cost": 5.0,
+     "back": 1.5,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Stuttgart"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Monchi",
+   "signings": 95,
+   "score": 0.556,
+   "est": 0.542,
+   "lo": 0.493,
+   "hi": 0.591,
+   "above_avg": 0.95,
+   "luck_lo": 0.445,
+   "luck_hi": 0.555,
+   "p": 0.048,
+   "beats_stretches": 0.95,
+   "p_stretches": 0.0995,
+   "play": 0.508,
+   "play_est": 0.506,
+   "play_lo": 0.454,
+   "play_hi": 0.559,
+   "play_p": 0.776,
+   "play_n": 93,
+   "spent_m": 1063,
+   "back_m": 995,
+   "similar_m": 825,
+   "paid": {
+    "pct": 16.3,
+    "lo": 2.5,
+    "hi": 32.0,
+    "n": 73
+   },
+   "best": [
+    {
+     "player": "Morgan Rogers",
+     "season": 2023,
+     "cost": 9.4,
+     "back": 90.0,
+     "status": "still there"
+    },
+    {
+     "player": "Wissam Ben Yedder",
+     "season": 2016,
+     "cost": 9.5,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Vitolo",
+     "season": 2013,
+     "cost": 3.2,
+     "back": 35.6,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ian Maatsen",
+     "season": 2024,
+     "cost": 44.5,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Tanguy Nianzou",
+     "season": 2022,
+     "cost": 16.0,
+     "back": 1.2,
+     "status": "still there"
+    },
+    {
+     "player": "Amadou Onana",
+     "season": 2024,
+     "cost": 59.4,
+     "back": 45.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Sevilla",
+    "Roma",
+    "Aston Villa"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Hasan Salihamidžić",
+   "signings": 16,
+   "score": 0.624,
+   "est": 0.541,
+   "lo": 0.461,
+   "hi": 0.621,
+   "above_avg": 0.84,
+   "luck_lo": 0.362,
+   "luck_hi": 0.637,
+   "p": 0.0825,
+   "beats_stretches": 0.941,
+   "p_stretches": 0.1175,
+   "play": 0.43,
+   "play_est": 0.47,
+   "play_lo": 0.377,
+   "play_hi": 0.562,
+   "play_p": 0.3565,
+   "play_n": 16,
+   "spent_m": 423,
+   "back_m": 383,
+   "similar_m": 316,
+   "paid": {
+    "pct": 32.1,
+    "lo": -5.8,
+    "hi": 85.2,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Alphonso Davies",
+     "season": 2018,
+     "cost": 14.0,
+     "back": 40.0,
+     "status": "still there"
+    },
+    {
+     "player": "Dayot Upamecano",
+     "season": 2021,
+     "cost": 42.5,
+     "back": 70.0,
+     "status": "still there"
+    },
+    {
+     "player": "Sadio Mané",
+     "season": 2022,
+     "cost": 32.0,
+     "back": 30.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Leroy Sané",
+     "season": 2020,
+     "cost": 49.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Matthijs de Ligt",
+     "season": 2022,
+     "cost": 67.0,
+     "back": 45.0,
+     "status": "sold"
+    },
+    {
+     "player": "Michaël Cuisance",
+     "season": 2019,
+     "cost": 8.0,
+     "back": 2.3,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Bayern Munich"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Fredi Bobic",
+   "signings": 42,
+   "score": 0.562,
+   "est": 0.536,
+   "lo": 0.472,
+   "hi": 0.599,
+   "above_avg": 0.86,
+   "luck_lo": 0.417,
+   "luck_hi": 0.583,
+   "p": 0.149,
+   "beats_stretches": 0.89,
+   "p_stretches": 0.22,
+   "play": 0.536,
+   "play_est": 0.524,
+   "play_lo": 0.454,
+   "play_hi": 0.594,
+   "play_p": 0.412,
+   "play_n": 42,
+   "spent_m": 180,
+   "back_m": 246,
+   "similar_m": 169,
+   "paid": {
+    "pct": -32.1,
+    "lo": -50.4,
+    "hi": -7.1,
+    "n": 29
+   },
+   "best": [
+    {
+     "player": "Luka Jović",
+     "season": 2019,
+     "cost": 22.3,
+     "back": 63.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sébastien Haller",
+     "season": 2017,
+     "cost": 12.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "André Silva",
+     "season": 2020,
+     "cost": 3.0,
+     "back": 23.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jetro Willems",
+     "season": 2017,
+     "cost": 4.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Myziane Maolida",
+     "season": 2021,
+     "cost": 4.0,
+     "back": 0.6,
+     "status": "sold"
+    },
+    {
+     "player": "Evan Ndicka",
+     "season": 2018,
+     "cost": 5.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Frankfurt",
+    "Hertha BSC"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Michael Zorc",
+   "signings": 45,
+   "score": 0.554,
+   "est": 0.532,
+   "lo": 0.47,
+   "hi": 0.594,
+   "above_avg": 0.84,
+   "luck_lo": 0.419,
+   "luck_hi": 0.58,
+   "p": 0.1895,
+   "beats_stretches": 0.819,
+   "p_stretches": 0.363,
+   "play": 0.538,
+   "play_est": 0.526,
+   "play_lo": 0.457,
+   "play_hi": 0.596,
+   "play_p": 0.379,
+   "play_n": 45,
+   "spent_m": 725,
+   "back_m": 886,
+   "similar_m": 609,
+   "paid": {
+    "pct": 44.9,
+    "lo": 23.2,
+    "hi": 70.5,
+    "n": 33
+   },
+   "best": [
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2016,
+     "cost": 35.0,
+     "back": 148.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jude Bellingham",
+     "season": 2020,
+     "cost": 30.1,
+     "back": 127.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jadon Sancho",
+     "season": 2017,
+     "cost": 20.6,
+     "back": 85.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Julian Brandt",
+     "season": 2019,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Raphaël Guerreiro",
+     "season": 2016,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Mario Götze",
+     "season": 2016,
+     "cost": 22.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Dortmund"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Andrea Berta",
+   "signings": 69,
+   "score": 0.542,
+   "est": 0.529,
+   "lo": 0.475,
+   "hi": 0.583,
+   "above_avg": 0.85,
+   "luck_lo": 0.436,
+   "luck_hi": 0.563,
+   "p": 0.2045,
+   "beats_stretches": 0.812,
+   "p_stretches": 0.3765,
+   "play": 0.385,
+   "play_est": 0.413,
+   "play_lo": 0.352,
+   "play_hi": 0.473,
+   "play_p": 0.0005,
+   "play_n": 68,
+   "spent_m": 1300,
+   "back_m": 987,
+   "similar_m": 922,
+   "paid": {
+    "pct": 13.2,
+    "lo": -3.2,
+    "hi": 32.4,
+    "n": 52
+   },
+   "best": [
+    {
+     "player": "Antoine Griezmann",
+     "season": 2014,
+     "cost": 54.0,
+     "back": 120.0,
+     "status": "sold"
+    },
+    {
+     "player": "Rodri",
+     "season": 2018,
+     "cost": 20.0,
+     "back": 70.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jackson Martínez",
+     "season": 2015,
+     "cost": 35.0,
+     "back": 42.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "João Félix",
+     "season": 2019,
+     "cost": 127.2,
+     "back": 52.0,
+     "status": "sold"
+    },
+    {
+     "player": "Thomas Lemar",
+     "season": 2018,
+     "cost": 72.0,
+     "back": 1.8,
+     "status": "still there"
+    },
+    {
+     "player": "Stefan Savic",
+     "season": 2015,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Atlético Madrid"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 0.019
+  },
+  {
+   "name": "Marina Granovskaia",
+   "signings": 45,
+   "score": 0.549,
+   "est": 0.529,
+   "lo": 0.466,
+   "hi": 0.592,
+   "above_avg": 0.82,
+   "luck_lo": 0.417,
+   "luck_hi": 0.581,
+   "p": 0.2475,
+   "beats_stretches": 0.79,
+   "p_stretches": 0.4205,
+   "play": 0.448,
+   "play_est": 0.464,
+   "play_lo": 0.395,
+   "play_hi": 0.534,
+   "play_p": 0.221,
+   "play_n": 45,
+   "spent_m": 1374,
+   "back_m": 582,
+   "similar_m": 602,
+   "paid": {
+    "pct": 10.6,
+    "lo": -3.9,
+    "hi": 27.3,
+    "n": 35
+   },
+   "best": [
+    {
+     "player": "Diego Costa",
+     "season": 2014,
+     "cost": 38.0,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nemanja Matić",
+     "season": 2013,
+     "cost": 25.0,
+     "back": 44.7,
+     "status": "sold"
+    },
+    {
+     "player": "Kurt Zouma",
+     "season": 2013,
+     "cost": 14.6,
+     "back": 35.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Christian Pulisic",
+     "season": 2018,
+     "cost": 64.0,
+     "back": 20.8,
+     "status": "sold"
+    },
+    {
+     "player": "Ben Chilwell",
+     "season": 2020,
+     "cost": 50.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kepa Arrizabalaga",
+     "season": 2018,
+     "cost": 80.0,
+     "back": 5.8,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Chelsea"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Txiki Begiristain",
+   "signings": 73,
+   "score": 0.537,
+   "est": 0.526,
+   "lo": 0.472,
+   "hi": 0.58,
+   "above_avg": 0.83,
+   "luck_lo": 0.438,
+   "luck_hi": 0.565,
+   "p": 0.2625,
+   "beats_stretches": 0.838,
+   "p_stretches": 0.3235,
+   "play": 0.43,
+   "play_est": 0.446,
+   "play_lo": 0.387,
+   "play_hi": 0.505,
+   "play_p": 0.04,
+   "play_n": 68,
+   "spent_m": 2146,
+   "back_m": 1474,
+   "similar_m": 1306,
+   "paid": {
+    "pct": 10.7,
+    "lo": -5.5,
+    "hi": 29.7,
+    "n": 47
+   },
+   "best": [
+    {
+     "player": "Erling Haaland",
+     "season": 2022,
+     "cost": 60.0,
+     "back": 200.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julián Alvarez",
+     "season": 2021,
+     "cost": 21.4,
+     "back": 75.0,
+     "status": "sold"
+    },
+    {
+     "player": "Raheem Sterling",
+     "season": 2015,
+     "cost": 63.7,
+     "back": 56.2,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jack Grealish",
+     "season": 2021,
+     "cost": 117.5,
+     "back": 20.0,
+     "status": "still there"
+    },
+    {
+     "player": "John Stones",
+     "season": 2016,
+     "cost": 55.6,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kevin De Bruyne",
+     "season": 2015,
+     "cost": 76.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Manchester City"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Sebastian Kehl",
+   "signings": 15,
+   "score": 0.576,
+   "est": 0.524,
+   "lo": 0.444,
+   "hi": 0.605,
+   "above_avg": 0.72,
+   "luck_lo": 0.355,
+   "luck_hi": 0.642,
+   "p": 0.295,
+   "beats_stretches": 0.813,
+   "p_stretches": 0.3735,
+   "play": 0.659,
+   "play_est": 0.563,
+   "play_lo": 0.468,
+   "play_hi": 0.659,
+   "play_p": 0.0355,
+   "play_n": 14,
+   "spent_m": 252,
+   "back_m": 309,
+   "similar_m": 237,
+   "paid": {
+    "pct": 46.1,
+    "lo": 8.8,
+    "hi": 96.1,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Nico Schlotterbeck",
+     "season": 2022,
+     "cost": 20.0,
+     "back": 55.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julian Ryerson",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 25.0,
+     "status": "still there"
+    },
+    {
+     "player": "Serhou Guirassy",
+     "season": 2024,
+     "cost": 18.0,
+     "back": 32.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Sébastien Haller",
+     "season": 2022,
+     "cost": 31.0,
+     "back": 1.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julien Duranville",
+     "season": 2022,
+     "cost": 8.5,
+     "back": 6.0,
+     "status": "still there"
+    },
+    {
+     "player": "Salih Özcan",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Dortmund"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Éric Abidal",
+   "signings": 15,
+   "score": 0.567,
+   "est": 0.521,
+   "lo": 0.441,
+   "hi": 0.602,
+   "above_avg": 0.7,
+   "luck_lo": 0.362,
+   "luck_hi": 0.646,
+   "p": 0.3535,
+   "beats_stretches": 0.767,
+   "p_stretches": 0.466,
+   "play": 0.393,
+   "play_est": 0.456,
+   "play_lo": 0.361,
+   "play_hi": 0.55,
+   "play_p": 0.1505,
+   "play_n": 15,
+   "spent_m": 474,
+   "back_m": 401,
+   "similar_m": 270,
+   "paid": {
+    "pct": -9.3,
+    "lo": -44.0,
+    "hi": 46.9,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Pedri",
+     "season": 2019,
+     "cost": 23.0,
+     "back": 150.0,
+     "status": "still there"
+    },
+    {
+     "player": "Arthur Melo",
+     "season": 2018,
+     "cost": 31.0,
+     "back": 80.6,
+     "status": "sold"
+    },
+    {
+     "player": "Malcom",
+     "season": 2018,
+     "cost": 41.0,
+     "back": 41.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Francisco Trincão",
+     "season": 2020,
+     "cost": 30.9,
+     "back": 18.0,
+     "status": "sold"
+    },
+    {
+     "player": "Frenkie de Jong",
+     "season": 2019,
+     "cost": 86.0,
+     "back": 35.0,
+     "status": "still there"
+    },
+    {
+     "player": "Antoine Griezmann",
+     "season": 2019,
+     "cost": 120.0,
+     "back": 22.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Barcelona"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Phil Giles",
+   "signings": 17,
+   "score": 0.562,
+   "est": 0.521,
+   "lo": 0.442,
+   "hi": 0.601,
+   "above_avg": 0.7,
+   "luck_lo": 0.37,
+   "luck_hi": 0.637,
+   "p": 0.3975,
+   "beats_stretches": 0.78,
+   "p_stretches": 0.44,
+   "play": 0.564,
+   "play_est": 0.526,
+   "play_lo": 0.43,
+   "play_hi": 0.621,
+   "play_p": 0.409,
+   "play_n": 14,
+   "spent_m": 256,
+   "back_m": 344,
+   "similar_m": 292,
+   "paid": {
+    "pct": -4.9,
+    "lo": -29.6,
+    "hi": 28.4,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Yoane Wissa",
+     "season": 2021,
+     "cost": 10.0,
+     "back": 57.7,
+     "status": "sold"
+    },
+    {
+     "player": "Igor Thiago",
+     "season": 2024,
+     "cost": 33.0,
+     "back": 65.0,
+     "status": "still there"
+    },
+    {
+     "player": "Sepp van den Berg",
+     "season": 2024,
+     "cost": 23.6,
+     "back": 32.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Fábio Carvalho",
+     "season": 2024,
+     "cost": 23.4,
+     "back": 8.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gustavo Nunes",
+     "season": 2024,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Aaron Hickey",
+     "season": 2022,
+     "cost": 14.2,
+     "back": 16.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Brentford"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Paul Mitchell",
+   "signings": 17,
+   "score": 0.559,
+   "est": 0.52,
+   "lo": 0.441,
+   "hi": 0.6,
+   "above_avg": 0.69,
+   "luck_lo": 0.363,
+   "luck_hi": 0.638,
+   "p": 0.39,
+   "beats_stretches": 0.766,
+   "p_stretches": 0.467,
+   "play": 0.598,
+   "play_est": 0.543,
+   "play_lo": 0.45,
+   "play_hi": 0.636,
+   "play_p": 0.18,
+   "play_n": 17,
+   "spent_m": 222,
+   "back_m": 249,
+   "similar_m": 232,
+   "paid": {
+    "pct": 16.4,
+    "lo": -6.3,
+    "hi": 44.6,
+    "n": 12
+   },
+   "best": [
+    {
+     "player": "Axel Disasi",
+     "season": 2020,
+     "cost": 13.0,
+     "back": 45.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wilfried Singo",
+     "season": 2023,
+     "cost": 9.1,
+     "back": 30.8,
+     "status": "sold"
+    },
+    {
+     "player": "Denis Zakaria",
+     "season": 2023,
+     "cost": 20.0,
+     "back": 25.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Myron Boadu",
+     "season": 2021,
+     "cost": 17.0,
+     "back": 0.8,
+     "status": "sold"
+    },
+    {
+     "player": "Krépin Diatta",
+     "season": 2020,
+     "cost": 16.7,
+     "back": 6.0,
+     "status": "still there"
+    },
+    {
+     "player": "Mohammed Salisu",
+     "season": 2023,
+     "cost": 15.0,
+     "back": 10.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Monaco"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Simon Rolfes",
+   "signings": 29,
+   "score": 0.541,
+   "est": 0.519,
+   "lo": 0.448,
+   "hi": 0.591,
+   "above_avg": 0.7,
+   "luck_lo": 0.398,
+   "luck_hi": 0.603,
+   "p": 0.4505,
+   "beats_stretches": 0.714,
+   "p_stretches": 0.5715,
+   "play": 0.607,
+   "play_est": 0.562,
+   "play_lo": 0.482,
+   "play_hi": 0.642,
+   "play_p": 0.0525,
+   "play_n": 29,
+   "spent_m": 349,
+   "back_m": 404,
+   "similar_m": 345,
+   "paid": {
+    "pct": 14.3,
+    "lo": -12.8,
+    "hi": 49.9,
+    "n": 16
+   },
+   "best": [
+    {
+     "player": "Piero Hincapié",
+     "season": 2021,
+     "cost": 6.3,
+     "back": 52.0,
+     "status": "sold"
+    },
+    {
+     "player": "Moussa Diaby",
+     "season": 2019,
+     "cost": 15.0,
+     "back": 55.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jeremie Frimpong",
+     "season": 2020,
+     "cost": 11.0,
+     "back": 40.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Victor Boniface",
+     "season": 2023,
+     "cost": 22.6,
+     "back": 5.0,
+     "status": "still there"
+    },
+    {
+     "player": "Nathan Tella",
+     "season": 2023,
+     "cost": 23.3,
+     "back": 15.0,
+     "status": "still there"
+    },
+    {
+     "player": "Odilon Kossounou",
+     "season": 2021,
+     "cost": 23.0,
+     "back": 19.3,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Leverkusen"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Cristiano Giuntoli",
+   "signings": 56,
+   "score": 0.525,
+   "est": 0.516,
+   "lo": 0.458,
+   "hi": 0.575,
+   "above_avg": 0.71,
+   "luck_lo": 0.428,
+   "luck_hi": 0.573,
+   "p": 0.4845,
+   "beats_stretches": 0.696,
+   "p_stretches": 0.6085,
+   "play": 0.428,
+   "play_est": 0.448,
+   "play_lo": 0.383,
+   "play_hi": 0.514,
+   "play_p": 0.071,
+   "play_n": 55,
+   "spent_m": 910,
+   "back_m": 694,
+   "similar_m": 696,
+   "paid": {
+    "pct": 30.4,
+    "lo": 13.0,
+    "hi": 50.4,
+    "n": 45
+   },
+   "best": [
+    {
+     "player": "Khvicha Kvaratskhelia",
+     "season": 2022,
+     "cost": 13.3,
+     "back": 80.0,
+     "status": "sold"
+    },
+    {
+     "player": "Min-jae Kim",
+     "season": 2022,
+     "cost": 19.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "Victor Osimhen",
+     "season": 2020,
+     "cost": 78.9,
+     "back": 75.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Teun Koopmeiners",
+     "season": 2024,
+     "cost": 58.4,
+     "back": 14.0,
+     "status": "still there"
+    },
+    {
+     "player": "Douglas Luiz",
+     "season": 2024,
+     "cost": 51.5,
+     "back": 18.0,
+     "status": "still there"
+    },
+    {
+     "player": "Moise Kean",
+     "season": 2023,
+     "cost": 30.0,
+     "back": 14.5,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Napoli",
+    "Juventus"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Pantaleo Corvino",
+   "signings": 50,
+   "score": 0.512,
+   "est": 0.508,
+   "lo": 0.447,
+   "hi": 0.568,
+   "above_avg": 0.6,
+   "luck_lo": 0.424,
+   "luck_hi": 0.578,
+   "p": 0.778,
+   "beats_stretches": 0.58,
+   "p_stretches": 0.8395,
+   "play": 0.462,
+   "play_est": 0.473,
+   "play_lo": 0.406,
+   "play_hi": 0.541,
+   "play_p": 0.364,
+   "play_n": 47,
+   "spent_m": 174,
+   "back_m": 256,
+   "similar_m": 204,
+   "paid": {
+    "pct": -13.4,
+    "lo": -29.7,
+    "hi": 6.7,
+    "n": 21
+   },
+   "best": [
+    {
+     "player": "Dušan Vlahović",
+     "season": 2018,
+     "cost": 3.2,
+     "back": 85.4,
+     "status": "sold"
+    },
+    {
+     "player": "Nikola Krstović",
+     "season": 2023,
+     "cost": 8.2,
+     "back": 25.0,
+     "status": "sold"
+    },
+    {
+     "player": "Marin Pongracic",
+     "season": 2023,
+     "cost": 1.6,
+     "back": 15.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Daniel Samek",
+     "season": 2022,
+     "cost": 2.0,
+     "back": 0.3,
+     "status": "sold"
+    },
+    {
+     "player": "Kevin Diks",
+     "season": 2016,
+     "cost": 2.9,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Jacob Rasmussen",
+     "season": 2018,
+     "cost": 7.0,
+     "back": 1.3,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Fiorentina",
+    "Lecce"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Mateu Alemany",
+   "signings": 20,
+   "score": 0.521,
+   "est": 0.508,
+   "lo": 0.433,
+   "hi": 0.584,
+   "above_avg": 0.59,
+   "luck_lo": 0.383,
+   "luck_hi": 0.62,
+   "p": 0.7175,
+   "beats_stretches": 0.606,
+   "p_stretches": 0.7885,
+   "play": 0.51,
+   "play_est": 0.505,
+   "play_lo": 0.417,
+   "play_hi": 0.593,
+   "play_p": 0.882,
+   "play_n": 20,
+   "spent_m": 252,
+   "back_m": 123,
+   "similar_m": 128,
+   "paid": {
+    "pct": 24.6,
+    "lo": -15.1,
+    "hi": 83.0,
+    "n": 17
+   },
+   "best": [
+    {
+     "player": "Neto",
+     "season": 2017,
+     "cost": 7.0,
+     "back": 26.0,
+     "status": "sold"
+    },
+    {
+     "player": "Gonçalo Guedes",
+     "season": 2018,
+     "cost": 40.0,
+     "back": 32.6,
+     "status": "sold"
+    },
+    {
+     "player": "Geoffrey Kondogbia",
+     "season": 2018,
+     "cost": 22.0,
+     "back": 16.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Thierry Correia",
+     "season": 2019,
+     "cost": 12.0,
+     "back": 2.5,
+     "status": "still there"
+    },
+    {
+     "player": "Mouctar Diakhaby",
+     "season": 2018,
+     "cost": 15.0,
+     "back": 1.5,
+     "status": "still there"
+    },
+    {
+     "player": "Maxi Gómez",
+     "season": 2019,
+     "cost": 14.5,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Valencia"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Leonardo",
+   "signings": 9,
+   "score": 0.536,
+   "est": 0.508,
+   "lo": 0.422,
+   "hi": 0.594,
+   "above_avg": 0.57,
+   "luck_lo": 0.323,
+   "luck_hi": 0.683,
+   "p": 0.674,
+   "beats_stretches": 0.624,
+   "p_stretches": 0.7525,
+   "play": 0.483,
+   "play_est": 0.495,
+   "play_lo": 0.391,
+   "play_hi": 0.599,
+   "play_p": 0.865,
+   "play_n": 9,
+   "spent_m": 236,
+   "back_m": 119,
+   "similar_m": 106,
+   "paid": {
+    "pct": 10.3,
+    "lo": -36.2,
+    "hi": 90.7,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Achraf Hakimi",
+     "season": 2021,
+     "cost": 68.0,
+     "back": 80.0,
+     "status": "still there"
+    },
+    {
+     "player": "Danilo Pereira",
+     "season": 2021,
+     "cost": 16.0,
+     "back": 5.0,
+     "status": "sold"
+    },
+    {
+     "player": "Idrissa Gueye",
+     "season": 2019,
+     "cost": 30.0,
+     "back": 4.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Mauro Icardi",
+     "season": 2020,
+     "cost": 50.0,
+     "back": 10.0,
+     "status": "sold"
+    },
+    {
+     "player": "Abdou Diallo",
+     "season": 2019,
+     "cost": 32.0,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sergio Rico",
+     "season": 2020,
+     "cost": 6.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "PSG"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Marc Overmars",
+   "signings": 49,
+   "score": 0.506,
+   "est": 0.504,
+   "lo": 0.442,
+   "hi": 0.566,
+   "above_avg": 0.55,
+   "luck_lo": 0.419,
+   "luck_hi": 0.579,
+   "p": 0.8655,
+   "beats_stretches": 0.513,
+   "p_stretches": 0.973,
+   "play": 0.492,
+   "play_est": 0.495,
+   "play_lo": 0.426,
+   "play_hi": 0.563,
+   "play_p": 0.8505,
+   "play_n": 47,
+   "spent_m": 319,
+   "back_m": 539,
+   "similar_m": 436,
+   "paid": {
+    "pct": 43.4,
+    "lo": 19.0,
+    "hi": 72.8,
+    "n": 26
+   },
+   "best": [
+    {
+     "player": "Antony",
+     "season": 2020,
+     "cost": 15.8,
+     "back": 95.0,
+     "status": "sold"
+    },
+    {
+     "player": "Lisandro Martínez",
+     "season": 2019,
+     "cost": 7.0,
+     "back": 57.4,
+     "status": "sold"
+    },
+    {
+     "player": "Davinson Sánchez",
+     "season": 2016,
+     "cost": 5.5,
+     "back": 42.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "David Neres",
+     "season": 2016,
+     "cost": 17.4,
+     "back": 12.0,
+     "status": "sold"
+    },
+    {
+     "player": "Hassane Bandé",
+     "season": 2018,
+     "cost": 8.2,
+     "back": 0.2,
+     "status": "still there"
+    },
+    {
+     "player": "Mateo Cassierra",
+     "season": 2016,
+     "cost": 5.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Ajax",
+    "Antwerp"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Michael Edwards",
+   "signings": 16,
+   "score": 0.51,
+   "est": 0.503,
+   "lo": 0.424,
+   "hi": 0.582,
+   "above_avg": 0.53,
+   "luck_lo": 0.375,
+   "luck_hi": 0.637,
+   "p": 0.887,
+   "beats_stretches": 0.532,
+   "p_stretches": 0.935,
+   "play": 0.504,
+   "play_est": 0.502,
+   "play_lo": 0.409,
+   "play_hi": 0.594,
+   "play_p": 0.9445,
+   "play_n": 16,
+   "spent_m": 503,
+   "back_m": 200,
+   "similar_m": 211,
+   "paid": {
+    "pct": -9.3,
+    "lo": -31.4,
+    "hi": 19.9,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Luis Díaz",
+     "season": 2021,
+     "cost": 49.0,
+     "back": 70.0,
+     "status": "sold"
+    },
+    {
+     "player": "Fabinho",
+     "season": 2018,
+     "cost": 45.0,
+     "back": 46.7,
+     "status": "sold"
+    },
+    {
+     "player": "Sepp van den Berg",
+     "season": 2019,
+     "cost": 1.9,
+     "back": 23.6,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ibrahima Konaté",
+     "season": 2021,
+     "cost": 40.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Naby Keïta",
+     "season": 2018,
+     "cost": 60.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Mohamed Salah",
+     "season": 2017,
+     "cost": 42.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Liverpool"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Marcel Brands",
+   "signings": 13,
+   "score": 0.507,
+   "est": 0.502,
+   "lo": 0.42,
+   "hi": 0.584,
+   "above_avg": 0.52,
+   "luck_lo": 0.352,
+   "luck_hi": 0.65,
+   "p": 0.9145,
+   "beats_stretches": 0.542,
+   "p_stretches": 0.916,
+   "play": 0.567,
+   "play_est": 0.527,
+   "play_lo": 0.431,
+   "play_hi": 0.622,
+   "play_p": 0.3955,
+   "play_n": 13,
+   "spent_m": 284,
+   "back_m": 206,
+   "similar_m": 160,
+   "paid": {
+    "pct": -27.9,
+    "lo": -42.6,
+    "hi": -9.5,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Richarlison",
+     "season": 2018,
+     "cost": 39.2,
+     "back": 58.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jarrad Branthwaite",
+     "season": 2019,
+     "cost": 1.1,
+     "back": 40.0,
+     "status": "still there"
+    },
+    {
+     "player": "Lucas Digne",
+     "season": 2018,
+     "cost": 20.2,
+     "back": 30.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Moise Kean",
+     "season": 2019,
+     "cost": 27.5,
+     "back": 30.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jean-Philippe Gbamin",
+     "season": 2019,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Ben Godfrey",
+     "season": 2020,
+     "cost": 27.5,
+     "back": 12.5,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Everton"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Edu Gaspar",
+   "signings": 29,
+   "score": 0.491,
+   "est": 0.496,
+   "lo": 0.424,
+   "hi": 0.567,
+   "above_avg": 0.45,
+   "luck_lo": 0.393,
+   "luck_hi": 0.603,
+   "p": 0.8725,
+   "beats_stretches": 0.418,
+   "p_stretches": 0.836,
+   "play": 0.525,
+   "play_est": 0.514,
+   "play_lo": 0.433,
+   "play_hi": 0.595,
+   "play_p": 0.651,
+   "play_n": 28,
+   "spent_m": 923,
+   "back_m": 747,
+   "similar_m": 722,
+   "paid": {
+    "pct": 1.3,
+    "lo": -9.8,
+    "hi": 13.7,
+    "n": 25
+   },
+   "best": [
+    {
+     "player": "William Saliba",
+     "season": 2019,
+     "cost": 30.0,
+     "back": 100.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gabriel",
+     "season": 2020,
+     "cost": 26.0,
+     "back": 75.0,
+     "status": "still there"
+    },
+    {
+     "player": "Martin Ødegaard",
+     "season": 2021,
+     "cost": 35.0,
+     "back": 65.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Nicolas Pépé",
+     "season": 2019,
+     "cost": 80.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Gabriel Jesus",
+     "season": 2022,
+     "cost": 52.2,
+     "back": 17.0,
+     "status": "still there"
+    },
+    {
+     "player": "Oleksandr Zinchenko",
+     "season": 2022,
+     "cost": 35.0,
+     "back": 1.5,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Arsenal"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Piero Ausilio",
+   "signings": 71,
+   "score": 0.493,
+   "est": 0.495,
+   "lo": 0.441,
+   "hi": 0.549,
+   "above_avg": 0.43,
+   "luck_lo": 0.438,
+   "luck_hi": 0.563,
+   "p": 0.835,
+   "beats_stretches": 0.461,
+   "p_stretches": 0.922,
+   "play": 0.39,
+   "play_est": 0.415,
+   "play_lo": 0.356,
+   "play_hi": 0.475,
+   "play_p": 0.0005,
+   "play_n": 71,
+   "spent_m": 1080,
+   "back_m": 899,
+   "similar_m": 792,
+   "paid": {
+    "pct": 24.6,
+    "lo": 9.9,
+    "hi": 41.2,
+    "n": 55
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2019,
+     "cost": 74.0,
+     "back": 113.0,
+     "status": "sold"
+    },
+    {
+     "player": "Lautaro Martínez",
+     "season": 2018,
+     "cost": 25.0,
+     "back": 85.0,
+     "status": "still there"
+    },
+    {
+     "player": "Federico Dimarco",
+     "season": 2018,
+     "cost": 5.0,
+     "back": 50.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Zinho Vanheusden",
+     "season": 2021,
+     "cost": 16.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "João Mário",
+     "season": 2016,
+     "cost": 44.8,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Milan Škriniar",
+     "season": 2017,
+     "cost": 34.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Inter"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 0.019
+  },
+  {
+   "name": "Igli Tare",
+   "signings": 46,
+   "score": 0.492,
+   "est": 0.495,
+   "lo": 0.433,
+   "hi": 0.557,
+   "above_avg": 0.44,
+   "luck_lo": 0.42,
+   "luck_hi": 0.581,
+   "p": 0.8325,
+   "beats_stretches": 0.416,
+   "p_stretches": 0.8325,
+   "play": 0.502,
+   "play_est": 0.502,
+   "play_lo": 0.433,
+   "play_hi": 0.571,
+   "play_p": 0.9445,
+   "play_n": 46,
+   "spent_m": 307,
+   "back_m": 282,
+   "similar_m": 266,
+   "paid": {
+    "pct": 3.8,
+    "lo": -14.1,
+    "hi": 25.4,
+    "n": 29
+   },
+   "best": [
+    {
+     "player": "Sergej Milinković-Savić",
+     "season": 2015,
+     "cost": 12.0,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Felipe Anderson",
+     "season": 2013,
+     "cost": 7.5,
+     "back": 38.0,
+     "status": "sold"
+    },
+    {
+     "player": "Mario Gila",
+     "season": 2022,
+     "cost": 6.0,
+     "back": 30.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Wallace",
+     "season": 2016,
+     "cost": 8.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Stefan de Vrij",
+     "season": 2014,
+     "cost": 7.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Toma Bašić",
+     "season": 2021,
+     "cost": 7.1,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Lazio"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Paolo Maldini",
+   "signings": 27,
+   "score": 0.468,
+   "est": 0.485,
+   "lo": 0.413,
+   "hi": 0.558,
+   "above_avg": 0.35,
+   "luck_lo": 0.392,
+   "luck_hi": 0.605,
+   "p": 0.5685,
+   "beats_stretches": 0.3,
+   "p_stretches": 0.601,
+   "play": 0.53,
+   "play_est": 0.517,
+   "play_lo": 0.434,
+   "play_hi": 0.599,
+   "play_p": 0.625,
+   "play_n": 27,
+   "spent_m": 429,
+   "back_m": 346,
+   "similar_m": 372,
+   "paid": {
+    "pct": 11.4,
+    "lo": -7.7,
+    "hi": 34.5,
+    "n": 18
+   },
+   "best": [
+    {
+     "player": "Sandro Tonali",
+     "season": 2021,
+     "cost": 14.3,
+     "back": 60.8,
+     "status": "sold"
+    },
+    {
+     "player": "Malick Thiaw",
+     "season": 2022,
+     "cost": 12.8,
+     "back": 35.0,
+     "status": "sold"
+    },
+    {
+     "player": "Pierre Kalulu",
+     "season": 2020,
+     "cost": 1.4,
+     "back": 14.3,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Charles De Ketelaere",
+     "season": 2022,
+     "cost": 37.5,
+     "back": 23.7,
+     "status": "sold"
+    },
+    {
+     "player": "Franck Kessié",
+     "season": 2019,
+     "cost": 32.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Fikayo Tomori",
+     "season": 2021,
+     "cost": 35.3,
+     "back": 17.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "AC Milan"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Max Eberl",
+   "signings": 31,
+   "score": 0.467,
+   "est": 0.484,
+   "lo": 0.414,
+   "hi": 0.553,
+   "above_avg": 0.32,
+   "luck_lo": 0.403,
+   "luck_hi": 0.597,
+   "p": 0.5365,
+   "beats_stretches": 0.285,
+   "p_stretches": 0.57,
+   "play": 0.603,
+   "play_est": 0.561,
+   "play_lo": 0.482,
+   "play_hi": 0.64,
+   "play_p": 0.0455,
+   "play_n": 31,
+   "spent_m": 234,
+   "back_m": 175,
+   "similar_m": 237,
+   "paid": {
+    "pct": 20.1,
+    "lo": -3.0,
+    "hi": 48.6,
+    "n": 22
+   },
+   "best": [
+    {
+     "player": "Thorgan Hazard",
+     "season": 2015,
+     "cost": 8.0,
+     "back": 25.5,
+     "status": "sold"
+    },
+    {
+     "player": "Jannik Vestergaard",
+     "season": 2016,
+     "cost": 12.5,
+     "back": 25.0,
+     "status": "sold"
+    },
+    {
+     "player": "Max Kruse",
+     "season": 2013,
+     "cost": 2.5,
+     "back": 12.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Josip Drmic",
+     "season": 2015,
+     "cost": 10.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Matthias Ginter",
+     "season": 2017,
+     "cost": 17.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Hannes Wolf",
+     "season": 2021,
+     "cost": 9.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Mönchengladbach"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Giuseppe Marotta",
+   "signings": 92,
+   "score": 0.474,
+   "est": 0.48,
+   "lo": 0.431,
+   "hi": 0.53,
+   "above_avg": 0.22,
+   "luck_lo": 0.443,
+   "luck_hi": 0.559,
+   "p": 0.3605,
+   "beats_stretches": 0.198,
+   "p_stretches": 0.396,
+   "play": 0.333,
+   "play_est": 0.363,
+   "play_lo": 0.311,
+   "play_hi": 0.416,
+   "play_p": 0.0003,
+   "play_n": 92,
+   "spent_m": 1305,
+   "back_m": 897,
+   "similar_m": 878,
+   "paid": {
+    "pct": 33.4,
+    "lo": 11.4,
+    "hi": 59.7,
+    "n": 56
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2019,
+     "cost": 74.0,
+     "back": 113.0,
+     "status": "sold"
+    },
+    {
+     "player": "João Cancelo",
+     "season": 2018,
+     "cost": 40.4,
+     "back": 65.0,
+     "status": "sold"
+    },
+    {
+     "player": "Miralem Pjanić",
+     "season": 2016,
+     "cost": 32.0,
+     "back": 60.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Paulo Dybala",
+     "season": 2015,
+     "cost": 41.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Gonzalo Higuaín",
+     "season": 2016,
+     "cost": 90.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Marko Pjaca",
+     "season": 2016,
+     "cost": 29.4,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Juventus",
+    "Inter"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 0.012
+  },
+  {
+   "name": "Daniele Pradè",
+   "signings": 48,
+   "score": 0.466,
+   "est": 0.479,
+   "lo": 0.418,
+   "hi": 0.54,
+   "above_avg": 0.25,
+   "luck_lo": 0.423,
+   "luck_hi": 0.58,
+   "p": 0.405,
+   "beats_stretches": 0.236,
+   "p_stretches": 0.472,
+   "play": 0.389,
+   "play_est": 0.423,
+   "play_lo": 0.354,
+   "play_hi": 0.491,
+   "play_p": 0.009,
+   "play_n": 46,
+   "spent_m": 390,
+   "back_m": 319,
+   "similar_m": 400,
+   "paid": {
+    "pct": -3.3,
+    "lo": -20.3,
+    "hi": 17.4,
+    "n": 30
+   },
+   "best": [
+    {
+     "player": "Nikola Kalinic",
+     "season": 2015,
+     "cost": 5.5,
+     "back": 22.5,
+     "status": "sold"
+    },
+    {
+     "player": "Moise Kean",
+     "season": 2024,
+     "cost": 14.5,
+     "back": 32.0,
+     "status": "still there"
+    },
+    {
+     "player": "Igor Julio",
+     "season": 2021,
+     "cost": 7.7,
+     "back": 16.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Lucas Beltrán",
+     "season": 2023,
+     "cost": 19.7,
+     "back": 8.0,
+     "status": "still there"
+    },
+    {
+     "player": "Christian Kouamé",
+     "season": 2020,
+     "cost": 15.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Jonathan Ikoné",
+     "season": 2021,
+     "cost": 15.4,
+     "back": 2.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Fiorentina"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 0.324
+  },
+  {
+   "name": "Hugo Viana",
+   "signings": 39,
+   "score": 0.459,
+   "est": 0.477,
+   "lo": 0.412,
+   "hi": 0.542,
+   "above_avg": 0.25,
+   "luck_lo": 0.41,
+   "luck_hi": 0.588,
+   "p": 0.3505,
+   "beats_stretches": 0.246,
+   "p_stretches": 0.493,
+   "play": 0.512,
+   "play_est": 0.508,
+   "play_lo": 0.434,
+   "play_hi": 0.581,
+   "play_p": 0.8125,
+   "play_n": 37,
+   "spent_m": 318,
+   "back_m": 485,
+   "similar_m": 433,
+   "paid": {
+    "pct": 44.2,
+    "lo": 7.2,
+    "hi": 93.8,
+    "n": 27
+   },
+   "best": [
+    {
+     "player": "Viktor Gyökeres",
+     "season": 2023,
+     "cost": 24.0,
+     "back": 66.9,
+     "status": "sold"
+    },
+    {
+     "player": "Morten Hjulmand",
+     "season": 2023,
+     "cost": 19.5,
+     "back": 45.0,
+     "status": "still there"
+    },
+    {
+     "player": "Pedro Porro",
+     "season": 2022,
+     "cost": 8.8,
+     "back": 40.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jeremiah St. Juste",
+     "season": 2022,
+     "cost": 10.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Rúben Vinagre",
+     "season": 2022,
+     "cost": 10.0,
+     "back": 2.3,
+     "status": "sold"
+    },
+    {
+     "player": "Conrad Harder",
+     "season": 2024,
+     "cost": 19.0,
+     "back": 24.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Sporting"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Tiago Pinto",
+   "signings": 10,
+   "score": 0.389,
+   "est": 0.475,
+   "lo": 0.389,
+   "hi": 0.561,
+   "above_avg": 0.28,
+   "luck_lo": 0.323,
+   "luck_hi": 0.678,
+   "p": 0.24,
+   "beats_stretches": 0.12,
+   "p_stretches": 0.2395,
+   "play": 0.55,
+   "play_est": 0.516,
+   "play_lo": 0.415,
+   "play_hi": 0.618,
+   "play_p": 0.6,
+   "play_n": 10,
+   "spent_m": 155,
+   "back_m": 86,
+   "similar_m": 152,
+   "paid": {
+    "pct": 8.9,
+    "lo": -30.9,
+    "hi": 71.6,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Roger Ibañez",
+     "season": 2021,
+     "cost": 11.8,
+     "back": 28.5,
+     "status": "sold"
+    },
+    {
+     "player": "Zeki Çelik",
+     "season": 2022,
+     "cost": 7.4,
+     "back": 14.0,
+     "status": "still there"
+    },
+    {
+     "player": "Leandro Paredes",
+     "season": 2023,
+     "cost": 5.7,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Marash Kumbulla",
+     "season": 2021,
+     "cost": 26.5,
+     "back": 3.0,
+     "status": "still there"
+    },
+    {
+     "player": "Tammy Abraham",
+     "season": 2021,
+     "cost": 41.0,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Eldor Shomurodov",
+     "season": 2021,
+     "cost": 19.8,
+     "back": 2.8,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Roma"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Ed Woodward",
+   "signings": 32,
+   "score": 0.451,
+   "est": 0.475,
+   "lo": 0.406,
+   "hi": 0.545,
+   "above_avg": 0.24,
+   "luck_lo": 0.406,
+   "luck_hi": 0.6,
+   "p": 0.322,
+   "beats_stretches": 0.197,
+   "p_stretches": 0.394,
+   "play": 0.533,
+   "play_est": 0.52,
+   "play_lo": 0.442,
+   "play_hi": 0.597,
+   "play_p": 0.5065,
+   "play_n": 32,
+   "spent_m": 1325,
+   "back_m": 430,
+   "similar_m": 618,
+   "paid": {
+    "pct": 17.4,
+    "lo": -0.9,
+    "hi": 39.0,
+    "n": 28
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2017,
+     "cost": 84.7,
+     "back": 74.0,
+     "status": "sold"
+    },
+    {
+     "player": "Ángel Di María",
+     "season": 2014,
+     "cost": 75.0,
+     "back": 63.0,
+     "status": "sold"
+    },
+    {
+     "player": "Henrikh Mkhitaryan",
+     "season": 2016,
+     "cost": 42.0,
+     "back": 34.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jadon Sancho",
+     "season": 2021,
+     "cost": 85.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Anthony Martial",
+     "season": 2015,
+     "cost": 60.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Paul Pogba",
+     "season": 2016,
+     "cost": 105.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "clubs": [
+    "Manchester United"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Jörg Schmadtke",
+   "signings": 47,
+   "score": 0.45,
+   "est": 0.471,
+   "lo": 0.408,
+   "hi": 0.533,
+   "above_avg": 0.18,
+   "luck_lo": 0.42,
+   "luck_hi": 0.583,
+   "p": 0.2375,
+   "beats_stretches": 0.141,
+   "p_stretches": 0.2825,
+   "play": 0.561,
+   "play_est": 0.543,
+   "play_lo": 0.475,
+   "play_hi": 0.611,
+   "play_p": 0.138,
+   "play_n": 47,
+   "spent_m": 273,
+   "back_m": 236,
+   "similar_m": 307,
+   "paid": {
+    "pct": 7.2,
+    "lo": -19.5,
+    "hi": 42.7,
+    "n": 24
+   },
+   "best": [
+    {
+     "player": "Anthony Modeste",
+     "season": 2015,
+     "cost": 4.5,
+     "back": 29.0,
+     "status": "sold"
+    },
+    {
+     "player": "Micky van de Ven",
+     "season": 2021,
+     "cost": 8.5,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wout Weghorst",
+     "season": 2018,
+     "cost": 10.5,
+     "back": 17.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jonas Wind",
+     "season": 2021,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Sebastiaan Bornauw",
+     "season": 2021,
+     "cost": 14.1,
+     "back": 6.0,
+     "status": "sold"
+    },
+    {
+     "player": "Aster Vranckx",
+     "season": 2021,
+     "cost": 8.0,
+     "back": 5.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Köln",
+    "Wolfsburg"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Fabio Paratici",
+   "signings": 19,
+   "score": 0.402,
+   "est": 0.464,
+   "lo": 0.386,
+   "hi": 0.541,
+   "above_avg": 0.18,
+   "luck_lo": 0.377,
+   "luck_hi": 0.629,
+   "p": 0.126,
+   "beats_stretches": 0.08,
+   "p_stretches": 0.16,
+   "play": 0.36,
+   "play_est": 0.434,
+   "play_lo": 0.344,
+   "play_hi": 0.524,
+   "play_p": 0.032,
+   "play_n": 19,
+   "spent_m": 620,
+   "back_m": 370,
+   "similar_m": 593,
+   "paid": {
+    "pct": 41.3,
+    "lo": 3.6,
+    "hi": 92.7,
+    "n": 17
+   },
+   "best": [
+    {
+     "player": "Pape Matar Sarr",
+     "season": 2021,
+     "cost": 16.9,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Djed Spence",
+     "season": 2022,
+     "cost": 14.7,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Rodrigo Bentancur",
+     "season": 2021,
+     "cost": 19.0,
+     "back": 20.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Arthur Melo",
+     "season": 2020,
+     "cost": 80.6,
+     "back": 4.0,
+     "status": "still there"
+    },
+    {
+     "player": "Luca Pellegrini",
+     "season": 2019,
+     "cost": 22.8,
+     "back": 4.0,
+     "status": "sold"
+    },
+    {
+     "player": "Bryan Gil",
+     "season": 2021,
+     "cost": 25.0,
+     "back": 6.0,
+     "status": "sold"
+    }
+   ],
+   "clubs": [
+    "Juventus",
+    "Tottenham"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  },
+  {
+   "name": "Víctor Orta",
+   "signings": 21,
+   "score": 0.374,
+   "est": 0.452,
+   "lo": 0.375,
+   "hi": 0.529,
+   "above_avg": 0.11,
+   "luck_lo": 0.377,
+   "luck_hi": 0.626,
+   "p": 0.0455,
+   "beats_stretches": 0.042,
+   "p_stretches": 0.083,
+   "play": 0.428,
+   "play_est": 0.464,
+   "play_lo": 0.377,
+   "play_hi": 0.552,
+   "play_p": 0.28,
+   "play_n": 21,
+   "spent_m": 350,
+   "back_m": 240,
+   "similar_m": 316,
+   "paid": {
+    "pct": -3.8,
+    "lo": -19.7,
+    "hi": 15.3,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Raphinha",
+     "season": 2020,
+     "cost": 18.6,
+     "back": 58.0,
+     "status": "sold"
+    },
+    {
+     "player": "Tyler Adams",
+     "season": 2022,
+     "cost": 17.0,
+     "back": 26.9,
+     "status": "sold"
+    },
+    {
+     "player": "Wilfried Gnonto",
+     "season": 2022,
+     "cost": 4.5,
+     "back": 16.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Brenden Aaronson",
+     "season": 2022,
+     "cost": 32.8,
+     "back": 22.0,
+     "status": "still there"
+    },
+    {
+     "player": "Jean-Kévin Augustin",
+     "season": 2020,
+     "cost": 21.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Daniel James",
+     "season": 2021,
+     "cost": 29.1,
+     "back": 10.0,
+     "status": "still there"
+    }
+   ],
+   "clubs": [
+    "Leeds"
+   ],
+   "p_holm": 1.0,
+   "p_stretches_holm": 1.0,
+   "play_p_holm": 1.0
+  }
+ ],
+ "spells": [
+  {
+   "name": "Monchi",
+   "signings": 30,
+   "score": 0.66,
+   "est": 0.577,
+   "lo": 0.507,
+   "hi": 0.648,
+   "above_avg": 0.98,
+   "luck_lo": 0.401,
+   "luck_hi": 0.599,
+   "p": 0.0025,
+   "beats_stretches": 0.996,
+   "p_stretches": 0.0075,
+   "play": 0.666,
+   "play_est": 0.599,
+   "play_lo": 0.521,
+   "play_hi": 0.678,
+   "play_p": 0.002,
+   "play_n": 30,
+   "spent_m": 167,
+   "back_m": 352,
+   "similar_m": 144,
+   "paid": {
+    "pct": 24.8,
+    "lo": -1.4,
+    "hi": 57.8,
+    "n": 22
+   },
+   "best": [
+    {
+     "player": "Wissam Ben Yedder",
+     "season": 2016,
+     "cost": 9.5,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Vitolo",
+     "season": 2013,
+     "cost": 3.2,
+     "back": 35.6,
+     "status": "sold"
+    },
+    {
+     "player": "Clément Lenglet",
+     "season": 2016,
+     "cost": 5.4,
+     "back": 35.9,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Franco Vázquez",
+     "season": 2016,
+     "cost": 16.8,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Ganso",
+     "season": 2016,
+     "cost": 9.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Giorgi Aburjania",
+     "season": 2016,
+     "cost": 1.8,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Sevilla",
+   "from": 2000,
+   "to": 2017
+  },
+  {
+   "name": "Monchi",
+   "signings": 21,
+   "score": 0.498,
+   "est": 0.499,
+   "lo": 0.425,
+   "hi": 0.574,
+   "above_avg": 0.49,
+   "luck_lo": 0.388,
+   "luck_hi": 0.615,
+   "p": 0.9765,
+   "beats_stretches": 0.49,
+   "p_stretches": 0.9805,
+   "play": 0.395,
+   "play_est": 0.449,
+   "play_lo": 0.361,
+   "play_hi": 0.537,
+   "play_p": 0.1065,
+   "play_n": 21,
+   "spent_m": 247,
+   "back_m": 103,
+   "similar_m": 141,
+   "paid": {
+    "pct": 27.3,
+    "lo": -7.8,
+    "hi": 75.6,
+    "n": 18
+   },
+   "best": [
+    {
+     "player": "Nicolò Zaniolo",
+     "season": 2018,
+     "cost": 6.8,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Grégoire Defrel",
+     "season": 2018,
+     "cost": 15.0,
+     "back": 11.0,
+     "status": "sold"
+    },
+    {
+     "player": "Patrik Schick",
+     "season": 2018,
+     "cost": 42.0,
+     "back": 26.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Rick Karsdorp",
+     "season": 2017,
+     "cost": 16.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Justin Kluivert",
+     "season": 2018,
+     "cost": 17.2,
+     "back": 10.8,
+     "status": "sold"
+    },
+    {
+     "player": "Ante Coric",
+     "season": 2018,
+     "cost": 6.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Roma",
+   "from": 2017,
+   "to": 2019
+  },
+  {
+   "name": "Monchi",
+   "signings": 29,
+   "score": 0.467,
+   "est": 0.484,
+   "lo": 0.414,
+   "hi": 0.554,
+   "above_avg": 0.33,
+   "luck_lo": 0.4,
+   "luck_hi": 0.598,
+   "p": 0.5165,
+   "beats_stretches": 0.298,
+   "p_stretches": 0.596,
+   "play": 0.52,
+   "play_est": 0.511,
+   "play_lo": 0.431,
+   "play_hi": 0.592,
+   "play_p": 0.7045,
+   "play_n": 29,
+   "spent_m": 334,
+   "back_m": 186,
+   "similar_m": 228,
+   "paid": {
+    "pct": 15.0,
+    "lo": -5.5,
+    "hi": 39.9,
+    "n": 24
+   },
+   "best": [
+    {
+     "player": "Diego Carlos",
+     "season": 2019,
+     "cost": 15.0,
+     "back": 31.0,
+     "status": "sold"
+    },
+    {
+     "player": "Yassine Bounou",
+     "season": 2020,
+     "cost": 4.0,
+     "back": 21.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jules Koundé",
+     "season": 2019,
+     "cost": 35.0,
+     "back": 50.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Tanguy Nianzou",
+     "season": 2022,
+     "cost": 16.0,
+     "back": 1.2,
+     "status": "still there"
+    },
+    {
+     "player": "Óscar Rodríguez",
+     "season": 2020,
+     "cost": 13.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Rony Lopes",
+     "season": 2019,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Sevilla",
+   "from": 2019,
+   "to": 2023
+  },
+  {
+   "name": "Monchi",
+   "signings": 15,
+   "score": 0.601,
+   "est": 0.531,
+   "lo": 0.45,
+   "hi": 0.613,
+   "above_avg": 0.78,
+   "luck_lo": 0.354,
+   "luck_hi": 0.646,
+   "p": 0.164,
+   "beats_stretches": 0.885,
+   "p_stretches": 0.23,
+   "play": 0.298,
+   "play_est": 0.424,
+   "play_lo": 0.326,
+   "play_hi": 0.521,
+   "play_p": 0.017,
+   "play_n": 13,
+   "spent_m": 315,
+   "back_m": 354,
+   "similar_m": 311,
+   "paid": {
+    "pct": -15.6,
+    "lo": -24.6,
+    "hi": -5.6,
+    "n": 9
+   },
+   "best": [
+    {
+     "player": "Morgan Rogers",
+     "season": 2023,
+     "cost": 9.4,
+     "back": 90.0,
+     "status": "still there"
+    },
+    {
+     "player": "Moussa Diaby",
+     "season": 2023,
+     "cost": 55.0,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Donyell Malen",
+     "season": 2024,
+     "cost": 25.0,
+     "back": 25.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ian Maatsen",
+     "season": 2024,
+     "cost": 44.5,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Amadou Onana",
+     "season": 2024,
+     "cost": 59.4,
+     "back": 45.0,
+     "status": "still there"
+    },
+    {
+     "player": "Samuel Iling-Junior",
+     "season": 2024,
+     "cost": 14.0,
+     "back": 6.5,
+     "status": "still there"
+    }
+   ],
+   "club": "Aston Villa",
+   "from": 2023,
+   "to": 2025
+  },
+  {
+   "name": "Michael Edwards",
+   "signings": 16,
+   "score": 0.51,
+   "est": 0.503,
+   "lo": 0.424,
+   "hi": 0.582,
+   "above_avg": 0.53,
+   "luck_lo": 0.375,
+   "luck_hi": 0.637,
+   "p": 0.887,
+   "beats_stretches": 0.536,
+   "p_stretches": 0.9275,
+   "play": 0.504,
+   "play_est": 0.502,
+   "play_lo": 0.409,
+   "play_hi": 0.594,
+   "play_p": 0.9445,
+   "play_n": 16,
+   "spent_m": 503,
+   "back_m": 200,
+   "similar_m": 211,
+   "paid": {
+    "pct": -9.3,
+    "lo": -31.4,
+    "hi": 19.9,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Luis Díaz",
+     "season": 2021,
+     "cost": 49.0,
+     "back": 70.0,
+     "status": "sold"
+    },
+    {
+     "player": "Fabinho",
+     "season": 2018,
+     "cost": 45.0,
+     "back": 46.7,
+     "status": "sold"
+    },
+    {
+     "player": "Sepp van den Berg",
+     "season": 2019,
+     "cost": 1.9,
+     "back": 23.6,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ibrahima Konaté",
+     "season": 2021,
+     "cost": 40.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Naby Keïta",
+     "season": 2018,
+     "cost": 60.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Mohamed Salah",
+     "season": 2017,
+     "cost": 42.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Liverpool",
+   "from": 2016,
+   "to": 2022
+  },
+  {
+   "name": "Luís Campos",
+   "signings": 27,
+   "score": 0.505,
+   "est": 0.502,
+   "lo": 0.43,
+   "hi": 0.575,
+   "above_avg": 0.53,
+   "luck_lo": 0.39,
+   "luck_hi": 0.609,
+   "p": 0.929,
+   "beats_stretches": 0.519,
+   "p_stretches": 0.962,
+   "play": 0.428,
+   "play_est": 0.46,
+   "play_lo": 0.378,
+   "play_hi": 0.542,
+   "play_p": 0.202,
+   "play_n": 27,
+   "spent_m": 299,
+   "back_m": 484,
+   "similar_m": 351,
+   "paid": {
+    "pct": 97.7,
+    "lo": 42.7,
+    "hi": 173.9,
+    "n": 17
+   },
+   "best": [
+    {
+     "player": "Thomas Lemar",
+     "season": 2015,
+     "cost": 4.0,
+     "back": 72.0,
+     "status": "sold"
+    },
+    {
+     "player": "Anthony Martial",
+     "season": 2013,
+     "cost": 5.0,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "James Rodríguez",
+     "season": 2013,
+     "cost": 45.0,
+     "back": 75.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Adama Traoré",
+     "season": 2015,
+     "cost": 14.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Lacina Traore",
+     "season": 2013,
+     "cost": 10.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Radamel Falcao",
+     "season": 2013,
+     "cost": 43.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Monaco",
+   "from": 2013,
+   "to": 2016
+  },
+  {
+   "name": "Luís Campos",
+   "signings": 31,
+   "score": 0.602,
+   "est": 0.551,
+   "lo": 0.482,
+   "hi": 0.62,
+   "above_avg": 0.93,
+   "luck_lo": 0.404,
+   "luck_hi": 0.597,
+   "p": 0.0395,
+   "beats_stretches": 0.948,
+   "p_stretches": 0.105,
+   "play": 0.512,
+   "play_est": 0.507,
+   "play_lo": 0.429,
+   "play_hi": 0.586,
+   "play_p": 0.7915,
+   "play_n": 31,
+   "spent_m": 261,
+   "back_m": 413,
+   "similar_m": 283,
+   "paid": {
+    "pct": 53.8,
+    "lo": 6.3,
+    "hi": 122.6,
+    "n": 16
+   },
+   "best": [
+    {
+     "player": "Nicolas Pépé",
+     "season": 2017,
+     "cost": 18.0,
+     "back": 80.0,
+     "status": "sold"
+    },
+    {
+     "player": "Victor Osimhen",
+     "season": 2019,
+     "cost": 22.4,
+     "back": 78.9,
+     "status": "sold"
+    },
+    {
+     "player": "Sven Botman",
+     "season": 2020,
+     "cost": 8.0,
+     "back": 37.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jonathan David",
+     "season": 2020,
+     "cost": 27.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Yusuf Yazıcı",
+     "season": 2019,
+     "cost": 18.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Xeka",
+     "season": 2017,
+     "cost": 5.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Lille",
+   "from": 2017,
+   "to": 2020
+  },
+  {
+   "name": "Luís Campos",
+   "signings": 22,
+   "score": 0.601,
+   "est": 0.541,
+   "lo": 0.465,
+   "hi": 0.616,
+   "above_avg": 0.85,
+   "luck_lo": 0.379,
+   "luck_hi": 0.619,
+   "p": 0.1045,
+   "beats_stretches": 0.935,
+   "p_stretches": 0.1305,
+   "play": 0.468,
+   "play_est": 0.484,
+   "play_lo": 0.396,
+   "play_hi": 0.572,
+   "play_p": 0.6055,
+   "play_n": 20,
+   "spent_m": 857,
+   "back_m": 1206,
+   "similar_m": 914,
+   "paid": {
+    "pct": 9.8,
+    "lo": -19.2,
+    "hi": 49.2,
+    "n": 20
+   },
+   "best": [
+    {
+     "player": "Vitinha",
+     "season": 2022,
+     "cost": 41.5,
+     "back": 140.0,
+     "status": "still there"
+    },
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2023,
+     "cost": 50.0,
+     "back": 100.0,
+     "status": "still there"
+    },
+    {
+     "player": "Khvicha Kvaratskhelia",
+     "season": 2024,
+     "cost": 80.0,
+     "back": 140.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Randal Kolo Muani",
+     "season": 2023,
+     "cost": 95.0,
+     "back": 20.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gonçalo Ramos",
+     "season": 2023,
+     "cost": 65.0,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gabriel Moscardo",
+     "season": 2023,
+     "cost": 20.0,
+     "back": 7.0,
+     "status": "still there"
+    }
+   ],
+   "club": "PSG",
+   "from": 2022,
+   "to": null
+  },
+  {
+   "name": "Michael Zorc",
+   "signings": 45,
+   "score": 0.554,
+   "est": 0.532,
+   "lo": 0.47,
+   "hi": 0.594,
+   "above_avg": 0.84,
+   "luck_lo": 0.419,
+   "luck_hi": 0.58,
+   "p": 0.1895,
+   "beats_stretches": 0.834,
+   "p_stretches": 0.332,
+   "play": 0.538,
+   "play_est": 0.526,
+   "play_lo": 0.457,
+   "play_hi": 0.596,
+   "play_p": 0.379,
+   "play_n": 45,
+   "spent_m": 725,
+   "back_m": 886,
+   "similar_m": 609,
+   "paid": {
+    "pct": 44.9,
+    "lo": 23.2,
+    "hi": 70.5,
+    "n": 33
+   },
+   "best": [
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2016,
+     "cost": 35.0,
+     "back": 148.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jude Bellingham",
+     "season": 2020,
+     "cost": 30.1,
+     "back": 127.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jadon Sancho",
+     "season": 2017,
+     "cost": 20.6,
+     "back": 85.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Julian Brandt",
+     "season": 2019,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Raphaël Guerreiro",
+     "season": 2016,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Mario Götze",
+     "season": 2016,
+     "cost": 22.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Dortmund",
+   "from": 2005,
+   "to": 2022
+  },
+  {
+   "name": "Sebastian Kehl",
+   "signings": 15,
+   "score": 0.576,
+   "est": 0.524,
+   "lo": 0.444,
+   "hi": 0.605,
+   "above_avg": 0.72,
+   "luck_lo": 0.355,
+   "luck_hi": 0.642,
+   "p": 0.295,
+   "beats_stretches": 0.799,
+   "p_stretches": 0.4025,
+   "play": 0.659,
+   "play_est": 0.563,
+   "play_lo": 0.468,
+   "play_hi": 0.659,
+   "play_p": 0.0355,
+   "play_n": 14,
+   "spent_m": 252,
+   "back_m": 309,
+   "similar_m": 237,
+   "paid": {
+    "pct": 46.1,
+    "lo": 8.8,
+    "hi": 96.1,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Nico Schlotterbeck",
+     "season": 2022,
+     "cost": 20.0,
+     "back": 55.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julian Ryerson",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 25.0,
+     "status": "still there"
+    },
+    {
+     "player": "Serhou Guirassy",
+     "season": 2024,
+     "cost": 18.0,
+     "back": 32.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Sébastien Haller",
+     "season": 2022,
+     "cost": 31.0,
+     "back": 1.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julien Duranville",
+     "season": 2022,
+     "cost": 8.5,
+     "back": 6.0,
+     "status": "still there"
+    },
+    {
+     "player": "Salih Özcan",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Dortmund",
+   "from": 2022,
+   "to": 2026
+  },
+  {
+   "name": "Hasan Salihamidžić",
+   "signings": 16,
+   "score": 0.624,
+   "est": 0.541,
+   "lo": 0.461,
+   "hi": 0.621,
+   "above_avg": 0.84,
+   "luck_lo": 0.362,
+   "luck_hi": 0.637,
+   "p": 0.0825,
+   "beats_stretches": 0.93,
+   "p_stretches": 0.139,
+   "play": 0.43,
+   "play_est": 0.47,
+   "play_lo": 0.377,
+   "play_hi": 0.562,
+   "play_p": 0.3565,
+   "play_n": 16,
+   "spent_m": 423,
+   "back_m": 383,
+   "similar_m": 316,
+   "paid": {
+    "pct": 32.1,
+    "lo": -5.8,
+    "hi": 85.2,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Alphonso Davies",
+     "season": 2018,
+     "cost": 14.0,
+     "back": 40.0,
+     "status": "still there"
+    },
+    {
+     "player": "Dayot Upamecano",
+     "season": 2021,
+     "cost": 42.5,
+     "back": 70.0,
+     "status": "still there"
+    },
+    {
+     "player": "Sadio Mané",
+     "season": 2022,
+     "cost": 32.0,
+     "back": 30.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Leroy Sané",
+     "season": 2020,
+     "cost": 49.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Matthijs de Ligt",
+     "season": 2022,
+     "cost": 67.0,
+     "back": 45.0,
+     "status": "sold"
+    },
+    {
+     "player": "Michaël Cuisance",
+     "season": 2019,
+     "cost": 8.0,
+     "back": 2.3,
+     "status": "sold"
+    }
+   ],
+   "club": "Bayern Munich",
+   "from": 2017,
+   "to": 2023
+  },
+  {
+   "name": "Max Eberl",
+   "signings": 31,
+   "score": 0.467,
+   "est": 0.484,
+   "lo": 0.414,
+   "hi": 0.553,
+   "above_avg": 0.32,
+   "luck_lo": 0.403,
+   "luck_hi": 0.597,
+   "p": 0.5365,
+   "beats_stretches": 0.279,
+   "p_stretches": 0.5575,
+   "play": 0.603,
+   "play_est": 0.561,
+   "play_lo": 0.482,
+   "play_hi": 0.64,
+   "play_p": 0.0455,
+   "play_n": 31,
+   "spent_m": 234,
+   "back_m": 175,
+   "similar_m": 237,
+   "paid": {
+    "pct": 20.1,
+    "lo": -3.0,
+    "hi": 48.6,
+    "n": 22
+   },
+   "best": [
+    {
+     "player": "Thorgan Hazard",
+     "season": 2015,
+     "cost": 8.0,
+     "back": 25.5,
+     "status": "sold"
+    },
+    {
+     "player": "Jannik Vestergaard",
+     "season": 2016,
+     "cost": 12.5,
+     "back": 25.0,
+     "status": "sold"
+    },
+    {
+     "player": "Max Kruse",
+     "season": 2013,
+     "cost": 2.5,
+     "back": 12.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Josip Drmic",
+     "season": 2015,
+     "cost": 10.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Matthias Ginter",
+     "season": 2017,
+     "cost": 17.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Hannes Wolf",
+     "season": 2021,
+     "cost": 9.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Mönchengladbach",
+   "from": 2008,
+   "to": 2022
+  },
+  {
+   "name": "Markus Krösche",
+   "signings": 10,
+   "score": 0.673,
+   "est": 0.54,
+   "lo": 0.455,
+   "hi": 0.626,
+   "above_avg": 0.82,
+   "luck_lo": 0.322,
+   "luck_hi": 0.678,
+   "p": 0.0515,
+   "beats_stretches": 0.95,
+   "p_stretches": 0.101,
+   "play": 0.335,
+   "play_est": 0.447,
+   "play_lo": 0.345,
+   "play_hi": 0.549,
+   "play_p": 0.0675,
+   "play_n": 10,
+   "spent_m": 163,
+   "back_m": 251,
+   "similar_m": 154,
+   "paid": null,
+   "best": [
+    {
+     "player": "Christopher Nkunku",
+     "season": 2019,
+     "cost": 19.5,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Dominik Szoboszlai",
+     "season": 2020,
+     "cost": 36.0,
+     "back": 70.0,
+     "status": "sold"
+    },
+    {
+     "player": "Dani Olmo",
+     "season": 2019,
+     "cost": 34.2,
+     "back": 61.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Hannes Wolf",
+     "season": 2019,
+     "cost": 12.0,
+     "back": 9.5,
+     "status": "sold"
+    },
+    {
+     "player": "Luan Cândido",
+     "season": 2019,
+     "cost": 8.0,
+     "back": 1.5,
+     "status": "sold"
+    },
+    {
+     "player": "Ademola Lookman",
+     "season": 2019,
+     "cost": 18.0,
+     "back": 16.1,
+     "status": "sold"
+    }
+   ],
+   "club": "RB Leipzig",
+   "from": 2019,
+   "to": 2021
+  },
+  {
+   "name": "Markus Krösche",
+   "signings": 29,
+   "score": 0.648,
+   "est": 0.57,
+   "lo": 0.499,
+   "hi": 0.641,
+   "above_avg": 0.97,
+   "luck_lo": 0.398,
+   "luck_hi": 0.604,
+   "p": 0.0055,
+   "beats_stretches": 0.992,
+   "p_stretches": 0.0165,
+   "play": 0.513,
+   "play_est": 0.507,
+   "play_lo": 0.423,
+   "play_hi": 0.591,
+   "play_p": 0.8025,
+   "play_n": 25,
+   "spent_m": 212,
+   "back_m": 463,
+   "similar_m": 295,
+   "paid": {
+    "pct": -13.9,
+    "lo": -28.4,
+    "hi": 3.6,
+    "n": 15
+   },
+   "best": [
+    {
+     "player": "Hugo Ekitiké",
+     "season": 2024,
+     "cost": 31.5,
+     "back": 95.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nathaniel Brown",
+     "season": 2023,
+     "cost": 5.5,
+     "back": 40.0,
+     "status": "still there"
+    },
+    {
+     "player": "Can Uzun",
+     "season": 2024,
+     "cost": 11.0,
+     "back": 45.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Krisztián Lisztes",
+     "season": 2024,
+     "cost": 6.0,
+     "back": 1.7,
+     "status": "still there"
+    },
+    {
+     "player": "Elye Wahi",
+     "season": 2024,
+     "cost": 26.0,
+     "back": 18.0,
+     "status": "still there"
+    },
+    {
+     "player": "Niels Nkounkou",
+     "season": 2023,
+     "cost": 7.5,
+     "back": 2.6,
+     "status": "still there"
+    }
+   ],
+   "club": "Frankfurt",
+   "from": 2021,
+   "to": 2026
+  },
+  {
+   "name": "Fredi Bobic",
+   "signings": 30,
+   "score": 0.592,
+   "est": 0.545,
+   "lo": 0.475,
+   "hi": 0.615,
+   "above_avg": 0.9,
+   "luck_lo": 0.402,
+   "luck_hi": 0.6,
+   "p": 0.0705,
+   "beats_stretches": 0.923,
+   "p_stretches": 0.154,
+   "play": 0.584,
+   "play_est": 0.55,
+   "play_lo": 0.472,
+   "play_hi": 0.629,
+   "play_p": 0.096,
+   "play_n": 30,
+   "spent_m": 145,
+   "back_m": 219,
+   "similar_m": 124,
+   "paid": {
+    "pct": -35.9,
+    "lo": -56.3,
+    "hi": -6.1,
+    "n": 21
+   },
+   "best": [
+    {
+     "player": "Luka Jović",
+     "season": 2019,
+     "cost": 22.3,
+     "back": 63.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sébastien Haller",
+     "season": 2017,
+     "cost": 12.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "André Silva",
+     "season": 2020,
+     "cost": 3.0,
+     "back": 23.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jetro Willems",
+     "season": 2017,
+     "cost": 4.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Evan Ndicka",
+     "season": 2018,
+     "cost": 5.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Dejan Joveljić",
+     "season": 2019,
+     "cost": 4.0,
+     "back": 3.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Frankfurt",
+   "from": 2016,
+   "to": 2021
+  },
+  {
+   "name": "Fredi Bobic",
+   "signings": 12,
+   "score": 0.485,
+   "est": 0.496,
+   "lo": 0.413,
+   "hi": 0.579,
+   "above_avg": 0.46,
+   "luck_lo": 0.344,
+   "luck_hi": 0.654,
+   "p": 0.875,
+   "beats_stretches": 0.462,
+   "p_stretches": 0.9235,
+   "play": 0.415,
+   "play_est": 0.469,
+   "play_lo": 0.371,
+   "play_hi": 0.567,
+   "play_p": 0.301,
+   "play_n": 12,
+   "spent_m": 35,
+   "back_m": 27,
+   "similar_m": 46,
+   "paid": {
+    "pct": -20.8,
+    "lo": -54.7,
+    "hi": 38.3,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Marc Oliver Kempf",
+     "season": 2021,
+     "cost": 0.5,
+     "back": 2.5,
+     "status": "sold"
+    },
+    {
+     "player": "Dong-jun Lee",
+     "season": 2021,
+     "cost": 0.8,
+     "back": 0.7,
+     "status": "sold"
+    },
+    {
+     "player": "Jessic Ngankam",
+     "season": 2022,
+     "cost": 2.0,
+     "back": 4.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Myziane Maolida",
+     "season": 2021,
+     "cost": 4.0,
+     "back": 0.6,
+     "status": "sold"
+    },
+    {
+     "player": "Wilfried Kanga",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 1.7,
+     "status": "sold"
+    },
+    {
+     "player": "Marco Richter",
+     "season": 2021,
+     "cost": 7.1,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Hertha BSC",
+   "from": 2021,
+   "to": 2023
+  },
+  {
+   "name": "Simon Rolfes",
+   "signings": 29,
+   "score": 0.541,
+   "est": 0.519,
+   "lo": 0.448,
+   "hi": 0.591,
+   "above_avg": 0.7,
+   "luck_lo": 0.398,
+   "luck_hi": 0.603,
+   "p": 0.4505,
+   "beats_stretches": 0.713,
+   "p_stretches": 0.5735,
+   "play": 0.607,
+   "play_est": 0.562,
+   "play_lo": 0.482,
+   "play_hi": 0.642,
+   "play_p": 0.0525,
+   "play_n": 29,
+   "spent_m": 349,
+   "back_m": 404,
+   "similar_m": 345,
+   "paid": {
+    "pct": 14.3,
+    "lo": -12.8,
+    "hi": 49.9,
+    "n": 16
+   },
+   "best": [
+    {
+     "player": "Piero Hincapié",
+     "season": 2021,
+     "cost": 6.3,
+     "back": 52.0,
+     "status": "sold"
+    },
+    {
+     "player": "Moussa Diaby",
+     "season": 2019,
+     "cost": 15.0,
+     "back": 55.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jeremie Frimpong",
+     "season": 2020,
+     "cost": 11.0,
+     "back": 40.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Victor Boniface",
+     "season": 2023,
+     "cost": 22.6,
+     "back": 5.0,
+     "status": "still there"
+    },
+    {
+     "player": "Nathan Tella",
+     "season": 2023,
+     "cost": 23.3,
+     "back": 15.0,
+     "status": "still there"
+    },
+    {
+     "player": "Odilon Kossounou",
+     "season": 2021,
+     "cost": 23.0,
+     "back": 19.3,
+     "status": "sold"
+    }
+   ],
+   "club": "Leverkusen",
+   "from": 2018,
+   "to": null
+  },
+  {
+   "name": "Jörg Schmadtke",
+   "signings": 17,
+   "score": 0.469,
+   "est": 0.489,
+   "lo": 0.41,
+   "hi": 0.568,
+   "above_avg": 0.39,
+   "luck_lo": 0.369,
+   "luck_hi": 0.635,
+   "p": 0.647,
+   "beats_stretches": 0.337,
+   "p_stretches": 0.673,
+   "play": 0.55,
+   "play_est": 0.522,
+   "play_lo": 0.431,
+   "play_hi": 0.614,
+   "play_p": 0.4615,
+   "play_n": 17,
+   "spent_m": 64,
+   "back_m": 71,
+   "similar_m": 80,
+   "paid": {
+    "pct": 9.2,
+    "lo": -29.7,
+    "hi": 69.6,
+    "n": 9
+   },
+   "best": [
+    {
+     "player": "Anthony Modeste",
+     "season": 2015,
+     "cost": 4.5,
+     "back": 29.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jhon Córdoba",
+     "season": 2017,
+     "cost": 17.0,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Yuya Osako",
+     "season": 2014,
+     "cost": 1.6,
+     "back": 4.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jannes Horn",
+     "season": 2017,
+     "cost": 7.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Jorge Meré",
+     "season": 2017,
+     "cost": 7.0,
+     "back": 0.9,
+     "status": "sold"
+    },
+    {
+     "player": "João Queirós",
+     "season": 2017,
+     "cost": 3.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Köln",
+   "from": 2013,
+   "to": 2017
+  },
+  {
+   "name": "Jörg Schmadtke",
+   "signings": 30,
+   "score": 0.439,
+   "est": 0.471,
+   "lo": 0.4,
+   "hi": 0.542,
+   "above_avg": 0.21,
+   "luck_lo": 0.399,
+   "luck_hi": 0.601,
+   "p": 0.248,
+   "beats_stretches": 0.149,
+   "p_stretches": 0.298,
+   "play": 0.568,
+   "play_est": 0.54,
+   "play_lo": 0.461,
+   "play_hi": 0.619,
+   "play_p": 0.196,
+   "play_n": 30,
+   "spent_m": 209,
+   "back_m": 165,
+   "similar_m": 228,
+   "paid": {
+    "pct": 6.0,
+    "lo": -28.0,
+    "hi": 56.0,
+    "n": 15
+   },
+   "best": [
+    {
+     "player": "Micky van de Ven",
+     "season": 2021,
+     "cost": 8.5,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wout Weghorst",
+     "season": 2018,
+     "cost": 10.5,
+     "back": 17.5,
+     "status": "sold"
+    },
+    {
+     "player": "Dzenan Pejcinovic",
+     "season": 2022,
+     "cost": 1.2,
+     "back": 15.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jonas Wind",
+     "season": 2021,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Sebastiaan Bornauw",
+     "season": 2021,
+     "cost": 14.1,
+     "back": 6.0,
+     "status": "sold"
+    },
+    {
+     "player": "Aster Vranckx",
+     "season": 2021,
+     "cost": 8.0,
+     "back": 5.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Wolfsburg",
+   "from": 2018,
+   "to": 2023
+  },
+  {
+   "name": "Sven Mislintat",
+   "signings": 13,
+   "score": 0.652,
+   "est": 0.545,
+   "lo": 0.462,
+   "hi": 0.627,
+   "above_avg": 0.86,
+   "luck_lo": 0.347,
+   "luck_hi": 0.646,
+   "p": 0.043,
+   "beats_stretches": 0.962,
+   "p_stretches": 0.077,
+   "play": 0.648,
+   "play_est": 0.556,
+   "play_lo": 0.459,
+   "play_hi": 0.653,
+   "play_p": 0.074,
+   "play_n": 13,
+   "spent_m": 44,
+   "back_m": 144,
+   "similar_m": 54,
+   "paid": null,
+   "best": [
+    {
+     "player": "Enzo Millot",
+     "season": 2021,
+     "cost": 1.8,
+     "back": 30.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wataru Endo",
+     "season": 2020,
+     "cost": 1.7,
+     "back": 20.0,
+     "status": "sold"
+    },
+    {
+     "player": "Waldemar Anton",
+     "season": 2020,
+     "cost": 4.0,
+     "back": 22.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Wahid Faghir",
+     "season": 2021,
+     "cost": 3.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Juan José Perea",
+     "season": 2022,
+     "cost": 2.4,
+     "back": 0.7,
+     "status": "still there"
+    },
+    {
+     "player": "Florian Müller",
+     "season": 2021,
+     "cost": 5.0,
+     "back": 1.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Stuttgart",
+   "from": 2019,
+   "to": 2022
+  },
+  {
+   "name": "Giuseppe Marotta",
+   "signings": 59,
+   "score": 0.485,
+   "est": 0.49,
+   "lo": 0.433,
+   "hi": 0.548,
+   "above_avg": 0.37,
+   "luck_lo": 0.428,
+   "luck_hi": 0.572,
+   "p": 0.712,
+   "beats_stretches": 0.374,
+   "p_stretches": 0.748,
+   "play": 0.29,
+   "play_est": 0.344,
+   "play_lo": 0.281,
+   "play_hi": 0.407,
+   "play_p": 0.0003,
+   "play_n": 59,
+   "spent_m": 757,
+   "back_m": 429,
+   "similar_m": 505,
+   "paid": {
+    "pct": 45.2,
+    "lo": 8.0,
+    "hi": 95.2,
+    "n": 29
+   },
+   "best": [
+    {
+     "player": "João Cancelo",
+     "season": 2018,
+     "cost": 40.4,
+     "back": 65.0,
+     "status": "sold"
+    },
+    {
+     "player": "Miralem Pjanić",
+     "season": 2016,
+     "cost": 32.0,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Mattia Caldara",
+     "season": 2016,
+     "cost": 19.0,
+     "back": 37.7,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Paulo Dybala",
+     "season": 2015,
+     "cost": 41.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Gonzalo Higuaín",
+     "season": 2016,
+     "cost": 90.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Marko Pjaca",
+     "season": 2016,
+     "cost": 29.4,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Juventus",
+   "from": 2010,
+   "to": 2018
+  },
+  {
+   "name": "Giuseppe Marotta",
+   "signings": 33,
+   "score": 0.452,
+   "est": 0.475,
+   "lo": 0.407,
+   "hi": 0.544,
+   "above_avg": 0.24,
+   "luck_lo": 0.406,
+   "luck_hi": 0.596,
+   "p": 0.321,
+   "beats_stretches": 0.213,
+   "p_stretches": 0.426,
+   "play": 0.411,
+   "play_est": 0.445,
+   "play_lo": 0.368,
+   "play_hi": 0.521,
+   "play_p": 0.071,
+   "play_n": 33,
+   "spent_m": 548,
+   "back_m": 468,
+   "similar_m": 373,
+   "paid": {
+    "pct": 21.8,
+    "lo": 0.1,
+    "hi": 48.1,
+    "n": 27
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2019,
+     "cost": 74.0,
+     "back": 113.0,
+     "status": "sold"
+    },
+    {
+     "player": "Yann Bisseck",
+     "season": 2023,
+     "cost": 7.2,
+     "back": 50.0,
+     "status": "still there"
+    },
+    {
+     "player": "Achraf Hakimi",
+     "season": 2020,
+     "cost": 43.0,
+     "back": 68.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Zinho Vanheusden",
+     "season": 2021,
+     "cost": 16.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Joaquín Correa",
+     "season": 2022,
+     "cost": 27.3,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Benjamin Pavard",
+     "season": 2023,
+     "cost": 32.4,
+     "back": 12.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Inter",
+   "from": 2018,
+   "to": null
+  },
+  {
+   "name": "Piero Ausilio",
+   "signings": 71,
+   "score": 0.493,
+   "est": 0.495,
+   "lo": 0.441,
+   "hi": 0.549,
+   "above_avg": 0.43,
+   "luck_lo": 0.438,
+   "luck_hi": 0.563,
+   "p": 0.835,
+   "beats_stretches": 0.442,
+   "p_stretches": 0.883,
+   "play": 0.39,
+   "play_est": 0.415,
+   "play_lo": 0.356,
+   "play_hi": 0.475,
+   "play_p": 0.0005,
+   "play_n": 71,
+   "spent_m": 1080,
+   "back_m": 899,
+   "similar_m": 792,
+   "paid": {
+    "pct": 24.6,
+    "lo": 9.9,
+    "hi": 41.2,
+    "n": 55
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2019,
+     "cost": 74.0,
+     "back": 113.0,
+     "status": "sold"
+    },
+    {
+     "player": "Lautaro Martínez",
+     "season": 2018,
+     "cost": 25.0,
+     "back": 85.0,
+     "status": "still there"
+    },
+    {
+     "player": "Federico Dimarco",
+     "season": 2018,
+     "cost": 5.0,
+     "back": 50.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Zinho Vanheusden",
+     "season": 2021,
+     "cost": 16.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "João Mário",
+     "season": 2016,
+     "cost": 44.8,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Milan Škriniar",
+     "season": 2017,
+     "cost": 34.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Inter",
+   "from": 2010,
+   "to": 2026
+  },
+  {
+   "name": "Fabio Paratici",
+   "signings": 10,
+   "score": 0.316,
+   "est": 0.457,
+   "lo": 0.371,
+   "hi": 0.543,
+   "above_avg": 0.16,
+   "luck_lo": 0.329,
+   "luck_hi": 0.684,
+   "p": 0.0325,
+   "beats_stretches": 0.029,
+   "p_stretches": 0.0575,
+   "play": 0.296,
+   "play_est": 0.435,
+   "play_lo": 0.333,
+   "play_hi": 0.537,
+   "play_p": 0.022,
+   "play_n": 10,
+   "spent_m": 360,
+   "back_m": 168,
+   "similar_m": 334,
+   "paid": {
+    "pct": 106.0,
+    "lo": 36.3,
+    "hi": 211.5,
+    "n": 9
+   },
+   "best": [
+    {
+     "player": "Matthijs de Ligt",
+     "season": 2019,
+     "cost": 85.5,
+     "back": 67.0,
+     "status": "sold"
+    },
+    {
+     "player": "Merih Demiral",
+     "season": 2019,
+     "cost": 19.5,
+     "back": 21.0,
+     "status": "sold"
+    },
+    {
+     "player": "Rolando Mandragora",
+     "season": 2020,
+     "cost": 15.0,
+     "back": 8.2,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Arthur Melo",
+     "season": 2020,
+     "cost": 80.6,
+     "back": 4.0,
+     "status": "still there"
+    },
+    {
+     "player": "Luca Pellegrini",
+     "season": 2019,
+     "cost": 22.8,
+     "back": 4.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nicolò Rovella",
+     "season": 2020,
+     "cost": 26.0,
+     "back": 17.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Juventus",
+   "from": 2018,
+   "to": 2021
+  },
+  {
+   "name": "Fabio Paratici",
+   "signings": 9,
+   "score": 0.497,
+   "est": 0.499,
+   "lo": 0.413,
+   "hi": 0.586,
+   "above_avg": 0.49,
+   "luck_lo": 0.31,
+   "luck_hi": 0.685,
+   "p": 0.97,
+   "beats_stretches": 0.474,
+   "p_stretches": 0.9475,
+   "play": 0.431,
+   "play_est": 0.479,
+   "play_lo": 0.376,
+   "play_hi": 0.582,
+   "play_p": 0.5,
+   "play_n": 9,
+   "spent_m": 260,
+   "back_m": 202,
+   "similar_m": 259,
+   "paid": {
+    "pct": -7.5,
+    "lo": -27.8,
+    "hi": 18.5,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Pape Matar Sarr",
+     "season": 2021,
+     "cost": 16.9,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Djed Spence",
+     "season": 2022,
+     "cost": 14.7,
+     "back": 30.0,
+     "status": "still there"
+    },
+    {
+     "player": "Rodrigo Bentancur",
+     "season": 2021,
+     "cost": 19.0,
+     "back": 20.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Bryan Gil",
+     "season": 2021,
+     "cost": 25.0,
+     "back": 6.0,
+     "status": "sold"
+    },
+    {
+     "player": "Richarlison",
+     "season": 2022,
+     "cost": 58.0,
+     "back": 25.0,
+     "status": "still there"
+    },
+    {
+     "player": "Yves Bissouma",
+     "season": 2022,
+     "cost": 29.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Tottenham",
+   "from": 2021,
+   "to": 2023
+  },
+  {
+   "name": "Cristiano Giuntoli",
+   "signings": 44,
+   "score": 0.575,
+   "est": 0.545,
+   "lo": 0.483,
+   "hi": 0.607,
+   "above_avg": 0.92,
+   "luck_lo": 0.421,
+   "luck_hi": 0.581,
+   "p": 0.0725,
+   "beats_stretches": 0.907,
+   "p_stretches": 0.1855,
+   "play": 0.439,
+   "play_est": 0.459,
+   "play_lo": 0.389,
+   "play_hi": 0.529,
+   "play_p": 0.1535,
+   "play_n": 44,
+   "spent_m": 653,
+   "back_m": 536,
+   "similar_m": 439,
+   "paid": {
+    "pct": 23.3,
+    "lo": 7.8,
+    "hi": 41.0,
+    "n": 35
+   },
+   "best": [
+    {
+     "player": "Khvicha Kvaratskhelia",
+     "season": 2022,
+     "cost": 13.3,
+     "back": 80.0,
+     "status": "sold"
+    },
+    {
+     "player": "Min-jae Kim",
+     "season": 2022,
+     "cost": 19.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "Victor Osimhen",
+     "season": 2020,
+     "cost": 78.9,
+     "back": 75.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Piotr Zielinski",
+     "season": 2016,
+     "cost": 16.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Alex Meret",
+     "season": 2019,
+     "cost": 26.0,
+     "back": 8.0,
+     "status": "still there"
+    },
+    {
+     "player": "Adam Ounas",
+     "season": 2017,
+     "cost": 12.0,
+     "back": 2.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Napoli",
+   "from": 2015,
+   "to": 2023
+  },
+  {
+   "name": "Cristiano Giuntoli",
+   "signings": 12,
+   "score": 0.341,
+   "est": 0.459,
+   "lo": 0.374,
+   "hi": 0.543,
+   "above_avg": 0.17,
+   "luck_lo": 0.332,
+   "luck_hi": 0.661,
+   "p": 0.064,
+   "beats_stretches": 0.039,
+   "p_stretches": 0.0785,
+   "play": 0.384,
+   "play_est": 0.461,
+   "play_lo": 0.36,
+   "play_hi": 0.561,
+   "play_p": 0.182,
+   "play_n": 11,
+   "spent_m": 257,
+   "back_m": 159,
+   "similar_m": 257,
+   "paid": {
+    "pct": 58.7,
+    "lo": 2.7,
+    "hi": 145.2,
+    "n": 10
+   },
+   "best": [
+    {
+     "player": "Khéphren Thuram",
+     "season": 2024,
+     "cost": 20.6,
+     "back": 38.0,
+     "status": "still there"
+    },
+    {
+     "player": "Timothy Weah",
+     "season": 2023,
+     "cost": 12.5,
+     "back": 14.4,
+     "status": "sold"
+    },
+    {
+     "player": "Alberto Costa",
+     "season": 2024,
+     "cost": 13.8,
+     "back": 15.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Teun Koopmeiners",
+     "season": 2024,
+     "cost": 58.4,
+     "back": 14.0,
+     "status": "still there"
+    },
+    {
+     "player": "Douglas Luiz",
+     "season": 2024,
+     "cost": 51.5,
+     "back": 18.0,
+     "status": "still there"
+    },
+    {
+     "player": "Moise Kean",
+     "season": 2023,
+     "cost": 30.0,
+     "back": 14.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Juventus",
+   "from": 2023,
+   "to": 2025
+  },
+  {
+   "name": "Giovanni Sartori",
+   "signings": 50,
+   "score": 0.583,
+   "est": 0.551,
+   "lo": 0.491,
+   "hi": 0.612,
+   "above_avg": 0.95,
+   "luck_lo": 0.424,
+   "luck_hi": 0.58,
+   "p": 0.046,
+   "beats_stretches": 0.938,
+   "p_stretches": 0.1245,
+   "play": 0.486,
+   "play_est": 0.49,
+   "play_lo": 0.423,
+   "play_hi": 0.557,
+   "play_p": 0.7585,
+   "play_n": 50,
+   "spent_m": 331,
+   "back_m": 427,
+   "similar_m": 284,
+   "paid": {
+    "pct": -3.1,
+    "lo": -20.5,
+    "hi": 18.1,
+    "n": 28
+   },
+   "best": [
+    {
+     "player": "Teun Koopmeiners",
+     "season": 2021,
+     "cost": 17.9,
+     "back": 58.4,
+     "status": "sold"
+    },
+    {
+     "player": "Cristian Romero",
+     "season": 2021,
+     "cost": 17.0,
+     "back": 53.8,
+     "status": "sold"
+    },
+    {
+     "player": "Franck Kessié",
+     "season": 2015,
+     "cost": 1.5,
+     "back": 32.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Luca Valzania",
+     "season": 2015,
+     "cost": 7.7,
+     "back": 3.0,
+     "status": "sold"
+    },
+    {
+     "player": "Fabio Eguelfi",
+     "season": 2017,
+     "cost": 6.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Federico Mattiello",
+     "season": 2017,
+     "cost": 5.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Atalanta",
+   "from": 2014,
+   "to": 2022
+  },
+  {
+   "name": "Giovanni Sartori",
+   "signings": 23,
+   "score": 0.664,
+   "est": 0.565,
+   "lo": 0.489,
+   "hi": 0.641,
+   "above_avg": 0.95,
+   "luck_lo": 0.38,
+   "luck_hi": 0.621,
+   "p": 0.01,
+   "beats_stretches": 0.99,
+   "p_stretches": 0.0205,
+   "play": 0.591,
+   "play_est": 0.547,
+   "play_lo": 0.462,
+   "play_hi": 0.633,
+   "play_p": 0.1345,
+   "play_n": 23,
+   "spent_m": 198,
+   "back_m": 345,
+   "similar_m": 251,
+   "paid": {
+    "pct": -0.1,
+    "lo": -24.2,
+    "hi": 31.5,
+    "n": 14
+   },
+   "best": [
+    {
+     "player": "Dan Ndoye",
+     "season": 2023,
+     "cost": 16.4,
+     "back": 42.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sam Beukema",
+     "season": 2023,
+     "cost": 10.9,
+     "back": 31.0,
+     "status": "sold"
+    },
+    {
+     "player": "Riccardo Calafiori",
+     "season": 2023,
+     "cost": 23.9,
+     "back": 43.7,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Thijs Dallinga",
+     "season": 2024,
+     "cost": 16.2,
+     "back": 9.0,
+     "status": "still there"
+    },
+    {
+     "player": "Jesper Karlsson",
+     "season": 2023,
+     "cost": 11.2,
+     "back": 3.0,
+     "status": "still there"
+    },
+    {
+     "player": "Mihajlo Ilić",
+     "season": 2023,
+     "cost": 4.8,
+     "back": 2.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Bologna",
+   "from": 2022,
+   "to": null
+  },
+  {
+   "name": "Walter Sabatini",
+   "signings": 38,
+   "score": 0.644,
+   "est": 0.58,
+   "lo": 0.514,
+   "hi": 0.645,
+   "above_avg": 0.99,
+   "luck_lo": 0.411,
+   "luck_hi": 0.589,
+   "p": 0.001,
+   "beats_stretches": 0.994,
+   "p_stretches": 0.012,
+   "play": 0.337,
+   "play_est": 0.395,
+   "play_lo": 0.321,
+   "play_hi": 0.469,
+   "play_p": 0.0005,
+   "play_n": 38,
+   "spent_m": 277,
+   "back_m": 462,
+   "similar_m": 326,
+   "paid": {
+    "pct": -5.2,
+    "lo": -29.3,
+    "hi": 27.2,
+    "n": 21
+   },
+   "best": [
+    {
+     "player": "Alisson",
+     "season": 2016,
+     "cost": 8.0,
+     "back": 72.5,
+     "status": "sold"
+    },
+    {
+     "player": "Mohamed Salah",
+     "season": 2016,
+     "cost": 15.0,
+     "back": 42.0,
+     "status": "sold"
+    },
+    {
+     "player": "Radja Nainggolan",
+     "season": 2014,
+     "cost": 15.0,
+     "back": 38.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Juan Iturbe",
+     "season": 2014,
+     "cost": 24.5,
+     "back": 3.8,
+     "status": "sold"
+    },
+    {
+     "player": "Adem Ljajic",
+     "season": 2013,
+     "cost": 12.0,
+     "back": 9.0,
+     "status": "sold"
+    },
+    {
+     "player": "Ezequiel Ponce",
+     "season": 2015,
+     "cost": 4.2,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Roma",
+   "from": 2011,
+   "to": 2016
+  },
+  {
+   "name": "Walter Sabatini",
+   "signings": 17,
+   "score": 0.532,
+   "est": 0.512,
+   "lo": 0.434,
+   "hi": 0.59,
+   "above_avg": 0.61,
+   "luck_lo": 0.375,
+   "luck_hi": 0.633,
+   "p": 0.629,
+   "beats_stretches": 0.652,
+   "p_stretches": 0.6955,
+   "play": 0.667,
+   "play_est": 0.574,
+   "play_lo": 0.482,
+   "play_hi": 0.666,
+   "play_p": 0.0145,
+   "play_n": 17,
+   "spent_m": 99,
+   "back_m": 96,
+   "similar_m": 93,
+   "paid": {
+    "pct": -23.0,
+    "lo": -46.0,
+    "hi": 9.9,
+    "n": 13
+   },
+   "best": [
+    {
+     "player": "Jerdy Schouten",
+     "season": 2019,
+     "cost": 2.1,
+     "back": 12.3,
+     "status": "sold"
+    },
+    {
+     "player": "Aaron Hickey",
+     "season": 2020,
+     "cost": 1.7,
+     "back": 14.2,
+     "status": "sold"
+    },
+    {
+     "player": "Marko Arnautovic",
+     "season": 2021,
+     "cost": 6.0,
+     "back": 10.9,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Musa Barrow",
+     "season": 2021,
+     "cost": 14.3,
+     "back": 6.0,
+     "status": "sold"
+    },
+    {
+     "player": "Kevin Bonifazi",
+     "season": 2021,
+     "cost": 5.8,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Nicolás Domínguez",
+     "season": 2019,
+     "cost": 11.0,
+     "back": 6.7,
+     "status": "sold"
+    }
+   ],
+   "club": "Bologna",
+   "from": 2019,
+   "to": 2021
+  },
+  {
+   "name": "Tiago Pinto",
+   "signings": 10,
+   "score": 0.389,
+   "est": 0.475,
+   "lo": 0.389,
+   "hi": 0.561,
+   "above_avg": 0.28,
+   "luck_lo": 0.323,
+   "luck_hi": 0.678,
+   "p": 0.24,
+   "beats_stretches": 0.132,
+   "p_stretches": 0.263,
+   "play": 0.55,
+   "play_est": 0.516,
+   "play_lo": 0.415,
+   "play_hi": 0.618,
+   "play_p": 0.6,
+   "play_n": 10,
+   "spent_m": 155,
+   "back_m": 86,
+   "similar_m": 152,
+   "paid": {
+    "pct": 8.9,
+    "lo": -30.9,
+    "hi": 71.6,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Roger Ibañez",
+     "season": 2021,
+     "cost": 11.8,
+     "back": 28.5,
+     "status": "sold"
+    },
+    {
+     "player": "Zeki Çelik",
+     "season": 2022,
+     "cost": 7.4,
+     "back": 14.0,
+     "status": "still there"
+    },
+    {
+     "player": "Leandro Paredes",
+     "season": 2023,
+     "cost": 5.7,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Marash Kumbulla",
+     "season": 2021,
+     "cost": 26.5,
+     "back": 3.0,
+     "status": "still there"
+    },
+    {
+     "player": "Tammy Abraham",
+     "season": 2021,
+     "cost": 41.0,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Eldor Shomurodov",
+     "season": 2021,
+     "cost": 19.8,
+     "back": 2.8,
+     "status": "sold"
+    }
+   ],
+   "club": "Roma",
+   "from": 2021,
+   "to": 2024
+  },
+  {
+   "name": "Paolo Maldini",
+   "signings": 27,
+   "score": 0.468,
+   "est": 0.485,
+   "lo": 0.413,
+   "hi": 0.558,
+   "above_avg": 0.35,
+   "luck_lo": 0.392,
+   "luck_hi": 0.605,
+   "p": 0.5685,
+   "beats_stretches": 0.301,
+   "p_stretches": 0.603,
+   "play": 0.53,
+   "play_est": 0.517,
+   "play_lo": 0.434,
+   "play_hi": 0.599,
+   "play_p": 0.625,
+   "play_n": 27,
+   "spent_m": 429,
+   "back_m": 346,
+   "similar_m": 372,
+   "paid": {
+    "pct": 11.4,
+    "lo": -7.7,
+    "hi": 34.5,
+    "n": 18
+   },
+   "best": [
+    {
+     "player": "Sandro Tonali",
+     "season": 2021,
+     "cost": 14.3,
+     "back": 60.8,
+     "status": "sold"
+    },
+    {
+     "player": "Malick Thiaw",
+     "season": 2022,
+     "cost": 12.8,
+     "back": 35.0,
+     "status": "sold"
+    },
+    {
+     "player": "Pierre Kalulu",
+     "season": 2020,
+     "cost": 1.4,
+     "back": 14.3,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Charles De Ketelaere",
+     "season": 2022,
+     "cost": 37.5,
+     "back": 23.7,
+     "status": "sold"
+    },
+    {
+     "player": "Franck Kessié",
+     "season": 2019,
+     "cost": 32.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Fikayo Tomori",
+     "season": 2021,
+     "cost": 35.3,
+     "back": 17.0,
+     "status": "still there"
+    }
+   ],
+   "club": "AC Milan",
+   "from": 2018,
+   "to": 2023
+  },
+  {
+   "name": "Igli Tare",
+   "signings": 46,
+   "score": 0.492,
+   "est": 0.495,
+   "lo": 0.433,
+   "hi": 0.557,
+   "above_avg": 0.44,
+   "luck_lo": 0.42,
+   "luck_hi": 0.581,
+   "p": 0.8325,
+   "beats_stretches": 0.421,
+   "p_stretches": 0.8415,
+   "play": 0.502,
+   "play_est": 0.502,
+   "play_lo": 0.433,
+   "play_hi": 0.571,
+   "play_p": 0.9445,
+   "play_n": 46,
+   "spent_m": 307,
+   "back_m": 282,
+   "similar_m": 266,
+   "paid": {
+    "pct": 3.8,
+    "lo": -14.1,
+    "hi": 25.4,
+    "n": 29
+   },
+   "best": [
+    {
+     "player": "Sergej Milinković-Savić",
+     "season": 2015,
+     "cost": 12.0,
+     "back": 40.0,
+     "status": "sold"
+    },
+    {
+     "player": "Felipe Anderson",
+     "season": 2013,
+     "cost": 7.5,
+     "back": 38.0,
+     "status": "sold"
+    },
+    {
+     "player": "Mario Gila",
+     "season": 2022,
+     "cost": 6.0,
+     "back": 30.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Wallace",
+     "season": 2016,
+     "cost": 8.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Stefan de Vrij",
+     "season": 2014,
+     "cost": 7.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Toma Bašić",
+     "season": 2021,
+     "cost": 7.1,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Lazio",
+   "from": 2009,
+   "to": 2023
+  },
+  {
+   "name": "Daniele Pradè",
+   "signings": 16,
+   "score": 0.491,
+   "est": 0.497,
+   "lo": 0.418,
+   "hi": 0.576,
+   "above_avg": 0.47,
+   "luck_lo": 0.368,
+   "luck_hi": 0.634,
+   "p": 0.9075,
+   "beats_stretches": 0.447,
+   "p_stretches": 0.8935,
+   "play": 0.355,
+   "play_est": 0.436,
+   "play_lo": 0.344,
+   "play_hi": 0.528,
+   "play_p": 0.044,
+   "play_n": 16,
+   "spent_m": 82,
+   "back_m": 78,
+   "similar_m": 96,
+   "paid": null,
+   "best": [
+    {
+     "player": "Nikola Kalinic",
+     "season": 2015,
+     "cost": 5.5,
+     "back": 22.5,
+     "status": "sold"
+    },
+    {
+     "player": "Juan Cuadrado",
+     "season": 2013,
+     "cost": 20.0,
+     "back": 31.0,
+     "status": "sold"
+    },
+    {
+     "player": "Mario Suárez",
+     "season": 2015,
+     "cost": 5.0,
+     "back": 5.3,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Mario Gómez",
+     "season": 2013,
+     "cost": 15.5,
+     "back": 1.1,
+     "status": "sold"
+    },
+    {
+     "player": "Josip Ilicic",
+     "season": 2013,
+     "cost": 9.0,
+     "back": 6.4,
+     "status": "sold"
+    },
+    {
+     "player": "Andrés Schetino",
+     "season": 2015,
+     "cost": 3.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Fiorentina",
+   "from": 2012,
+   "to": 2016
+  },
+  {
+   "name": "Daniele Pradè",
+   "signings": 32,
+   "score": 0.453,
+   "est": 0.476,
+   "lo": 0.407,
+   "hi": 0.545,
+   "above_avg": 0.25,
+   "luck_lo": 0.403,
+   "luck_hi": 0.598,
+   "p": 0.3495,
+   "beats_stretches": 0.218,
+   "p_stretches": 0.436,
+   "play": 0.406,
+   "play_est": 0.445,
+   "play_lo": 0.366,
+   "play_hi": 0.524,
+   "play_p": 0.079,
+   "play_n": 30,
+   "spent_m": 308,
+   "back_m": 242,
+   "similar_m": 303,
+   "paid": {
+    "pct": -4.6,
+    "lo": -24.2,
+    "hi": 20.1,
+    "n": 23
+   },
+   "best": [
+    {
+     "player": "Moise Kean",
+     "season": 2024,
+     "cost": 14.5,
+     "back": 32.0,
+     "status": "still there"
+    },
+    {
+     "player": "Igor Julio",
+     "season": 2021,
+     "cost": 7.7,
+     "back": 16.5,
+     "status": "sold"
+    },
+    {
+     "player": "Cher Ndour",
+     "season": 2024,
+     "cost": 5.0,
+     "back": 20.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Lucas Beltrán",
+     "season": 2023,
+     "cost": 19.7,
+     "back": 8.0,
+     "status": "still there"
+    },
+    {
+     "player": "Christian Kouamé",
+     "season": 2020,
+     "cost": 15.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Jonathan Ikoné",
+     "season": 2021,
+     "cost": 15.4,
+     "back": 2.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Fiorentina",
+   "from": 2019,
+   "to": null
+  },
+  {
+   "name": "Pantaleo Corvino",
+   "signings": 29,
+   "score": 0.485,
+   "est": 0.493,
+   "lo": 0.423,
+   "hi": 0.562,
+   "above_avg": 0.42,
+   "luck_lo": 0.402,
+   "luck_hi": 0.6,
+   "p": 0.76,
+   "beats_stretches": 0.401,
+   "p_stretches": 0.801,
+   "play": 0.381,
+   "play_est": 0.431,
+   "play_lo": 0.351,
+   "play_hi": 0.511,
+   "play_p": 0.0205,
+   "play_n": 29,
+   "spent_m": 130,
+   "back_m": 169,
+   "similar_m": 131,
+   "paid": {
+    "pct": -12.0,
+    "lo": -36.0,
+    "hi": 21.0,
+    "n": 12
+   },
+   "best": [
+    {
+     "player": "Dušan Vlahović",
+     "season": 2018,
+     "cost": 3.2,
+     "back": 85.4,
+     "status": "sold"
+    },
+    {
+     "player": "Jordan Veretout",
+     "season": 2017,
+     "cost": 7.0,
+     "back": 17.5,
+     "status": "sold"
+    },
+    {
+     "player": "Nikola Milenković",
+     "season": 2017,
+     "cost": 5.5,
+     "back": 12.3,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Kevin Diks",
+     "season": 2016,
+     "cost": 2.9,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Jacob Rasmussen",
+     "season": 2018,
+     "cost": 7.0,
+     "back": 1.3,
+     "status": "sold"
+    },
+    {
+     "player": "Ianis Hagi",
+     "season": 2016,
+     "cost": 2.0,
+     "back": 2.8,
+     "status": "sold"
+    }
+   ],
+   "club": "Fiorentina",
+   "from": 2016,
+   "to": 2019
+  },
+  {
+   "name": "Pantaleo Corvino",
+   "signings": 21,
+   "score": 0.551,
+   "est": 0.52,
+   "lo": 0.444,
+   "hi": 0.596,
+   "above_avg": 0.7,
+   "luck_lo": 0.38,
+   "luck_hi": 0.622,
+   "p": 0.419,
+   "beats_stretches": 0.747,
+   "p_stretches": 0.5065,
+   "play": 0.592,
+   "play_est": 0.544,
+   "play_lo": 0.455,
+   "play_hi": 0.633,
+   "play_p": 0.1625,
+   "play_n": 18,
+   "spent_m": 44,
+   "back_m": 87,
+   "similar_m": 73,
+   "paid": {
+    "pct": -15.2,
+    "lo": -34.6,
+    "hi": 9.8,
+    "n": 9
+   },
+   "best": [
+    {
+     "player": "Nikola Krstović",
+     "season": 2023,
+     "cost": 8.2,
+     "back": 25.0,
+     "status": "sold"
+    },
+    {
+     "player": "Marin Pongracic",
+     "season": 2023,
+     "cost": 1.6,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Tiago Gabriel",
+     "season": 2024,
+     "cost": 1.2,
+     "back": 15.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Daniel Samek",
+     "season": 2022,
+     "cost": 2.0,
+     "back": 0.3,
+     "status": "sold"
+    },
+    {
+     "player": "Youssef Maleh",
+     "season": 2023,
+     "cost": 5.0,
+     "back": 1.5,
+     "status": "still there"
+    },
+    {
+     "player": "Giacomo Faticanti",
+     "season": 2023,
+     "cost": 1.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Lecce",
+   "from": 2020,
+   "to": null
+  },
+  {
+   "name": "Andrea Berta",
+   "signings": 69,
+   "score": 0.542,
+   "est": 0.529,
+   "lo": 0.475,
+   "hi": 0.583,
+   "above_avg": 0.85,
+   "luck_lo": 0.436,
+   "luck_hi": 0.563,
+   "p": 0.2045,
+   "beats_stretches": 0.819,
+   "p_stretches": 0.362,
+   "play": 0.385,
+   "play_est": 0.413,
+   "play_lo": 0.352,
+   "play_hi": 0.473,
+   "play_p": 0.0005,
+   "play_n": 68,
+   "spent_m": 1300,
+   "back_m": 987,
+   "similar_m": 922,
+   "paid": {
+    "pct": 13.2,
+    "lo": -3.2,
+    "hi": 32.4,
+    "n": 52
+   },
+   "best": [
+    {
+     "player": "Antoine Griezmann",
+     "season": 2014,
+     "cost": 54.0,
+     "back": 120.0,
+     "status": "sold"
+    },
+    {
+     "player": "Rodri",
+     "season": 2018,
+     "cost": 20.0,
+     "back": 70.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jackson Martínez",
+     "season": 2015,
+     "cost": 35.0,
+     "back": 42.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "João Félix",
+     "season": 2019,
+     "cost": 127.2,
+     "back": 52.0,
+     "status": "sold"
+    },
+    {
+     "player": "Thomas Lemar",
+     "season": 2018,
+     "cost": 72.0,
+     "back": 1.8,
+     "status": "still there"
+    },
+    {
+     "player": "Stefan Savic",
+     "season": 2015,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Atlético Madrid",
+   "from": 2013,
+   "to": 2025
+  },
+  {
+   "name": "Mateu Alemany",
+   "signings": 20,
+   "score": 0.521,
+   "est": 0.508,
+   "lo": 0.433,
+   "hi": 0.584,
+   "above_avg": 0.59,
+   "luck_lo": 0.383,
+   "luck_hi": 0.62,
+   "p": 0.7175,
+   "beats_stretches": 0.601,
+   "p_stretches": 0.7985,
+   "play": 0.51,
+   "play_est": 0.505,
+   "play_lo": 0.417,
+   "play_hi": 0.593,
+   "play_p": 0.882,
+   "play_n": 20,
+   "spent_m": 252,
+   "back_m": 123,
+   "similar_m": 128,
+   "paid": {
+    "pct": 24.6,
+    "lo": -15.1,
+    "hi": 83.0,
+    "n": 17
+   },
+   "best": [
+    {
+     "player": "Neto",
+     "season": 2017,
+     "cost": 7.0,
+     "back": 26.0,
+     "status": "sold"
+    },
+    {
+     "player": "Gonçalo Guedes",
+     "season": 2018,
+     "cost": 40.0,
+     "back": 32.6,
+     "status": "sold"
+    },
+    {
+     "player": "Geoffrey Kondogbia",
+     "season": 2018,
+     "cost": 22.0,
+     "back": 16.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Thierry Correia",
+     "season": 2019,
+     "cost": 12.0,
+     "back": 2.5,
+     "status": "still there"
+    },
+    {
+     "player": "Mouctar Diakhaby",
+     "season": 2018,
+     "cost": 15.0,
+     "back": 1.5,
+     "status": "still there"
+    },
+    {
+     "player": "Maxi Gómez",
+     "season": 2019,
+     "cost": 14.5,
+     "back": 3.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Valencia",
+   "from": 2017,
+   "to": 2019
+  },
+  {
+   "name": "Robert Fernández",
+   "signings": 15,
+   "score": 0.675,
+   "est": 0.558,
+   "lo": 0.478,
+   "hi": 0.638,
+   "above_avg": 0.92,
+   "luck_lo": 0.365,
+   "luck_hi": 0.64,
+   "p": 0.0155,
+   "beats_stretches": 0.983,
+   "p_stretches": 0.035,
+   "play": 0.433,
+   "play_est": 0.472,
+   "play_lo": 0.378,
+   "play_hi": 0.566,
+   "play_p": 0.3635,
+   "play_n": 15,
+   "spent_m": 564,
+   "back_m": 323,
+   "similar_m": 269,
+   "paid": {
+    "pct": 31.6,
+    "lo": -6.2,
+    "hi": 84.7,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Paulinho",
+     "season": 2017,
+     "cost": 40.0,
+     "back": 42.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jasper Cillessen",
+     "season": 2016,
+     "cost": 13.0,
+     "back": 35.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nélson Semedo",
+     "season": 2017,
+     "cost": 35.7,
+     "back": 32.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Ousmane Dembélé",
+     "season": 2017,
+     "cost": 148.0,
+     "back": 50.0,
+     "status": "sold"
+    },
+    {
+     "player": "Philippe Coutinho",
+     "season": 2017,
+     "cost": 135.0,
+     "back": 20.0,
+     "status": "sold"
+    },
+    {
+     "player": "Samuel Umtiti",
+     "season": 2016,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Barcelona",
+   "from": 2015,
+   "to": 2018
+  },
+  {
+   "name": "Éric Abidal",
+   "signings": 15,
+   "score": 0.567,
+   "est": 0.521,
+   "lo": 0.441,
+   "hi": 0.602,
+   "above_avg": 0.7,
+   "luck_lo": 0.362,
+   "luck_hi": 0.646,
+   "p": 0.3535,
+   "beats_stretches": 0.78,
+   "p_stretches": 0.4405,
+   "play": 0.393,
+   "play_est": 0.456,
+   "play_lo": 0.361,
+   "play_hi": 0.55,
+   "play_p": 0.1505,
+   "play_n": 15,
+   "spent_m": 474,
+   "back_m": 401,
+   "similar_m": 270,
+   "paid": {
+    "pct": -9.3,
+    "lo": -44.0,
+    "hi": 46.9,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Pedri",
+     "season": 2019,
+     "cost": 23.0,
+     "back": 150.0,
+     "status": "still there"
+    },
+    {
+     "player": "Arthur Melo",
+     "season": 2018,
+     "cost": 31.0,
+     "back": 80.6,
+     "status": "sold"
+    },
+    {
+     "player": "Malcom",
+     "season": 2018,
+     "cost": 41.0,
+     "back": 41.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Francisco Trincão",
+     "season": 2020,
+     "cost": 30.9,
+     "back": 18.0,
+     "status": "sold"
+    },
+    {
+     "player": "Frenkie de Jong",
+     "season": 2019,
+     "cost": 86.0,
+     "back": 35.0,
+     "status": "still there"
+    },
+    {
+     "player": "Antoine Griezmann",
+     "season": 2019,
+     "cost": 120.0,
+     "back": 22.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Barcelona",
+   "from": 2018,
+   "to": 2020
+  },
+  {
+   "name": "Víctor Orta",
+   "signings": 21,
+   "score": 0.374,
+   "est": 0.452,
+   "lo": 0.375,
+   "hi": 0.529,
+   "above_avg": 0.11,
+   "luck_lo": 0.377,
+   "luck_hi": 0.626,
+   "p": 0.0455,
+   "beats_stretches": 0.041,
+   "p_stretches": 0.081,
+   "play": 0.428,
+   "play_est": 0.464,
+   "play_lo": 0.377,
+   "play_hi": 0.552,
+   "play_p": 0.28,
+   "play_n": 21,
+   "spent_m": 350,
+   "back_m": 240,
+   "similar_m": 316,
+   "paid": {
+    "pct": -3.8,
+    "lo": -19.7,
+    "hi": 15.3,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Raphinha",
+     "season": 2020,
+     "cost": 18.6,
+     "back": 58.0,
+     "status": "sold"
+    },
+    {
+     "player": "Tyler Adams",
+     "season": 2022,
+     "cost": 17.0,
+     "back": 26.9,
+     "status": "sold"
+    },
+    {
+     "player": "Wilfried Gnonto",
+     "season": 2022,
+     "cost": 4.5,
+     "back": 16.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Brenden Aaronson",
+     "season": 2022,
+     "cost": 32.8,
+     "back": 22.0,
+     "status": "still there"
+    },
+    {
+     "player": "Jean-Kévin Augustin",
+     "season": 2020,
+     "cost": 21.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Daniel James",
+     "season": 2021,
+     "cost": 29.1,
+     "back": 10.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Leeds",
+   "from": 2017,
+   "to": 2023
+  },
+  {
+   "name": "Txiki Begiristain",
+   "signings": 73,
+   "score": 0.537,
+   "est": 0.526,
+   "lo": 0.472,
+   "hi": 0.58,
+   "above_avg": 0.83,
+   "luck_lo": 0.438,
+   "luck_hi": 0.565,
+   "p": 0.2625,
+   "beats_stretches": 0.851,
+   "p_stretches": 0.298,
+   "play": 0.43,
+   "play_est": 0.446,
+   "play_lo": 0.387,
+   "play_hi": 0.505,
+   "play_p": 0.04,
+   "play_n": 68,
+   "spent_m": 2146,
+   "back_m": 1474,
+   "similar_m": 1306,
+   "paid": {
+    "pct": 10.7,
+    "lo": -5.5,
+    "hi": 29.7,
+    "n": 47
+   },
+   "best": [
+    {
+     "player": "Erling Haaland",
+     "season": 2022,
+     "cost": 60.0,
+     "back": 200.0,
+     "status": "still there"
+    },
+    {
+     "player": "Julián Alvarez",
+     "season": 2021,
+     "cost": 21.4,
+     "back": 75.0,
+     "status": "sold"
+    },
+    {
+     "player": "Raheem Sterling",
+     "season": 2015,
+     "cost": 63.7,
+     "back": 56.2,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jack Grealish",
+     "season": 2021,
+     "cost": 117.5,
+     "back": 20.0,
+     "status": "still there"
+    },
+    {
+     "player": "John Stones",
+     "season": 2016,
+     "cost": 55.6,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kevin De Bruyne",
+     "season": 2015,
+     "cost": 76.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Manchester City",
+   "from": 2012,
+   "to": null
+  },
+  {
+   "name": "Edu Gaspar",
+   "signings": 29,
+   "score": 0.491,
+   "est": 0.496,
+   "lo": 0.424,
+   "hi": 0.567,
+   "above_avg": 0.45,
+   "luck_lo": 0.393,
+   "luck_hi": 0.603,
+   "p": 0.8725,
+   "beats_stretches": 0.434,
+   "p_stretches": 0.8675,
+   "play": 0.525,
+   "play_est": 0.514,
+   "play_lo": 0.433,
+   "play_hi": 0.595,
+   "play_p": 0.651,
+   "play_n": 28,
+   "spent_m": 923,
+   "back_m": 747,
+   "similar_m": 722,
+   "paid": {
+    "pct": 1.3,
+    "lo": -9.8,
+    "hi": 13.7,
+    "n": 25
+   },
+   "best": [
+    {
+     "player": "William Saliba",
+     "season": 2019,
+     "cost": 30.0,
+     "back": 100.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gabriel",
+     "season": 2020,
+     "cost": 26.0,
+     "back": 75.0,
+     "status": "still there"
+    },
+    {
+     "player": "Martin Ødegaard",
+     "season": 2021,
+     "cost": 35.0,
+     "back": 65.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Nicolas Pépé",
+     "season": 2019,
+     "cost": 80.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Gabriel Jesus",
+     "season": 2022,
+     "cost": 52.2,
+     "back": 17.0,
+     "status": "still there"
+    },
+    {
+     "player": "Oleksandr Zinchenko",
+     "season": 2022,
+     "cost": 35.0,
+     "back": 1.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Arsenal",
+   "from": 2019,
+   "to": 2024
+  },
+  {
+   "name": "Dan Ashworth",
+   "signings": 20,
+   "score": 0.608,
+   "est": 0.542,
+   "lo": 0.465,
+   "hi": 0.619,
+   "above_avg": 0.86,
+   "luck_lo": 0.382,
+   "luck_hi": 0.628,
+   "p": 0.0935,
+   "beats_stretches": 0.945,
+   "p_stretches": 0.1095,
+   "play": 0.515,
+   "play_est": 0.507,
+   "play_lo": 0.42,
+   "play_hi": 0.595,
+   "play_p": 0.794,
+   "play_n": 20,
+   "spent_m": 187,
+   "back_m": 338,
+   "similar_m": 197,
+   "paid": null,
+   "best": [
+    {
+     "player": "Moisés Caicedo",
+     "season": 2020,
+     "cost": 28.2,
+     "back": 116.0,
+     "status": "sold"
+    },
+    {
+     "player": "Marc Cucurella",
+     "season": 2021,
+     "cost": 18.0,
+     "back": 65.3,
+     "status": "sold"
+    },
+    {
+     "player": "Jan Paul van Hecke",
+     "season": 2020,
+     "cost": 2.0,
+     "back": 45.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Enock Mwepu",
+     "season": 2021,
+     "cost": 23.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kacper Kozlowski",
+     "season": 2021,
+     "cost": 11.0,
+     "back": 0.2,
+     "status": "sold"
+    },
+    {
+     "player": "Adam Webster",
+     "season": 2019,
+     "cost": 22.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Brighton",
+   "from": 2019,
+   "to": 2022
+  },
+  {
+   "name": "Dan Ashworth",
+   "signings": 10,
+   "score": 0.627,
+   "est": 0.529,
+   "lo": 0.443,
+   "hi": 0.615,
+   "above_avg": 0.75,
+   "luck_lo": 0.323,
+   "luck_hi": 0.678,
+   "p": 0.17,
+   "beats_stretches": 0.904,
+   "p_stretches": 0.1925,
+   "play": 0.391,
+   "play_est": 0.465,
+   "play_lo": 0.363,
+   "play_hi": 0.566,
+   "play_p": 0.2275,
+   "play_n": 10,
+   "spent_m": 342,
+   "back_m": 458,
+   "similar_m": 321,
+   "paid": {
+    "pct": 17.9,
+    "lo": -25.3,
+    "hi": 86.2,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Alexander Isak",
+     "season": 2022,
+     "cost": 77.5,
+     "back": 145.0,
+     "status": "sold"
+    },
+    {
+     "player": "Yankuba Minteh",
+     "season": 2023,
+     "cost": 8.0,
+     "back": 35.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sandro Tonali",
+     "season": 2023,
+     "cost": 60.8,
+     "back": 80.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Matt Targett",
+     "season": 2022,
+     "cost": 17.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Harrison Ashby",
+     "season": 2022,
+     "cost": 3.4,
+     "back": 1.2,
+     "status": "still there"
+    },
+    {
+     "player": "Sven Botman",
+     "season": 2022,
+     "cost": 37.0,
+     "back": 35.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Newcastle",
+   "from": 2022,
+   "to": 2024
+  },
+  {
+   "name": "Marcel Brands",
+   "signings": 13,
+   "score": 0.507,
+   "est": 0.502,
+   "lo": 0.42,
+   "hi": 0.584,
+   "above_avg": 0.52,
+   "luck_lo": 0.352,
+   "luck_hi": 0.65,
+   "p": 0.9145,
+   "beats_stretches": 0.533,
+   "p_stretches": 0.9335,
+   "play": 0.567,
+   "play_est": 0.527,
+   "play_lo": 0.431,
+   "play_hi": 0.622,
+   "play_p": 0.3955,
+   "play_n": 13,
+   "spent_m": 284,
+   "back_m": 206,
+   "similar_m": 160,
+   "paid": {
+    "pct": -27.9,
+    "lo": -42.6,
+    "hi": -9.5,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Richarlison",
+     "season": 2018,
+     "cost": 39.2,
+     "back": 58.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jarrad Branthwaite",
+     "season": 2019,
+     "cost": 1.1,
+     "back": 40.0,
+     "status": "still there"
+    },
+    {
+     "player": "Lucas Digne",
+     "season": 2018,
+     "cost": 20.2,
+     "back": 30.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Moise Kean",
+     "season": 2019,
+     "cost": 27.5,
+     "back": 30.0,
+     "status": "sold"
+    },
+    {
+     "player": "Jean-Philippe Gbamin",
+     "season": 2019,
+     "cost": 25.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Ben Godfrey",
+     "season": 2020,
+     "cost": 27.5,
+     "back": 12.5,
+     "status": "sold"
+    }
+   ],
+   "club": "Everton",
+   "from": 2018,
+   "to": 2021
+  },
+  {
+   "name": "Marina Granovskaia",
+   "signings": 45,
+   "score": 0.549,
+   "est": 0.529,
+   "lo": 0.466,
+   "hi": 0.592,
+   "above_avg": 0.82,
+   "luck_lo": 0.417,
+   "luck_hi": 0.581,
+   "p": 0.2475,
+   "beats_stretches": 0.786,
+   "p_stretches": 0.427,
+   "play": 0.448,
+   "play_est": 0.464,
+   "play_lo": 0.395,
+   "play_hi": 0.534,
+   "play_p": 0.221,
+   "play_n": 45,
+   "spent_m": 1374,
+   "back_m": 582,
+   "similar_m": 602,
+   "paid": {
+    "pct": 10.6,
+    "lo": -3.9,
+    "hi": 27.3,
+    "n": 35
+   },
+   "best": [
+    {
+     "player": "Diego Costa",
+     "season": 2014,
+     "cost": 38.0,
+     "back": 60.0,
+     "status": "sold"
+    },
+    {
+     "player": "Nemanja Matić",
+     "season": 2013,
+     "cost": 25.0,
+     "back": 44.7,
+     "status": "sold"
+    },
+    {
+     "player": "Kurt Zouma",
+     "season": 2013,
+     "cost": 14.6,
+     "back": 35.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Christian Pulisic",
+     "season": 2018,
+     "cost": 64.0,
+     "back": 20.8,
+     "status": "sold"
+    },
+    {
+     "player": "Ben Chilwell",
+     "season": 2020,
+     "cost": 50.2,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Kepa Arrizabalaga",
+     "season": 2018,
+     "cost": 80.0,
+     "back": 5.8,
+     "status": "sold"
+    }
+   ],
+   "club": "Chelsea",
+   "from": 2013,
+   "to": 2022
+  },
+  {
+   "name": "Ed Woodward",
+   "signings": 32,
+   "score": 0.451,
+   "est": 0.475,
+   "lo": 0.406,
+   "hi": 0.545,
+   "above_avg": 0.24,
+   "luck_lo": 0.406,
+   "luck_hi": 0.6,
+   "p": 0.322,
+   "beats_stretches": 0.19,
+   "p_stretches": 0.3795,
+   "play": 0.533,
+   "play_est": 0.52,
+   "play_lo": 0.442,
+   "play_hi": 0.597,
+   "play_p": 0.5065,
+   "play_n": 32,
+   "spent_m": 1325,
+   "back_m": 430,
+   "similar_m": 618,
+   "paid": {
+    "pct": 17.4,
+    "lo": -0.9,
+    "hi": 39.0,
+    "n": 28
+   },
+   "best": [
+    {
+     "player": "Romelu Lukaku",
+     "season": 2017,
+     "cost": 84.7,
+     "back": 74.0,
+     "status": "sold"
+    },
+    {
+     "player": "Ángel Di María",
+     "season": 2014,
+     "cost": 75.0,
+     "back": 63.0,
+     "status": "sold"
+    },
+    {
+     "player": "Henrikh Mkhitaryan",
+     "season": 2016,
+     "cost": 42.0,
+     "back": 34.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jadon Sancho",
+     "season": 2021,
+     "cost": 85.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Anthony Martial",
+     "season": 2015,
+     "cost": 60.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Paul Pogba",
+     "season": 2016,
+     "cost": 105.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Manchester United",
+   "from": 2013,
+   "to": 2022
+  },
+  {
+   "name": "Phil Giles",
+   "signings": 17,
+   "score": 0.562,
+   "est": 0.521,
+   "lo": 0.442,
+   "hi": 0.601,
+   "above_avg": 0.7,
+   "luck_lo": 0.37,
+   "luck_hi": 0.637,
+   "p": 0.3975,
+   "beats_stretches": 0.772,
+   "p_stretches": 0.455,
+   "play": 0.564,
+   "play_est": 0.526,
+   "play_lo": 0.43,
+   "play_hi": 0.621,
+   "play_p": 0.409,
+   "play_n": 14,
+   "spent_m": 256,
+   "back_m": 344,
+   "similar_m": 292,
+   "paid": {
+    "pct": -4.9,
+    "lo": -29.6,
+    "hi": 28.4,
+    "n": 11
+   },
+   "best": [
+    {
+     "player": "Yoane Wissa",
+     "season": 2021,
+     "cost": 10.0,
+     "back": 57.7,
+     "status": "sold"
+    },
+    {
+     "player": "Igor Thiago",
+     "season": 2024,
+     "cost": 33.0,
+     "back": 65.0,
+     "status": "still there"
+    },
+    {
+     "player": "Sepp van den Berg",
+     "season": 2024,
+     "cost": 23.6,
+     "back": 32.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Fábio Carvalho",
+     "season": 2024,
+     "cost": 23.4,
+     "back": 8.0,
+     "status": "still there"
+    },
+    {
+     "player": "Gustavo Nunes",
+     "season": 2024,
+     "cost": 12.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Aaron Hickey",
+     "season": 2022,
+     "cost": 14.2,
+     "back": 16.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Brentford",
+   "from": 2015,
+   "to": null
+  },
+  {
+   "name": "Leonardo",
+   "signings": 9,
+   "score": 0.536,
+   "est": 0.508,
+   "lo": 0.422,
+   "hi": 0.594,
+   "above_avg": 0.57,
+   "luck_lo": 0.323,
+   "luck_hi": 0.683,
+   "p": 0.674,
+   "beats_stretches": 0.637,
+   "p_stretches": 0.726,
+   "play": 0.483,
+   "play_est": 0.495,
+   "play_lo": 0.391,
+   "play_hi": 0.599,
+   "play_p": 0.865,
+   "play_n": 9,
+   "spent_m": 236,
+   "back_m": 119,
+   "similar_m": 106,
+   "paid": {
+    "pct": 10.3,
+    "lo": -36.2,
+    "hi": 90.7,
+    "n": 8
+   },
+   "best": [
+    {
+     "player": "Achraf Hakimi",
+     "season": 2021,
+     "cost": 68.0,
+     "back": 80.0,
+     "status": "still there"
+    },
+    {
+     "player": "Danilo Pereira",
+     "season": 2021,
+     "cost": 16.0,
+     "back": 5.0,
+     "status": "sold"
+    },
+    {
+     "player": "Idrissa Gueye",
+     "season": 2019,
+     "cost": 30.0,
+     "back": 4.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Mauro Icardi",
+     "season": 2020,
+     "cost": 50.0,
+     "back": 10.0,
+     "status": "sold"
+    },
+    {
+     "player": "Abdou Diallo",
+     "season": 2019,
+     "cost": 32.0,
+     "back": 15.0,
+     "status": "sold"
+    },
+    {
+     "player": "Sergio Rico",
+     "season": 2020,
+     "cost": 6.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "PSG",
+   "from": 2019,
+   "to": 2022
+  },
+  {
+   "name": "Paul Mitchell",
+   "signings": 17,
+   "score": 0.559,
+   "est": 0.52,
+   "lo": 0.441,
+   "hi": 0.6,
+   "above_avg": 0.69,
+   "luck_lo": 0.363,
+   "luck_hi": 0.638,
+   "p": 0.39,
+   "beats_stretches": 0.757,
+   "p_stretches": 0.485,
+   "play": 0.598,
+   "play_est": 0.543,
+   "play_lo": 0.45,
+   "play_hi": 0.636,
+   "play_p": 0.18,
+   "play_n": 17,
+   "spent_m": 222,
+   "back_m": 249,
+   "similar_m": 232,
+   "paid": {
+    "pct": 16.4,
+    "lo": -6.3,
+    "hi": 44.6,
+    "n": 12
+   },
+   "best": [
+    {
+     "player": "Axel Disasi",
+     "season": 2020,
+     "cost": 13.0,
+     "back": 45.0,
+     "status": "sold"
+    },
+    {
+     "player": "Wilfried Singo",
+     "season": 2023,
+     "cost": 9.1,
+     "back": 30.8,
+     "status": "sold"
+    },
+    {
+     "player": "Denis Zakaria",
+     "season": 2023,
+     "cost": 20.0,
+     "back": 25.0,
+     "status": "still there"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Myron Boadu",
+     "season": 2021,
+     "cost": 17.0,
+     "back": 0.8,
+     "status": "sold"
+    },
+    {
+     "player": "Krépin Diatta",
+     "season": 2020,
+     "cost": 16.7,
+     "back": 6.0,
+     "status": "still there"
+    },
+    {
+     "player": "Mohammed Salisu",
+     "season": 2023,
+     "cost": 15.0,
+     "back": 10.0,
+     "status": "still there"
+    }
+   ],
+   "club": "Monaco",
+   "from": 2020,
+   "to": 2023
+  },
+  {
+   "name": "Marc Overmars",
+   "signings": 38,
+   "score": 0.481,
+   "est": 0.49,
+   "lo": 0.424,
+   "hi": 0.556,
+   "above_avg": 0.38,
+   "luck_lo": 0.412,
+   "luck_hi": 0.588,
+   "p": 0.6855,
+   "beats_stretches": 0.367,
+   "p_stretches": 0.7345,
+   "play": 0.509,
+   "play_est": 0.506,
+   "play_lo": 0.432,
+   "play_hi": 0.579,
+   "play_p": 0.8525,
+   "play_n": 38,
+   "spent_m": 286,
+   "back_m": 470,
+   "similar_m": 372,
+   "paid": {
+    "pct": 44.3,
+    "lo": 18.2,
+    "hi": 76.2,
+    "n": 24
+   },
+   "best": [
+    {
+     "player": "Antony",
+     "season": 2020,
+     "cost": 15.8,
+     "back": 95.0,
+     "status": "sold"
+    },
+    {
+     "player": "Lisandro Martínez",
+     "season": 2019,
+     "cost": 7.0,
+     "back": 57.4,
+     "status": "sold"
+    },
+    {
+     "player": "Davinson Sánchez",
+     "season": 2016,
+     "cost": 5.5,
+     "back": 42.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "David Neres",
+     "season": 2016,
+     "cost": 17.4,
+     "back": 12.0,
+     "status": "sold"
+    },
+    {
+     "player": "Hassane Bandé",
+     "season": 2018,
+     "cost": 8.2,
+     "back": 0.2,
+     "status": "still there"
+    },
+    {
+     "player": "Mateo Cassierra",
+     "season": 2016,
+     "cost": 5.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Ajax",
+   "from": 2012,
+   "to": 2022
+  },
+  {
+   "name": "Marc Overmars",
+   "signings": 11,
+   "score": 0.594,
+   "est": 0.523,
+   "lo": 0.439,
+   "hi": 0.608,
+   "above_avg": 0.71,
+   "luck_lo": 0.331,
+   "luck_hi": 0.667,
+   "p": 0.271,
+   "beats_stretches": 0.819,
+   "p_stretches": 0.3615,
+   "play": 0.424,
+   "play_est": 0.478,
+   "play_lo": 0.374,
+   "play_hi": 0.581,
+   "play_p": 0.4475,
+   "play_n": 9,
+   "spent_m": 34,
+   "back_m": 69,
+   "similar_m": 64,
+   "paid": null,
+   "best": [
+    {
+     "player": "George Ilenikhena",
+     "season": 2023,
+     "cost": 6.0,
+     "back": 18.8,
+     "status": "sold"
+    },
+    {
+     "player": "Jacob Ondrejka",
+     "season": 2023,
+     "cost": 1.5,
+     "back": 6.8,
+     "status": "sold"
+    },
+    {
+     "player": "Gastón Ávila",
+     "season": 2022,
+     "cost": 4.4,
+     "back": 12.5,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jurgen Ekkelenkamp",
+     "season": 2022,
+     "cost": 5.0,
+     "back": 5.3,
+     "status": "sold"
+    },
+    {
+     "player": "Anthony Valencia",
+     "season": 2022,
+     "cost": 1.5,
+     "back": 1.8,
+     "status": "still there"
+    },
+    {
+     "player": "Vincent Janssen",
+     "season": 2022,
+     "cost": 5.5,
+     "back": 0.0,
+     "status": "left without a fee"
+    }
+   ],
+   "club": "Antwerp",
+   "from": 2022,
+   "to": 2026
+  },
+  {
+   "name": "Hugo Viana",
+   "signings": 39,
+   "score": 0.459,
+   "est": 0.477,
+   "lo": 0.412,
+   "hi": 0.542,
+   "above_avg": 0.25,
+   "luck_lo": 0.41,
+   "luck_hi": 0.588,
+   "p": 0.3505,
+   "beats_stretches": 0.231,
+   "p_stretches": 0.4625,
+   "play": 0.512,
+   "play_est": 0.508,
+   "play_lo": 0.434,
+   "play_hi": 0.581,
+   "play_p": 0.8125,
+   "play_n": 37,
+   "spent_m": 318,
+   "back_m": 485,
+   "similar_m": 433,
+   "paid": {
+    "pct": 44.2,
+    "lo": 7.2,
+    "hi": 93.8,
+    "n": 27
+   },
+   "best": [
+    {
+     "player": "Viktor Gyökeres",
+     "season": 2023,
+     "cost": 24.0,
+     "back": 66.9,
+     "status": "sold"
+    },
+    {
+     "player": "Morten Hjulmand",
+     "season": 2023,
+     "cost": 19.5,
+     "back": 45.0,
+     "status": "still there"
+    },
+    {
+     "player": "Pedro Porro",
+     "season": 2022,
+     "cost": 8.8,
+     "back": 40.0,
+     "status": "sold"
+    }
+   ],
+   "worst": [
+    {
+     "player": "Jeremiah St. Juste",
+     "season": 2022,
+     "cost": 10.0,
+     "back": 0.0,
+     "status": "left without a fee"
+    },
+    {
+     "player": "Rúben Vinagre",
+     "season": 2022,
+     "cost": 10.0,
+     "back": 2.3,
+     "status": "sold"
+    },
+    {
+     "player": "Conrad Harder",
+     "season": 2024,
+     "cost": 19.0,
+     "back": 24.0,
+     "status": "sold"
+    }
+   ],
+   "club": "Sporting",
+   "from": 2018,
+   "to": 2025
+  }
+ ],
+ "moves": [
+  {
+   "name": "Monchi",
+   "a": "Sevilla",
+   "b": "Roma",
+   "before": 0.66,
+   "after": 0.498,
+   "play_before": 0.666,
+   "play_after": 0.395
+  },
+  {
+   "name": "Monchi",
+   "a": "Roma",
+   "b": "Aston Villa",
+   "before": 0.498,
+   "after": 0.601,
+   "play_before": 0.395,
+   "play_after": 0.298
+  },
+  {
+   "name": "Luís Campos",
+   "a": "Monaco",
+   "b": "Lille",
+   "before": 0.505,
+   "after": 0.602,
+   "play_before": 0.428,
+   "play_after": 0.512
+  },
+  {
+   "name": "Luís Campos",
+   "a": "Lille",
+   "b": "PSG",
+   "before": 0.602,
+   "after": 0.601,
+   "play_before": 0.512,
+   "play_after": 0.468
+  },
+  {
+   "name": "Markus Krösche",
+   "a": "RB Leipzig",
+   "b": "Frankfurt",
+   "before": 0.673,
+   "after": 0.648,
+   "play_before": 0.335,
+   "play_after": 0.513
+  },
+  {
+   "name": "Fredi Bobic",
+   "a": "Frankfurt",
+   "b": "Hertha BSC",
+   "before": 0.592,
+   "after": 0.485,
+   "play_before": 0.584,
+   "play_after": 0.415
+  },
+  {
+   "name": "Jörg Schmadtke",
+   "a": "Köln",
+   "b": "Wolfsburg",
+   "before": 0.469,
+   "after": 0.439,
+   "play_before": 0.55,
+   "play_after": 0.568
+  },
+  {
+   "name": "Giuseppe Marotta",
+   "a": "Juventus",
+   "b": "Inter",
+   "before": 0.485,
+   "after": 0.452,
+   "play_before": 0.29,
+   "play_after": 0.411
+  },
+  {
+   "name": "Fabio Paratici",
+   "a": "Juventus",
+   "b": "Tottenham",
+   "before": 0.316,
+   "after": 0.497,
+   "play_before": 0.296,
+   "play_after": 0.431
+  },
+  {
+   "name": "Cristiano Giuntoli",
+   "a": "Napoli",
+   "b": "Juventus",
+   "before": 0.575,
+   "after": 0.341,
+   "play_before": 0.439,
+   "play_after": 0.384
+  },
+  {
+   "name": "Giovanni Sartori",
+   "a": "Atalanta",
+   "b": "Bologna",
+   "before": 0.583,
+   "after": 0.664,
+   "play_before": 0.486,
+   "play_after": 0.591
+  },
+  {
+   "name": "Walter Sabatini",
+   "a": "Roma",
+   "b": "Bologna",
+   "before": 0.644,
+   "after": 0.532,
+   "play_before": 0.337,
+   "play_after": 0.667
+  },
+  {
+   "name": "Pantaleo Corvino",
+   "a": "Fiorentina",
+   "b": "Lecce",
+   "before": 0.485,
+   "after": 0.551,
+   "play_before": 0.381,
+   "play_after": 0.592
+  },
+  {
+   "name": "Dan Ashworth",
+   "a": "Brighton",
+   "b": "Newcastle",
+   "before": 0.608,
+   "after": 0.627,
+   "play_before": 0.515,
+   "play_after": 0.391
+  },
+  {
+   "name": "Marc Overmars",
+   "a": "Ajax",
+   "b": "Antwerp",
+   "before": 0.481,
+   "after": 0.594,
+   "play_before": 0.509,
+   "play_after": 0.424
+  }
+ ],
+ "travel": {
+  "money": {
+   "r": 0.22,
+   "lo": -0.18,
+   "hi": 0.61,
+   "n": 15
+  },
+  "play": {
+   "r": -0.18,
+   "lo": -0.62,
+   "hi": 0.29,
+   "n": 15
+  }
+ },
+ "left_out": [
+  "Max Eberl (Bayern Munich)",
+  "Fredi Bobic (Stuttgart)",
+  "Daniele Pradè (Sampdoria)",
+  "Mateu Alemany (Barcelona)",
+  "Víctor Orta (Middlesbrough)",
+  "Víctor Orta (Sevilla)"
+ ],
+ "floor_m": 0.5
+}

@@ -42,13 +42,13 @@
     "made_profit_pct": 21.4
    },
    "IT1": {
-    "signings": 1034,
-    "cost_m": 6371,
+    "signings": 1033,
+    "cost_m": 6367,
     "back_m": 5261,
     "per_euro": 0.83,
     "lo": 0.68,
     "hi": 1.01,
-    "sold_pct": 60.8,
+    "sold_pct": 60.9,
     "made_profit_pct": 29.3
    },
    "L1": {
@@ -99,9 +99,9 @@
     "sold_pct": 57.1
    },
    "27 to 29": {
-    "signings": 686,
+    "signings": 685,
     "per_euro": 0.32,
-    "sold_pct": 43.4
+    "sold_pct": 43.5
    },
    "30 or older": {
     "signings": 343,
@@ -109,8 +109,8 @@
     "sold_pct": 25.1
    }
   },
-  "still_there_or_unknown_pct": 7.0,
-  "signings": 4626
+  "still_there_or_unknown_pct": 6.9,
+  "signings": 4625
  },
  "tm_follows_fee": {
   "deals": 8032,

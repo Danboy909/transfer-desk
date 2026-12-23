@@ -1,5 +1,5 @@
 "use strict";
-const { econ, models, clubs, players, january, market, myths } = window.DATA;
+const { econ, models, clubs, players, january, market, myths, directors } = window.DATA;
 const LEAGUE = { GB1: "Premier League", ES1: "La Liga", IT1: "Serie A", L1: "Bundesliga", FR1: "Ligue 1", NL1: "Eredivisie", PO1: "Liga Portugal", BE1: "Belgian Pro League" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -243,6 +243,60 @@ myths.myths.forEach((r) => chart(`#my-${r.id}`, (w) => {
   return svg(w, 44, L(x(-30), 20, x(30), 20) + L(x(0), 6, x(0), 34, { stroke: C.soft, w: 1.5 }) + L(x(cl(r.lo)), 20, x(cl(r.hi)), 20, { stroke: col, w: 3, cap: "round" }) + `<circle cx="${x(cl(r.pct))}" cy="20" r="7" fill="${col}" stroke="#fff" stroke-width="2"/>` + T(w, 20, Math.abs(r.pct) < 0.5 ? "0%" : sgn(r.pct), { anchor: "end", weight: 700, size: 16 })
     + hit(0, 0, w, 44, `<b>${esc(r.saying)}</b><br>${sgn(r.pct, 1)} (${sgn(r.lo, 1)} to ${sgn(r.hi, 1)})<br>${r.deals.toLocaleString("en")} deals<br>p = ${r.p_corrected < 0.001 ? "under 0.001" : r.p_corrected.toFixed(3)} after correction`));
 }));
+
+/* ---------- sporting directors ---------- */
+const DP = directors.people, DG = directors.group, p100 = (v) => Math.round(v * 100) + "%", who = Object.fromEntries(DP.map((r) => [r.name, r]));
+const nextYears = directors.persistence.next_three_years;
+const DC = directors.same_clubs;
+$("#dir-head").textContent = `${DP.length} famous sporting directors, graded. They’re a bit better than average, but nobody can say which one is best.`;
+$("#dir-intro").textContent = `Each signing is compared with at least 15 similar ones: the same season or close to it, a similar age, price and level of league, but another club. If a signing brought back more per euro than 70% of them, it scores 70%. The average is 50%.`;
+$("#dir-edge").textContent = `Together they score ${p100(DG.average)}, which random stretches match ${DG.p_average < 0.01 ? "less than 1%" : Math.round(DG.p_average * 100) + "%"} of the time. Their clubs also did better with them (${p100(DC.with)}) than without them (${p100(DC.without)}). Part of that is circular, though: directors become famous because their signings worked.`;
+$("#dir-luck").textContent = `Picking a winner is another matter. The highest score is ${p100(DG.best)}. Take ${DP.length} random stretches at random clubs, with the same number of signings, and the highest is typically ${p100(DG.best_of_fakes)}. In ${Math.round(DG.p_best * 100)}% of tries it matches or beats the best real director.`;
+$("#dir-last").textContent = `Clubs don’t keep it up either. Those that bought best up to 2018 were ${Math.abs(nextYears.r) < 0.1 ? "no more likely than anyone else" : "slightly more likely"} to buy well over the next three years.`;
+const swarm = (vals, x, r, gap) => { const put = []; [...vals].sort((a, b) => a.v - b.v).forEach((d) => { const X = x(d.v); let k = 0, y; do { y = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * gap; k++; } while (put.some((q) => Math.hypot(q.X - X, q.y - y) < r * 2 + 1)); put.push({ ...d, X, y }); }); return put; };
+chart("#c-luck", (w) => {
+  const top = w < 620, l = top ? 8 : 190, r = w < 480 ? 5 : 7, x = (v) => l + ((v - 0.3) / 0.42) * (w - l - 12), rowH = top ? 104 : 96, h = rowH * 2 + 30;
+  let s = [0.4, 0.5, 0.6, 0.7].map((t) => L(x(t), 0, x(t), h - 26, { stroke: t === 0.5 ? C.soft : C.grid, dash: t === 0.5 ? "6 4" : "" }) + T(x(t), h - 10, p100(t), { size: 12.5, fill: C.soft, anchor: t === 0.7 ? "end" : "middle" })).join("");
+  [["The directors", DP.map((d) => ({ v: d.score, name: d.name })), C.up], ["Random stretches", DG.example.map((v) => ({ v })), "#8b968f"]].forEach(([label, vals, col], i) => {
+    const y = i * rowH + rowH / 2 + (top ? 10 : 0);
+    s += top ? T(0, i * rowH + 10, label, { weight: 600, halo: C.paper }) : T(0, y, label, { weight: 600 });
+    const mean = vals.reduce((a, d) => a + d.v, 0) / vals.length;
+    s += L(x(mean), y - 36, x(mean), y + 36, { stroke: C.ink, w: 2.5 });
+    swarm(vals, x, r, r).forEach((d) => { s += `<circle cx="${d.X}" cy="${y + d.y}" r="${r}" fill="${col}"${d.name ? ` tabindex="0" role="img" aria-label="${esc(d.name)} ${p100(d.v)}" data-tip="${esc(`<b>${esc(d.name)}</b><br>Beat ${p100(d.v)} of similar signings<br>${who[d.name].signings} signings`)}"` : ""}/>`; });
+  });
+  return svg(w, h, s);
+});
+let dirNow = "Monchi";
+const LABELLED = ["Markus Krösche", "Giovanni Sartori", "Monchi", "Luís Campos", "Michael Edwards", "Giuseppe Marotta", "Piero Ausilio", "Andrea Berta", "Sven Mislintat", "Sebastian Kehl", "Víctor Orta", "Fabio Paratici", "Max Eberl", "Ed Woodward", "Dan Ashworth", "Txiki Begiristain", "Walter Sabatini", "Simon Rolfes"];
+const drawDir = chart("#c-dir", (w) => {
+  const h = Math.min(560, w * 0.86), l = 8, b = 40, X = (v) => l + ((v - 0.43) / 0.17) * (w - l - 12), Y = (v) => h - b - ((v - 0.34) / 0.26) * (h - b - 24), used = [], hitBox = (a) => used.some((q) => a[0] < q[2] && a[2] > q[0] && a[1] < q[3] && a[3] > q[1]);
+  let s = L(X(0.5), 20, X(0.5), h - b, { stroke: C.soft, dash: "6 4" }) + L(l, Y(0.5), w, Y(0.5), { stroke: C.soft, dash: "6 4" });
+  s += T(l, 8, "↑ Signings played more", { size: 12.5, fill: C.soft }) + T(w, h - 14, "Signings brought back more money →", { size: 12.5, fill: C.soft, anchor: "end" });
+  DP.forEach((d) => used.push([X(d.est) - 8, Y(d.play_est) - 8, X(d.est) + 8, Y(d.play_est) + 8]));
+  let names = "", dots = "";
+  [dirNow, ...LABELLED.filter((n) => n !== dirNow)].forEach((n) => {
+    const d = who[n], cx = X(d.est), cy = Y(d.play_est), t = n.split(" ").pop(), tw = t.length * 7.4;
+    const spot = [[cx + 12, cy, "start"], [cx - 12, cy, "end"], [cx, cy - 17, "middle"], [cx, cy + 17, "middle"]].find(([x, y, a]) => { const x0 = a === "start" ? x : a === "end" ? x - tw : x - tw / 2, box = [x0, y - 7, x0 + tw, y + 7]; return x0 > 0 && x0 + tw < w && !hitBox(box) && used.push(box); });
+    if (spot) names += T(spot[0], spot[1], t, { size: 13, anchor: spot[2], weight: n === dirNow ? 700 : 400, halo: C.paper });
+  });
+  DP.filter((d) => d.name !== dirNow).concat(who[dirNow]).forEach((d) => { const on = d.name === dirNow; dots += `<circle class="pick" data-dir="${esc(d.name)}" cx="${X(d.est)}" cy="${Y(d.play_est)}" r="${on ? 9 : 7}" fill="${on ? C.card : C.up}" stroke="${on ? C.ink : C.paper}" stroke-width="2" data-tip="${esc(`<b>${esc(d.name)}</b><br>Money: beat ${p100(d.est)}<br>Playing time: beat ${p100(d.play_est)}`)}"/>`; });
+  return svg(w, h, s + names + dots);
+});
+const deals = (list) => `<ul>${list.map((p) => `<li><span>${esc(p.player)} <small>${p.season}</small></span><span class="n">${m(p.cost)} to ${p.back ? m(p.back) : "nothing"}</span></li>`).join("")}</ul>`;
+function openDir(name) {
+  const d = who[dirNow = name], pd = d.paid, rnd = Math.round(d.beats_stretches * 100);
+  $("#d-pick").value = name; drawDir();
+  $("#d-card").innerHTML = `<h3>${esc(name)}</h3><p class="sub">${d.spells.map((s) => `${esc(s.club)} ${Math.max(2013, s.from)} to ${s.to && s.to <= 2026 ? s.to : "now"}`).join(", ")}</p>
+    <div class="pair"><div><b>${p100(d.est)}</b>beaten on money<br>(${p100(d.lo)} to ${p100(d.hi)})</div><div><b>${p100(d.play_est)}</b>beaten on playing time<br>(${p100(d.play_lo)} to ${p100(d.play_hi)})</div></div>
+    <p>${d.signings} signings for ${m(d.spent_m)}, worth ${m(d.back_m)} in sales and players still there. Similar signings would have brought back ${m(d.similar_m)}.</p>
+    <p>${rnd >= 50 ? `Better on money than ${Math.min(99, rnd)}% of random stretches at other clubs.` : `Worse on money than ${Math.min(99, 100 - rnd)}% of random stretches at other clubs.`} ${d.lo > 0.5 || d.hi < 0.5 ? `That stands out, but among ${DP.length} people one or two will by chance.` : "That’s within what luck can do."}</p>
+    ${pd ? `<p>Fees were ${Math.abs(pd.pct) < 1 ? "about the same as" : `${Math.abs(pd.pct).toFixed(0)}% ${pd.pct > 0 ? "above" : "below"}`} the usual price for the same kind of player${pd.lo < 0 && pd.hi > 0 ? ", which could be chance" : ""} (${pd.n} deals).</p>` : ""}
+    <h4>Best returns</h4>${deals(d.best)}<h4>Weakest returns</h4>${deals(d.worst)}`;
+}
+$("#d-pick").innerHTML = [...DP].sort((a, b) => a.name.localeCompare(b.name)).map((d) => `<option>${esc(d.name)}</option>`).join("");
+$("#d-pick").addEventListener("change", (e) => openDir(e.target.value));
+$("#c-dir").addEventListener("click", (e) => { const t = e.target.closest("[data-dir]"); if (t) openDir(t.dataset.dir); });
+openDir(dirNow);
 
 /* ---------- fund ---------- */
 const F = market.fund, rc = market.resale_check, beat = F.years.filter((y) => y.model_pct > y.pool_pct).length;

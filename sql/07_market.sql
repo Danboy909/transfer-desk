@@ -2,7 +2,7 @@
 -- nothing, so clubs get no credit for showing only their winners.
 CREATE TABLE signing_outcomes AS
 WITH buys AS (
-    SELECT * FROM paid_transfers WHERE season BETWEEN 2021 AND 2024
+    SELECT * FROM paid_transfers WHERE season BETWEEN 2021 AND 2024 AND NOT EXISTS (FROM raw.deaths x WHERE x.player_id = paid_transfers.player_id AND x.club_id = paid_transfers.to_club_id)
 ), exits AS (   -- first real departure; loans out don't count
     SELECT b.transfer_id, x.fee_eur AS exit_fee, x.move_type AS exit_type, x.transfer_date AS exit_date
     FROM buys b JOIN transfers x ON x.player_id = b.player_id AND x.from_club_id = b.to_club_id
@@ -25,7 +25,7 @@ ASOF LEFT JOIN valuations v ON v.player_id = m.player_id AND v.valued_on <= m.ma
 -- time to sell. Undisclosed fees count as nothing, so these returns are slightly too low.
 CREATE TABLE signing_cash AS
 WITH buys AS (
-    SELECT * FROM paid_transfers WHERE season BETWEEN 2013 AND 2020
+    SELECT * FROM paid_transfers WHERE season BETWEEN 2013 AND 2020 AND NOT EXISTS (FROM raw.deaths x WHERE x.player_id = paid_transfers.player_id AND x.club_id = paid_transfers.to_club_id)
 ), sale AS (    -- the club's first sale of the player after buying him
     SELECT b.transfer_id, x.fee_eur, x.transfer_date FROM buys b JOIN transfers x ON x.player_id = b.player_id AND x.from_club_id = b.to_club_id
      AND x.move_type = 'paid' AND x.transfer_date > b.transfer_date

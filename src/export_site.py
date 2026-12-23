@@ -19,7 +19,15 @@ for w in json.loads((ROOT / "predictions" / "watchlist.json").read_text()):
 january = {"fixed_on": "23 December 2026", "players": meta["players"], "replay": meta["replay_of_past_januaries"], "repo": REPO,
            "watchlist": sorted(watch, key=lambda w: -w["fee"])}
 
-data = {"myths": read("myths"), "market": read("market"), "january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
+graded = read("directors")
+years = {}
+for r in graded["spells"]:
+    years.setdefault(r["name"], []).append({"club": r["club"], "from": r["from"], "to": r["to"]})
+KEEP = ["name", "signings", "score", "est", "lo", "hi", "beats_stretches", "play_est", "play_lo", "play_hi", "spent_m", "back_m", "similar_m", "paid", "best", "worst"]
+directors = {**{k: graded[k] for k in ("signings", "persistence", "group", "same_clubs", "travel", "floor_m")}, "moved": len(graded["moves"]),
+             "people": [{**{k: p[k] for k in KEEP}, "spells": years[p["name"]]} for p in graded["people"]]}
+
+data = {"directors": directors, "myths": read("myths"), "market": read("market"), "january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
 text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 (ROOT / "site" / "data.js").write_text("window.DATA=" + text + ";\n")
 print(f"site/data.js {len(text) / 1e3:.0f} KB")

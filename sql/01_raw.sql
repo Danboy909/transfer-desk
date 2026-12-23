@@ -7,6 +7,8 @@ CREATE TABLE raw.games             AS FROM read_csv_auto('data/raw/games.csv.gz'
 CREATE TABLE raw.appearances       AS FROM read_csv_auto('data/raw/appearances.csv.gz');
 CREATE TABLE raw.player_valuations AS FROM read_csv_auto('data/raw/player_valuations.csv.gz');
 CREATE TABLE raw.transfers         AS FROM read_csv_auto('data/raw/transfers.csv.gz');
+-- Players who died while under contract. Their signings are left out wherever the study asks what a club got back.
+CREATE TABLE raw.deaths            AS FROM read_csv('data/ref/deaths.csv', header = true);
 CREATE TABLE raw.english_clubs     AS FROM read_csv('data/ref/english_clubs.csv', header = true, delim = '|');
 
 -- Extra sources, tidied by src/sources.py

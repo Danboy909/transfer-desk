@@ -40,6 +40,17 @@ Same buying club, same kind of player, same contract and market value: is the fe
 | January is a seller's market | No sign of it (−3%, 95% CI −11% to +5%). A cruder contract control had shown −17%, because January sales have half a year less left. |
 | Replacing a sold star, deadline week, league rivals, left-footers, English players at English clubs | No sign of any premium: all between −1% and +1%. |
 
+## Sporting directors, graded
+
+39 well-known people who ran recruitment, each signing compared with at least 15 similar ones at other clubs. The list and rules were [committed](data/ref/README.md) before any result was computed. The group comparisons, the random-stretch test and the playing-time score were added after seeing the first results.
+
+| Question | Result |
+| --- | --- |
+| Are they better than average? | As a group, slightly. Their signings beat 53% of similar ones on money returned; random stretches at random clubs match that less than 1% of the time. |
+| Is it them or their clubs? | The same 34 clubs scored 54% with them and 48% without (gap 6 points, 95% CI 3 to 9). Partly circular: people become well known because their signings worked. |
+| Who is the best? | Can't be told. The highest score is 68%, and the highest of 39 random stretches is typically 64%. Nobody stands out from random stretches after correcting for 39 tests. |
+| Do clubs keep it up? | No sign of it. Results up to 2018 say nothing about the next three years (correlation −0.01, 95% CI −0.20 to 0.18). |
+
 ## Forecasts for January 2027
 
 Before the January 2027 window opened, this project fixed a fee forecast for all 2,370 players, along with the scoring rules. They will be scored in February, whatever the result: [predictions/](predictions/README.md).
@@ -53,6 +64,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/models.py         # valuation models and backtests (~30 s)
 .venv/bin/python src/market.py         # fund backtest, club trading, money flows
 .venv/bin/python src/myths.py          # nine transfer myths
+.venv/bin/python src/directors.py      # sporting directors, skill or luck
 .venv/bin/python src/export_site.py    # refresh the website's data
 .venv/bin/python -m pytest             # data and result checks
 ```
@@ -75,6 +87,9 @@ LightGBM on a Mac may need `brew install libomp`.
 | `src/econometrics.py` | Regressions on ln(fee), clustered by buying club, with robustness checks |
 | `src/models.py` | LightGBM valuation, season-by-season testing, SHAP breakdowns, club ranking |
 | `src/myths.py` | Nine transfer myths, each tested the same way |
+| `sql/08_signing_value.sql` | What each signing cost, brought back and played |
+| `src/peers.py`, `src/directors.py` | Compares each signing with similar ones, then grades sporting directors against luck |
+| `data/ref/` | Hand-made reference files with sources: directors and their dates, players who died under contract |
 | `src/market.py` | Fund backtest against random picks, resale check, club trading, big-league premium |
 | `src/predict_january.py`, `src/score_january.py` | Makes the January 2027 forecasts, then scores them |
 | `site/` | Static website, no server needed |
@@ -95,5 +110,6 @@ LightGBM on a Mac may need `brew install libomp`.
 - **Loans** are recorded as a fee of 0. The second log names them; otherwise a zero-fee move that is later reversed is labelled a loan.
 - **Prior market value** is the last valuation at least 30 days before the deal.
 - **Performance data is minutes, goals and assists**, plus the ratings above. There is no expected-goals or tackling data.
+- **Players who died while under contract** (five signings) are left out of every measure of what a club got back.
 - **Undisclosed fees** are excluded, and are more common in the smaller leagues.
 - **These are associations, not causal effects.**
