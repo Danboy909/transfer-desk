@@ -1,0 +1,98 @@
+{
+ "signings": 906,
+ "clubs": 34,
+ "edge": {
+  "money_back": {
+   "n": 906,
+   "r": 0.018,
+   "lo": -0.04,
+   "hi": 0.076
+  },
+  "minutes": {
+   "n": 876,
+   "r": -0.015,
+   "lo": -0.09,
+   "hi": 0.062
+  }
+ },
+ "tm_edge": {
+  "money_back": {
+   "n": 896,
+   "r": 0.019,
+   "lo": -0.049,
+   "hi": 0.096
+  },
+  "minutes": {
+   "n": 866,
+   "r": 0.016,
+   "lo": -0.08,
+   "hi": 0.111
+  }
+ },
+ "resale_edge": {
+  "money_back": {
+   "n": 906,
+   "r": 0.017,
+   "lo": -0.039,
+   "hi": 0.072
+  },
+  "minutes": {
+   "n": 876,
+   "r": -0.004,
+   "lo": -0.089,
+   "hi": 0.082
+  }
+ },
+ "same_deals": {
+  "edge": {
+   "n": 896,
+   "r": 0.019,
+   "lo": -0.039,
+   "hi": 0.074
+  },
+  "tm_edge": {
+   "n": 896,
+   "r": 0.019,
+   "lo": -0.052,
+   "hi": 0.096
+  },
+  "resale_edge": {
+   "n": 896,
+   "r": 0.018,
+   "lo": -0.033,
+   "hi": 0.068
+  }
+ },
+ "thirds": {
+  "dear": {
+   "n": 302,
+   "beat_peers_pct": 48.5,
+   "back_per_euro": 0.54,
+   "minutes_vs_peers_pct": 51.1,
+   "median_fee_m": 22.6
+  },
+  "middle": {
+   "n": 302,
+   "beat_peers_pct": 47.9,
+   "back_per_euro": 0.82,
+   "minutes_vs_peers_pct": 49.8,
+   "median_fee_m": 17.0
+  },
+  "cheap": {
+   "n": 302,
+   "beat_peers_pct": 49.3,
+   "back_per_euro": 0.97,
+   "minutes_vs_peers_pct": 50.9,
+   "median_fee_m": 7.8
+  }
+ },
+ "share_worth_the_fee_pct": 30.0,
+ "totals_m": {
+  "fee": 18250,
+  "results": 3954,
+  "wages": 3581,
+  "resale": 9680,
+  "worth": 10053,
+  "really_back": 12954
+ }
+}

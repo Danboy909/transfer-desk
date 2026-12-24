@@ -1,0 +1,96 @@
+{
+ "cases": {
+  "base": {
+   "fee_m": 18337,
+   "results_m": 4012,
+   "wages_m": 3622,
+   "resale_m": 9725,
+   "points": 972,
+   "worth_per_euro": 0.55,
+   "earned_per_point_m": 4.1,
+   "needed_per_point_m": 12.6
+  },
+  "5% discount rate": {
+   "fee_m": 18337,
+   "results_m": 4674,
+   "wages_m": 3966,
+   "resale_m": 11182,
+   "points": 1068,
+   "worth_per_euro": 0.65,
+   "earned_per_point_m": 4.4,
+   "needed_per_point_m": 10.4
+  },
+  "15% discount rate": {
+   "fee_m": 18337,
+   "results_m": 3478,
+   "wages_m": 3325,
+   "resale_m": 8511,
+   "points": 890,
+   "worth_per_euro": 0.47,
+   "earned_per_point_m": 3.9,
+   "needed_per_point_m": 14.8
+  },
+  "Wages a quarter lower": {
+   "fee_m": 18337,
+   "results_m": 4012,
+   "wages_m": 2716,
+   "resale_m": 9725,
+   "points": 972,
+   "worth_per_euro": 0.6,
+   "earned_per_point_m": 4.1,
+   "needed_per_point_m": 11.7
+  },
+  "European money doubled": {
+   "fee_m": 18337,
+   "results_m": 5163,
+   "wages_m": 3622,
+   "resale_m": 9725,
+   "points": 972,
+   "worth_per_euro": 0.61,
+   "earned_per_point_m": 5.3,
+   "needed_per_point_m": 12.6
+  },
+  "Compared with the fringe player, not the backup": {
+   "fee_m": 18337,
+   "results_m": 6616,
+   "wages_m": 3622,
+   "resale_m": 9725,
+   "points": 1647,
+   "worth_per_euro": 0.69,
+   "earned_per_point_m": 4.0,
+   "needed_per_point_m": 7.4
+  },
+  "Every signing plays 80% of minutes": {
+   "fee_m": 18337,
+   "results_m": 5586,
+   "wages_m": 3622,
+   "resale_m": 9725,
+   "points": 1361,
+   "worth_per_euro": 0.64,
+   "earned_per_point_m": 4.1,
+   "needed_per_point_m": 9.0
+  }
+ },
+ "parts": {
+  "minutes_first_season": {
+   "n": 648,
+   "r": 0.34,
+   "forecast": 0.43,
+   "real": 0.44
+  },
+  "rating_first_season": {
+   "n": 645,
+   "r": 0.92,
+   "old_rating_r": 0.88,
+   "forecast": 75.2,
+   "real": 76.1
+  },
+  "money_back": {
+   "n": 696,
+   "r": 0.34,
+   "fee_r": 0.35,
+   "forecast_m": 13.8,
+   "real_m": 11.2
+  }
+ }
+}

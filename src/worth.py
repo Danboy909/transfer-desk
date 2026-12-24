@@ -49,7 +49,7 @@ def goals_per_rating_point(c):
 def tables(c):
     t = c.execute("""WITH s AS (SELECT season, home_club_id AS club, home_club_goals AS f, away_club_goals AS a FROM raw.games WHERE competition_id = 'GB1'
                      UNION ALL SELECT season, away_club_id, away_club_goals, home_club_goals FROM raw.games WHERE competition_id = 'GB1')
-                     SELECT season, club, sum(CASE WHEN f > a THEN 3 WHEN f = a THEN 1 ELSE 0 END)::DOUBLE AS pts, sum(f - a)::DOUBLE AS gd, sum(f) AS gf FROM s GROUP BY ALL""").df()
+                     SELECT season, club, sum(CASE WHEN f > a THEN 3 WHEN f = a THEN 1 ELSE 0 END)::DOUBLE AS pts, sum(f - a)::DOUBLE AS gd, sum(f) AS gf FROM s GROUP BY ALL ORDER BY season, club""").df()
     t["pos"] = t.sort_values(["pts", "gd", "gf"], ascending=False).groupby("season").cumcount() + 1
     prev = t[["season", "club", "pts"]].assign(season=t.season + 1).rename(columns={"pts": "prev"})
     t = t.merge(prev, how="left", on=["season", "club"])
@@ -141,13 +141,13 @@ def rating_steps(c):
 
 def season_steps(c, levels):
     """How ratings changed from one autumn to the next, given the season played in between."""
-    d = c.execute("""WITH m AS (SELECT season, player_id, sum(minutes) AS minutes, sum(goals + assists) AS ga, arg_max(club_id, minutes) AS club_id FROM (
+    d = c.execute("""WITH m AS (SELECT season, player_id, sum(minutes) AS minutes, sum(goals + assists) AS ga, arg_max(club_id, minutes + club_id / 1e9) AS club_id FROM (
                 SELECT g.season, a.player_id, a.player_club_id AS club_id, sum(a.minutes_played) AS minutes, sum(a.goals) AS goals, sum(a.assists) AS assists
                 FROM raw.appearances a JOIN raw.games g USING (game_id) WHERE a.competition_id NOT IN ('FIWC', 'AFCN') GROUP BY ALL) GROUP BY ALL)
         SELECT a.season, a.ov, a.pot - a.ov AS gap, b.ov - a.ov AS d, date_diff('day', p.date_of_birth, make_date(a.season, 9, 1)) / 365.25 AS age, m.minutes / 3420.0 AS before,
                CASE WHEN p.position = 'Goalkeeper' THEN 0 ELSE 90.0 * m.ga / greatest(m.minutes, 900) END AS ga90, m.club_id
         FROM er a JOIN er b ON b.player_id = a.player_id AND b.season = a.season + 1 JOIN players p ON p.player_id = a.player_id JOIN m ON m.player_id = a.player_id AND m.season = a.season
-        WHERE a.pot IS NOT NULL AND p.date_of_birth IS NOT NULL AND m.minutes > 0""").df()
+        WHERE a.pot IS NOT NULL AND p.date_of_birth IS NOT NULL AND m.minutes > 0 ORDER BY a.season, a.player_id""").df()
     d["s1"] = d.season + 1
     return d.merge(levels[["season", "club_id", "first11"]].rename(columns={"season": "s1"}), on=["s1", "club_id"], how="inner")
 
@@ -158,7 +158,7 @@ def club_levels(c):
                 SELECT g.season, a.player_club_id AS club_id, a.player_id, sum(a.minutes_played) AS m FROM raw.appearances a JOIN raw.games g USING (game_id)
                 JOIN leagues l ON l.league_id = g.competition_id AND l.tier <> 'Other' GROUP BY ALL) a LEFT JOIN er r ON r.player_id = a.player_id AND r.season = a.season)
             SELECT season + 1 AS season, club_id, avg(ov) FILTER (k <= 11) AS first11, avg(ov) FILTER (k BETWEEN 12 AND 18) AS backup,
-                   coalesce(avg(ov) FILTER (k BETWEEN 19 AND 25), backup - 3) AS fringe FROM s GROUP BY ALL HAVING count(ov) FILTER (k <= 18) >= 12""").df()
+                   coalesce(avg(ov) FILTER (k BETWEEN 19 AND 25), backup - 3) AS fringe FROM s GROUP BY ALL HAVING count(ov) FILTER (k <= 18) >= 12 ORDER BY season, club_id""").df()
 
 
 def minutes_history(c, levels):
@@ -169,7 +169,7 @@ def minutes_history(c, levels):
         LEFT JOIN (SELECT g.season, a.player_id, a.player_club_id, sum(a.minutes_played) AS minutes FROM raw.appearances a JOIN raw.games g USING (game_id) JOIN leagues l ON l.league_id = g.competition_id AND l.tier <> 'Other' GROUP BY ALL) m
                ON m.player_id = b.player_id AND m.season = b.season + y.k AND m.player_club_id = b.to_club_id
         WHERE b.season >= 2014 AND b.season + y.k <= 2025 AND NOT f.is_winter AND NOT EXISTS (FROM transfers x WHERE x.player_id = b.player_id AND x.from_club_id = b.to_club_id
-               AND x.transfer_date > b.transfer_date AND x.transfer_date < make_date(b.season + y.k + 1, 5, 1))""").df()
+               AND x.transfer_date > b.transfer_date AND x.transfer_date < make_date(b.season + y.k + 1, 5, 1)) ORDER BY b.transfer_id, y.k""").df()
     d = d.merge(levels, on=["season", "club_id"])
     d["edge"] = d.ov - d.first11
     return d.fillna({"before": 0.0}).dropna(subset=["edge", "age"])
@@ -287,7 +287,7 @@ def value_season(s, d, L):
     gap = gap2.predict(x).to_numpy().reshape(n, DRAWS).clip(0)
     fees, exits = L["fees"][L["fees"].season < s], L["exits"][L["exits"].season < s]
     fm = fee_design().fit(fees, fees.y)
-    lm = LogisticRegression(C=1e3, max_iter=1000).fit(exits[["age", "ov"]] - [27, 75], exits.paid)
+    lm = LogisticRegression(max_iter=1000).fit(exits[["age", "ov"]] - [27, 75], exits.paid)
     out_age = np.repeat(d.age.to_numpy() + HOLD, DRAWS)
     x = pd.DataFrame({"ov": ov.ravel().clip(fees.ov.min(), fees.ov.quantile(.999)), "gap": gap.ravel(), "age": out_age.clip(fees.age.min(), fees.age.quantile(.999)), "years_left": 2.0, "pl": 1,
                       "position": np.repeat(d.position.to_numpy(), DRAWS), "season": fees.season.max()})

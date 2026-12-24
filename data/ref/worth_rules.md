@@ -45,3 +45,9 @@ A player's own with-and-without record was tested and dropped: it did not predic
 ## The twelve examples
 
 Chosen for being well known, both hits and misses, not for their valuation: Pogba (2016), Salah and Van Dijk (2017), Pépé and Bruno Fernandes (2019), Grealish and Lukaku (2021), Haaland and Antony (2022), Caicedo, Rice and Palmer (2023).
+
+## Result, added after the test
+
+**It failed.** On 906 signings the rank correlation between the edge and money back against similar signings was 0.02 (95% range −0.04 to 0.08). Transfermarkt's value divided by the fee did no better (0.02), and nor did resale alone. The value is useful for showing where the money in a deal has to come from. It does not pick bargains.
+
+After the test, two things changed that do not affect the method: ties are now broken the same way on every run, and `src/worth_sense.py` was added to vary the assumptions.
