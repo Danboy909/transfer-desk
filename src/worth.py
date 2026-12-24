@@ -258,7 +258,7 @@ def value_season(s, d, L):
     scale = L["scale"][min(s, 2025)] * 52 / 1e6 * np.exp(wm.resid).mean()
     def pay(o, a):
         return np.exp(wm.predict(pd.DataFrame({"overall": o, "age": a, "ln_club": ln_club})).to_numpy()) * scale
-    results, wages, minutes = np.zeros((n, DRAWS)), np.zeros(n), []
+    results, wages, minutes, ratings = np.zeros((n, DRAWS)), np.zeros(n), [], []
     paid = pay(now_rating, d.age.to_numpy())
     # The signing joins the payroll and the last man in the squad leaves it
     extra_pay = np.maximum(paid - pay(fringe, np.full(n, 26.0)), 0)
@@ -280,6 +280,7 @@ def value_season(s, d, L):
         results += (expected_money(base[:, None] + extra, sd, curve) - before[:, None]) / (1 + RATE) ** (k + 1)
         wages += extra_pay / (1 + RATE) ** (k + 1)
         minutes.append(share.mean(1))
+        ratings.append(ov.mean(1))
         points.append(extra.mean(1))
     # one more year of development, then sold with two years left on a five-year contract
     x = pd.DataFrame({"age": np.repeat(d.age.to_numpy() + HOLD - 1, DRAWS).clip(15.1, 44.9), "gap": gap.ravel(), "ov": ov.ravel()})
@@ -298,7 +299,7 @@ def value_season(s, d, L):
     need = d.fee.to_numpy() + wages - resale.mean(1)
     pts = sum(p / (1 + RATE) ** (k + 1) for k, p in enumerate(points))
     lo, hi = np.quantile(total, [.1, .9], axis=1)
-    return d.assign(club_points=base, backup=backup, rating_now=now_rating, minutes_share=np.mean(minutes, 0), points=np.mean(points, 0), results=results.mean(1), wages=wages, wage_year=paid, resale=resale.mean(1),
+    return d.assign(club_points=base, spread=sd, point_rate=L["goals"][s] * 38 * pts_goal / 11, backup=backup, rating_now=now_rating, rating_avg=np.mean(ratings, 0), minutes_share=np.mean(minutes, 0), points=np.mean(points, 0), results=results.mean(1), wages=wages, wage_year=paid, resale=resale.mean(1),
                     worth=total.mean(1), lo=lo, hi=hi, points_total=pts, need=need, euro_per_point=(expected_money(base + 1, sd, curve) - before))
 
 
@@ -315,7 +316,7 @@ def main():
     print(f"{len(d)} signings, {d.ov.notna().sum()} with a rating")
     d = d[d.ov.notna() & d.club_id.isin(L["tables"].club)]
     out = pd.concat([value_season(s, g.reset_index(drop=True), L) for s, g in d.groupby("season")])
-    out.round(3).to_csv(ROOT / "data" / "worth.csv", index=False)
+    out.round(4).to_csv(ROOT / "data" / "worth.csv", index=False)
     print({k: round(v, 3) for k, v in L["goals"].items()}, L["scale"].round(2).to_dict())
     return out
 

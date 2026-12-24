@@ -40,6 +40,16 @@ Same buying club, same kind of player, same contract and market value: is the fe
 | January is a seller's market | No sign of it (−3%, 95% CI −11% to +5%). A cruder contract control had shown −17%, because January sales have half a year less left. |
 | Replacing a sold star, deadline week, league rivals, left-footers, English players at English clubs | No sign of any premium: all between −1% and +1%. |
 
+## What would you have to believe?
+
+A discounted cash flow for 1,048 Premier League signings: prize money from extra points, plus resale, minus extra wages, over three seasons. It uses only what was known on the day and no Transfermarkt values.
+
+- An extra league point earned about €4m in prize and European money. For the fees to pay off it would need to earn about €13m, and the gap stays between two and four times under every assumption tried.
+- **It doesn't pick bargains.** The rules were published before the test. On 906 signings, the ones that looked cheap did no better than similar signings that looked expensive (rank correlation 0.02, 95% range −0.04 to 0.08).
+- **Fame couldn't be priced.** Wikipedia views and commercial income both follow the size of the club, so the planned estimate was dropped.
+
+The site turns it into sliders for twelve well-known deals. Rules and failures: [`data/ref/worth_rules.md`](data/ref/worth_rules.md).
+
 ## Sporting directors, graded
 
 39 well-known people who ran recruitment, each signing compared with at least 15 similar ones at other clubs. The list and rules were [committed](data/ref/README.md) before any result was computed. The group comparisons, the random-stretch test and the playing-time score were added after seeing the first results.
@@ -67,6 +77,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/market.py         # fund backtest, club trading, money flows
 .venv/bin/python src/myths.py          # nine transfer myths
 .venv/bin/python src/directors.py      # sporting directors, skill or luck
+.venv/bin/python src/worth.py && .venv/bin/python src/worth_check.py && .venv/bin/python src/worth_sense.py   # cash-flow value, its test, other assumptions
+.venv/bin/python src/worth_fame.py && .venv/bin/python src/worth_page.py   # needs src/fame.py first, which takes hours: Wikipedia limits anonymous scripts
 .venv/bin/python src/live_january.py rehearse && .venv/bin/python src/live_january.py build   # January scoreboard
 .venv/bin/python src/export_site.py    # refresh the website's data
 .venv/bin/python -m pytest             # data and result checks
@@ -92,6 +104,7 @@ LightGBM on a Mac may need `brew install libomp`.
 | `src/myths.py` | Nine transfer myths, each tested the same way |
 | `sql/08_signing_value.sql` | What each signing cost, brought back and played |
 | `src/peers.py`, `src/directors.py` | Compares each signing with similar ones, then grades sporting directors against luck |
+| `src/worth*.py`, `src/fame.py` | Cash-flow value of a signing, its test, and the numbers behind the sliders |
 | `data/ref/` | Hand-made reference files with sources: directors and their dates, players who died under contract |
 | `src/market.py` | Fund backtest against random picks, resale check, club trading, big-league premium |
 | `src/predict_january.py`, `src/score_january.py` | Makes the January 2027 forecasts, then scores them |

@@ -28,7 +28,7 @@ KEEP = ["name", "signings", "score", "est", "lo", "hi", "beats_stretches", "play
 directors = {**{k: graded[k] for k in ("signings", "persistence", "group", "same_clubs", "travel", "floor_m")}, "moved": len(graded["moves"]),
              "people": [{**{k: p[k] for k in KEEP}, "spells": years[p["name"]]} for p in graded["people"]]}
 
-data = {"directors": directors, "myths": read("myths"), "market": read("market"), "january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
+data = {"believe": read("worth_page"), "directors": directors, "myths": read("myths"), "market": read("market"), "january": january, "econ": read("econometrics"), "models": read("models"), "clubs": read("clubs"), "players": read("players")}
 text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 (ROOT / "site" / "data.js").write_text("window.DATA=" + text + ";\n")
 print(f"site/data.js {len(text) / 1e3:.0f} KB")

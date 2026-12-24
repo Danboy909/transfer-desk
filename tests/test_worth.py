@@ -83,3 +83,16 @@ def test_fame_ceiling_is_marked_unusable_and_growth_adds_up():
     for x in r["showcase"]:
         paid = x["growth_needed_pct"] / 100 * x["income"] * (1 / 1.1 + 1 / 1.1 ** 2 + 1 / 1.1 ** 3)
         assert paid == pytest.approx(max(x["fee"] - x["worth"], 0), abs=0.6)
+
+
+def test_page_numbers_match_the_full_model():
+    """The sliders use one average path instead of 400 random ones. They must land close to the full model."""
+    r = json.loads((ROOT / "results" / "worth_page.json").read_text())
+    ann = sum(1 / (1 + r["rate"]) ** k for k in (1, 2, 3))
+    assert len(r["deals"]) == 12 and r["years"] == 3
+    for x in r["deals"]:
+        e = x["expected"]
+        gain = np.interp(max(0, e["rating"] - x["backup"]) * e["share"] * x["rate"], np.arange(len(x["gain"])) * r["step"], x["gain"])
+        assert gain * ann - x["wages"] + e["resale"] / 1.1 ** 3 == pytest.approx(x["model"]["worth"], abs=2)
+        assert x["gain"][0] == 0 and (np.diff(x["gain"]) >= 0).all()
+        assert 0 <= x["real"]["share"] <= 1 and 60 < x["real"]["rating"] < 95

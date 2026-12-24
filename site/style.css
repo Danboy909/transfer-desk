@@ -66,6 +66,9 @@ details{margin-top:8px;font-size:.92rem}summary{cursor:pointer;color:var(--soft)
 .build{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
 .b-form{display:grid;gap:16px;margin:24px 0}.b-form label{display:grid;grid-template-columns:auto 1fr;column-gap:8px;row-gap:6px;font-weight:500}.b-form output{font-weight:800}
 .b-form input[type=range]{grid-column:1/-1;width:100%;height:24px;padding:0;accent-color:var(--card);background:none;border:0}.b-form select{grid-column:1/-1}.b-form .check{grid-template-columns:18px 1fr;align-items:center}
+.b-form.believe{margin:0;gap:20px}.believe input[type=range]{accent-color:var(--grass)}.believe .note{margin:0}#w-card h4{margin-top:22px}#believe .after{margin-top:44px}#w-live{display:none}
+@media(max-width:900px){#w-live{display:block;position:sticky;bottom:0;margin:0;padding:10px 0;background:var(--paper);border-top:3px solid var(--grass);font-weight:700}}
+#w-card .chart{margin-top:14px}
 .totals{display:flex;gap:28px;font-size:.9rem}.totals b{display:block;font-size:2rem;font-stretch:80%;font-weight:800;line-height:1.1}
 .field{position:relative;aspect-ratio:100/118;max-width:600px;width:100%;justify-self:end}.field svg{position:absolute;inset:0;width:100%;height:100%}
 .man{position:absolute;transform:translate(-50%,-50%);width:26%;display:flex;justify-content:center}
