@@ -1,5 +1,5 @@
 "use strict";
-const { econ, models, clubs, players, january, market, myths, directors } = window.DATA;
+const { econ, models, clubs, players, january, market, myths, directors, believe } = window.DATA;
 const LEAGUE = { GB1: "Premier League", ES1: "La Liga", IT1: "Serie A", L1: "Bundesliga", FR1: "Ligue 1", NL1: "Eredivisie", PO1: "Liga Portugal", BE1: "Belgian Pro League" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -414,6 +414,63 @@ $("#club-toggle").addEventListener("click", (e) => { const b = e.target.closest(
 $("#c-league").addEventListener("change", drawClubs);
 
 /* ---------- method ---------- */
+/* ---------- what would you have to believe? ---------- */
+const signed = believe.deals, disc = (k) => 1 / (1 + believe.rate) ** k, annuity = disc(1) + disc(2) + disc(3);
+const belief = { i: Math.max(0, signed.findIndex((d) => d.player === "Virgil van Dijk")), rating: 0, share: 0, resale: 0, income: 0 };
+const deal = () => signed[belief.i];
+const pays = (d, b) => {
+  const at = Math.min(d.gain.length - 1, (Math.max(0, b.rating - d.backup) * b.share * d.rate) / believe.step), lo = Math.floor(at), hi = Math.min(d.gain.length - 1, lo + 1);
+  const results = (d.gain[lo] + (d.gain[hi] - d.gain[lo]) * (at - lo)) * annuity, income = d.income * (b.income / 100) * annuity, resale = b.resale * disc(3);
+  return { points: at * believe.step, results, income, resale, wages: d.wages, worth: results + income + resale - d.wages };
+};
+const needs = (d, b) => {   // move one belief, keep the others
+  const short = d.fee - pays(d, b).worth, top = pays(d, { ...b, rating: 99 }).worth >= d.fee;
+  let lo = 40, hi = 99;
+  for (let k = 0; k < 40; k++) { const mid = (lo + hi) / 2; if (pays(d, { ...b, rating: mid }).worth >= d.fee) hi = mid; else lo = mid; }
+  return { resale: b.resale + short / disc(3), income: b.income + (100 * short) / (d.income * annuity), rating: top ? hi : null };
+};
+const num1 = (x) => x.toFixed(1).replace(/\.0$/, "");
+const money0 = (x) => (Math.round(x) < 0 ? "−" : "") + "€" + Math.abs(Math.round(x)) + "m";
+const drawBelief = chart("#c-believe", (w) => {
+  const d = deal(), v = pays(d, belief), lw = Math.min(150, w * 0.4), right = 52, row = 34;
+  const rows = [["Prize money", 0, v.results, C.up], ["Commercial", v.results, v.results + v.income, C.up], ["Resale today", v.results + v.income, v.results + v.income + v.resale, C.up], ["Extra wages", v.worth, v.worth + v.wages, C.down], ["Total worth", Math.min(0, v.worth), Math.max(0, v.worth), C.ink]];
+  const min = Math.min(0, v.worth) * 1.05, max = Math.max(d.fee * 1.12, (v.worth + v.wages) * 1.04), x = (q) => lw + ((q - min) / (max - min)) * (w - lw - right), h = rows.length * row + 26;
+  let s = L(x(0), 0, x(0), h - 24, { stroke: C.soft });
+  rows.forEach(([name, a, b, color], i) => {
+    const y = i * row + row / 2, value = i === 3 ? -v.wages : i === 4 ? v.worth : b - a;
+    s += T(0, y, name, { weight: i === 4 ? 700 : 400 }) + (b - a > 0.005 ? `<rect x="${x(a)}" y="${y - 9}" width="${Math.max(1.5, x(b) - x(a))}" height="18" fill="${color}"/>` : "") + T(w, y, money0(value), { anchor: "end", weight: 600 });
+  });
+  s += L(x(d.fee), 0, x(d.fee), h - 24, { stroke: C.ink, w: 2, dash: "5 4" }) + T(x(d.fee), h - 10, `Fee ${money0(d.fee)}`, { anchor: x(d.fee) > w - 60 ? "end" : "middle", size: 13, weight: 600 });
+  return svg(w, h, s);
+});
+const seasonName = (s) => `${s}/${String((s + 1) % 100).padStart(2, "0")}`;
+function showBelief() {
+  const d = deal(), v = pays(d, belief), n = needs(d, belief), over = v.worth - d.fee;
+  $("#w-rating-out").textContent = num1(belief.rating); $("#w-share-out").textContent = Math.round(belief.share * 100) + "%"; $("#w-resale-out").textContent = money0(belief.resale); $("#w-income-out").textContent = `+${num1(belief.income)}%`;
+  document.querySelectorAll("#w-preset button").forEach((b) => b.setAttribute("aria-pressed", ["rating", "share", "resale"].every((k) => belief[k] === d[b.dataset.v][k]) && belief.income === 0));
+  $("#w-verdict").textContent = Math.abs(over) < 0.5 ? "The fee just breaks even" : over > 0 ? `The fee pays off, with ${money0(over)} to spare` : `The fee falls ${money0(-over)} short`;
+  $("#w-live").textContent = $("#w-verdict").textContent;
+  $("#w-sum").textContent = `${d.player} adds ${num1(v.points)} league points a season in this version, worth ${money0(v.results)} in prize money over three years.`;
+  $("#w-need-head").textContent = over >= 0 ? "Change just one, and it still pays off down to" : "Change just one, and to pay off you need";
+  const pct = Math.max(0, n.income);
+  $("#w-need").innerHTML = [["Resale price", n.resale <= 0 ? "nothing at all" : money0(n.resale)], ["EA rating", n.rating === null ? "no rating is enough" : over >= 0 && n.rating <= d.backup ? "any rating" : num1(n.rating)], ["Extra commercial income", `+${num1(pct)}% a year`]].map(([a, b]) => `<li><span>${a}</span><b>${b}</b></li>`).join("");
+  const r = d.real;
+  $("#w-about").textContent = `Joined ${d.club} in ${d.winter ? "the winter of " : ""}${seasonName(d.season)} for ${money0(d.fee)}, aged ${Math.floor(d.age)}. Points only count above the club’s usual backup, rated ${Math.round(d.backup)}. “What really happened” is his average rating and minutes over ${r.seasons}, and ${r.sold ? `the ${money0(r.resale)} he was sold for` : `the ${money0(r.resale)} Transfermarkt valued him at three years on, as he hadn’t been sold`}.`;
+  drawBelief();
+}
+const preset = (k) => { Object.assign(belief, { rating: deal()[k].rating, share: deal()[k].share, resale: deal()[k].resale, income: 0 }); $("#w-rating").value = belief.rating; $("#w-share").value = belief.share * 100; $("#w-resale").value = belief.resale; $("#w-income").value = 0; showBelief(); };
+$("#w-pick").innerHTML = signed.map((d, i) => `<option value="${i}">${esc(d.player)}, ${esc(d.club)}, ${seasonName(d.season)} (${money0(d.fee)})</option>`).join("");
+$("#w-pick").value = belief.i;
+$("#w-pick").addEventListener("change", (e) => { belief.i = +e.target.value; preset("expected"); });
+$("#w-preset").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) preset(b.dataset.v); });
+for (const k of ["rating", "share", "resale", "income"]) $(`#w-${k}`).addEventListener("input", (e) => { belief[k] = k === "share" ? e.target.value / 100 : +e.target.value; showBelief(); });
+$("#w-form").addEventListener("submit", (e) => e.preventDefault());
+preset("expected");
+const paidOff = signed.filter((d) => pays(d, { ...d.real, income: 0 }).worth >= d.fee).map((d) => d.player.split(" ").pop()), WORDS = ["None", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
+$("#w-point").textContent = `Across the league’s signings from 2016/17 to 2024/25, an extra point earned about €${believe.point.earned.toFixed(0)}m. For the fees to pay off it would need to earn about €${believe.point.needed.toFixed(0)}m. The gap stayed between ${Math.round(believe.point.ratio[0])} and ${Math.round(believe.point.ratio[1])} times whichever assumptions we tried. Even with hindsight, ${WORDS[paidOff.length].toLowerCase()} of these ${WORDS[signed.length].toLowerCase()} deals paid off: ${paidOff.slice(0, -1).join(", ")} and ${paidOff.at(-1)}.`;
+$("#w-test").textContent = `We wrote down the rules, then tested the starting values on ${believe.signings} signings. The ones that looked cheap did no better than similar signings that looked expensive. So use this to question a fee, not to choose a player.`;
+$("#w-note").innerHTML = `Future money is discounted at ${believe.rate * 100}% a year. Ticket sales and sponsorship that grow with winning are left out, so real deals are worth somewhat more than shown. Wages are estimates scaled to clubs’ accounts and stay as expected on the day. Some prize and European money is averaged. Commercial income is known for 2016/17 and scaled up from there. The twelve deals were picked for being famous, so they aren’t typical. <a href="${january.repo}/blob/main/data/ref/worth_rules.md">Full rules, and what failed</a>.`;
+
 const ft = models.fee_test_2025_26, pt = models.player_tests["2025/26"];
 $("#t-acc tbody").innerHTML = [["Market value: league average", pt.league_average], ["Market value: this model", pt.lightgbm], ["Transfer fee: performance only", ft["LightGBM, performance only"]], ["Transfer fee: Transfermarkt’s price", ft["Prior market value, as it is"]], ["Transfer fee: model using both", ft["LightGBM, plus prior value"]]]
   .map(([n, r]) => `<tr><td>${n}</td><td class="n">${r.median_abs_pct_error.toFixed(0)}%</td><td class="n">${r.within_25pct.toFixed(0)}%</td></tr>`).join("");

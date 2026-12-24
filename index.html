@@ -14,7 +14,7 @@
 <header class="bar">
   <a class="brand" href="#top">Transfer Desk</a>
   <nav aria-label="Sections">
-    <a href="#findings">Findings</a><a href="#money">Money</a><a href="#myths">Myths</a><a href="#directors">Directors</a><a href="#fund">Fund</a><a href="#squad">Squad builder</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
+    <a href="#findings">Findings</a><a href="#money">Money</a><a href="#myths">Myths</a><a href="#directors">Directors</a><a href="#believe">Price a deal</a><a href="#fund">Fund</a><a href="#squad">Squad builder</a><a href="#january">January</a><a href="#players">Players</a><a href="#clubs">Clubs</a><a href="#method">Method</a>
   </nav>
 </header>
 
@@ -140,6 +140,35 @@
     </aside>
   </div>
   <p class="note">Scores cover everything a club bought while that person was in charge, which isn’t proof of who made each decision. Free transfers, academy players, wages and trophies aren’t counted. Undisclosed sale fees count as zero, and players still at the club count at their June 2026 Transfermarkt price. Regular minutes are harder to get at the strongest clubs. Players who died while under contract are left out.</p>
+</section>
+
+<section id="believe" class="wrap block">
+  <h2>What would you have to believe?</h2>
+  <p class="intro">A fee has to come back somehow: prize money from extra points, more commercial income, or a resale. Pick a deal, change what you believe, and see when it pays off.</p>
+  <div class="desk">
+    <form class="b-form believe" id="w-form">
+      <label>Deal<select id="w-pick"></select></label>
+      <div class="seg" id="w-preset" role="group" aria-label="Starting point"><button type="button" data-v="expected">Expected on the day</button><button type="button" data-v="real">What really happened</button></div>
+      <label>How good he turns out (EA rating): <output id="w-rating-out"></output><input type="range" id="w-rating" min="65" max="99" step="0.5"></label>
+      <label>League minutes he plays: <output id="w-share-out"></output><input type="range" id="w-share" min="0" max="100" step="1"></label>
+      <label>Resale price after three seasons: <output id="w-resale-out"></output><input type="range" id="w-resale" min="0" max="250" step="1"></label>
+      <label>Extra commercial income for the club: <output id="w-income-out"></output><input type="range" id="w-income" min="0" max="40" step="0.5"></label>
+      <p id="w-live" aria-hidden="true"></p>
+      <p class="note" id="w-about"></p>
+    </form>
+    <div class="card" id="w-card">
+      <h3 id="w-verdict" aria-live="polite"></h3>
+      <p class="sub" id="w-sum"></p>
+      <div id="c-believe" class="chart"></div>
+      <h4 id="w-need-head"></h4>
+      <ul id="w-need"></ul>
+    </div>
+  </div>
+  <div class="cols after">
+    <div><h3>Prize money doesn’t pay for transfers</h3><p id="w-point"></p></div>
+    <div><h3>This won’t find you a bargain</h3><p id="w-test"></p></div>
+  </div>
+  <p class="note" id="w-note"></p>
 </section>
 
 <section id="fund" class="tint"><div class="wrap">
