@@ -75,3 +75,11 @@ def test_published_test_result_is_honest():
     e = r["edge"]["money_back"]
     assert e["lo"] <= e["r"] <= e["hi"]
     assert r["totals_m"]["worth"] == pytest.approx(r["totals_m"]["results"] + r["totals_m"]["resale"] - r["totals_m"]["wages"], abs=3)
+
+
+def test_fame_ceiling_is_marked_unusable_and_growth_adds_up():
+    r = json.loads((ROOT / "results" / "worth.json").read_text())
+    assert r["ceiling_usable"] is False and len(r["showcase"]) == 12
+    for x in r["showcase"]:
+        paid = x["growth_needed_pct"] / 100 * x["income"] * (1 / 1.1 + 1 / 1.1 ** 2 + 1 / 1.1 ** 3)
+        assert paid == pytest.approx(max(x["fee"] - x["worth"], 0), abs=0.6)

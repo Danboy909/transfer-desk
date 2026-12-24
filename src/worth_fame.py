@@ -1,4 +1,7 @@
-"""How much could fame be worth? A ceiling, from Wikipedia views and clubs' commercial income. Rules: data/ref/worth_rules.md.
+"""How much could fame be worth? The planned ceiling, which turned out unusable, and what replaced it. Rules: data/ref/worth_rules.md.
+
+The ceiling comes from Wikipedia views and clubs' commercial income. The replacement needs no views: how much
+would the club's commercial income have to grow, every year for three years, for the fee to pay off?
 
 Run after src/fame.py (or `python src/fame.py collect`) and src/worth.py. Writes results/worth.json.
 """
@@ -43,13 +46,15 @@ def main():
     squad = d.club_id.map(a.fame).fillna(small.fame.median())
     years = sum(1 / (1 + W.RATE) ** (i + 1) for i in range(W.HOLD))
     d["fame_max"] = income * ((1 + d.fame / squad) ** e - 1) * years
+    d["income"] = income
+    d["growth_needed_pct"] = (100 * (d.fee - d.worth).clip(0) / years / d.income).round(1)
     known = d[d.fame.notna()]
     show = pd.concat([d[(d.player == n) & (d.season == s)] for n, s in SHOWCASE])
     assert len(show) == len(SHOWCASE)
-    cols = ["player", "season", "club", "fee", "rating_now", "backup", "minutes_share", "points", "euro_per_point", "results", "wages", "resale", "worth", "lo", "hi", "need", "points_total", "fame", "fame_max"]
+    cols = ["player", "season", "club", "fee", "rating_now", "backup", "minutes_share", "points", "euro_per_point", "results", "wages", "resale", "worth", "lo", "hi", "need", "points_total", "fame", "fame_max", "income", "growth_needed_pct"]
     link = lambda r: {"b": round(float(r.params["x"]), 2), "lo": round(float(r.conf_int().loc["x", 0]), 2), "hi": round(float(r.conf_int().loc["x", 1]), 2), "r2": round(float(r.rsquared), 2)}
-    out = {"clubs": k[["club", "commercial_gbp_m", "fame", "known", "regulars"]].round(1).to_dict("records"), "elasticity": link(simple), "elasticity_given_points": link(both),
-           "signings_with_fame": len(known), "fee_m": round(known.fee.sum()), "fame_ceiling_m": round(known.fame_max.sum()), "median_ceiling_m": round(known.fame_max.median(), 2),
+    out = {"ceiling_usable": False, "clubs": k[["club", "commercial_gbp_m", "fame", "known", "regulars"]].round(1).to_dict("records"), "elasticity": link(simple), "elasticity_given_points": link(both),
+           "signings_with_fame": len(known), "fee_m": round(known.fee.sum()), "fame_ceiling_m": round(known.fame_max.sum()), "ceiling_share_of_income_pct": round(100 * float((known.fame_max / years / known.income).median()), 1), "median_ceiling_m": round(known.fame_max.median(), 2),
            "top": known.nlargest(15, "fame_max")[["player", "season", "club", "fee", "fame", "fame_max"]].round(1).to_dict("records"),
            "showcase": json.loads(show[cols].round(2).to_json(orient="records", force_ascii=False))}
     (ROOT / "results" / "worth.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
